@@ -1,17 +1,17 @@
-# Social drafts — Sat Nov 28, 2026 6:33 AM CT
+# Social drafts — Sat Nov 28, 2026 2:39 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-11-28-0633.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-11-28-1439.json x` or `... instagram` (prints the final text to copy).
 
-Lead: OpenAI counter-sues Apple over alleged theft of trade secrets  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cm15ekqvlezeo  
+Lead: An explosion at a school in eastern Afghanistan kills 10, wounds 110  
+Outlet: Washington Examiner  
+Link: https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 137/280 chars (X counting)
+## X — status: pending_approval · 160/280 chars (X counting)
 
 ```
-OpenAI counter-sues Apple over alleged theft of trade secrets. (BBC) https://www.bbc.co.uk/news/articles/cm15ekqvlezeo
+An explosion at a school in eastern Afghanistan kills 10, wounds 110. (Washington Examiner) https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-OpenAI counter-sues Apple over alleged theft of trade secrets. Story via BBC. Link in bio.
+An explosion at a school in eastern Afghanistan kills 10, wounds 110. Story via Washington Examiner. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

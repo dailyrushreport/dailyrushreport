@@ -1,0 +1,26 @@
+{
+  "file": "2026-11-28-1439.json",
+  "created": "2026-11-28T20:39:24.390465+00:00",
+  "created_ct": "Sat Nov 28, 2026 2:39 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "original_headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+    "source": "Washington Examiner",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "An explosion at a school in eastern Afghanistan kills 10, wounds 110. (Washington Examiner) https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 160,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "An explosion at a school in eastern Afghanistan kills 10, wounds 110. Story via Washington Examiner. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
