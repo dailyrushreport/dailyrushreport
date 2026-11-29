@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.foxnews.com/politics/democrats-clinch-historic-house-majority-chuck-hubbard-defeats-longtime-gop-rep-virginia-foxx",
   "https://www.breitbart.com/politics/2026/11/22/trump-it-will-be-very-hard-to-work-with-chuck-schumer-as-senate-majority-leader/",
   "https://thehill.com/policy/international/6236346-russian-ship-docked-in-libya-hit-in-suspected-drone-attack/",
   "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
@@ -19,13 +18,14 @@
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
   "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
-  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/"
+  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
+  "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/"
  ],
  "current_lead": {
-  "url": "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
-  "since": "2026-11-29T01:44:52.906948+00:00"
+  "url": "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/",
+  "since": "2026-11-29T09:37:49.005361+00:00"
  },
- "last_build": "2026-11-29T01:44:52.906948+00:00",
+ "last_build": "2026-11-29T09:37:49.005361+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -74,7 +74,7 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-11-29T01:44Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
   "https://www.washingtonexaminer.com/news/justice/4789916/doj-sends-target-letters-to-marc-elias-and-more-democrats-over-second-dan-sullivan-candidacy/",
   "https://thehill.com/homenews/campaign/6190941-live-updates-trump-midterm-elections-2026/",
   "https://www.washingtonexaminer.com/news/campaigns/congressional/4777909/darline-graham-south-carolina-senate-race-annie-andrews/",
@@ -291,6 +290,7 @@
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
   "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
-  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/"
+  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
+  "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/"
  ]
 }

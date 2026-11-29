@@ -1,17 +1,17 @@
-# Social drafts — Sat Nov 28, 2026 7:44 PM CT
+# Social drafts — Sun Nov 29, 2026 3:37 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-11-28-1944.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-11-29-0337.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series  
-Outlet: NY Post  
-Link: https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/  
+Lead: WWE Star, Bronson Reed, 38, Dies Weeks After Riyadh Injury  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 160/280 chars (X counting)
+## X — status: pending_approval · 140/280 chars (X counting)
 
 ```
-Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series. (NY Post) https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/
+WWE Star, Bronson Reed, 38, Dies Weeks After Riyadh Injury. (Breitbart) https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series. Story via NY Post. Link in bio.
+WWE Star, Bronson Reed, 38, Dies Weeks After Riyadh Injury. Story via Breitbart. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
