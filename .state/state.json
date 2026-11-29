@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://thehill.com/policy/international/6235751-russian-cargo-ship-drone-attack/",
   "https://www.foxnews.com/politics/democrats-clinch-historic-house-majority-chuck-hubbard-defeats-longtime-gop-rep-virginia-foxx",
   "https://www.breitbart.com/politics/2026/11/22/trump-it-will-be-very-hard-to-work-with-chuck-schumer-as-senate-majority-leader/",
   "https://thehill.com/policy/international/6236346-russian-ship-docked-in-libya-hit-in-suspected-drone-attack/",
@@ -19,13 +18,14 @@
   "https://www.washingtonexaminer.com/news/white-house/4816641/biden-book-sales-trail-obama-clinton/",
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/"
+  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/"
  ],
  "current_lead": {
-  "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
-  "since": "2026-11-28T20:39:24.390465+00:00"
+  "url": "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
+  "since": "2026-11-29T01:44:52.906948+00:00"
  },
- "last_build": "2026-11-28T20:39:24.390465+00:00",
+ "last_build": "2026-11-29T01:44:52.906948+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://thehill.com/regulation/court-battles/6193274-oklahoma-man-charged-white-powder-letters-election-offices-fbi/",
   "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
   "https://www.washingtonexaminer.com/news/justice/4789916/doj-sends-target-letters-to-marc-elias-and-more-democrats-over-second-dan-sullivan-candidacy/",
   "https://thehill.com/homenews/campaign/6190941-live-updates-trump-midterm-elections-2026/",
@@ -291,6 +290,7 @@
   "https://www.washingtonexaminer.com/news/white-house/4816641/biden-book-sales-trail-obama-clinton/",
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/"
+  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+  "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/"
  ]
 }

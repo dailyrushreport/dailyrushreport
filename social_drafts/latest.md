@@ -1,17 +1,17 @@
-# Social drafts — Sat Nov 28, 2026 2:39 PM CT
+# Social drafts — Sat Nov 28, 2026 7:44 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-11-28-1439.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-11-28-1944.json x` or `... instagram` (prints the final text to copy).
 
-Lead: An explosion at a school in eastern Afghanistan kills 10, wounds 110  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/  
+Lead: Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series  
+Outlet: NY Post  
+Link: https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/  
 Pinned by editor: no · BREAKING: no
 
 ## X — status: pending_approval · 160/280 chars (X counting)
 
 ```
-An explosion at a school in eastern Afghanistan kills 10, wounds 110. (Washington Examiner) https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/
+Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series. (NY Post) https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-An explosion at a school in eastern Afghanistan kills 10, wounds 110. Story via Washington Examiner. Link in bio.
+Triple H, Logan Paul pay tribute to late Bronson Reed before WWE Survivor Series. Story via NY Post. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
