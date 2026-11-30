@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
   "https://www.thefp.com/p/jensen-huang-is-too-big-to-fail-trump-ai-chips-business-tech",
   "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
   "https://thehill.com/homenews/administration/6239971-trump-jensen-huang-ai-meme/",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
   "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/",
   "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
-  "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+  "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-  "since": "2026-11-30T00:34:12.882328+00:00"
+  "url": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+  "since": "2026-11-30T09:14:25.352696+00:00"
  },
- "last_build": "2026-11-30T00:34:12.882328+00:00",
+ "last_build": "2026-11-30T09:14:25.352696+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok (fallback)",
+  "Washington Times World": "ok",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok (fallback)",
+  "Washington Times Politics": "ok",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -74,13 +74,13 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-11-29T18:23Z",
+  "Zoe Harcombe": "ok",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok (fallback)",
+  "Gary Taubes": "ok",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/news/campaigns/congressional/4777909/darline-graham-south-carolina-senate-race-annie-andrews/",
   "https://www.washingtonexaminer.com/news/campaigns/state/4755771/greg-abbott-texas-gubernatorial-race-results/",
   "https://nypost.com/2026/11/03/us-news/adam-hamilton-beats-roger-marshall-to-become-first-democrat-in-94-years-to-win-senate-election-in-kansas/",
   "https://www.thefp.com/p/its-talarico-time-in-texas-midterms-democrats-2026",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
   "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/",
   "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
-  "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+  "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/"
  ]
 }

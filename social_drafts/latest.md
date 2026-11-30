@@ -1,25 +1,25 @@
-# Social drafts — Sun Nov 29, 2026 6:34 PM CT
+# Social drafts — Mon Nov 30, 2026 3:14 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-11-29-1834.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-11-30-0314.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html  
-Pinned by editor: no · BREAKING: yes
+Lead: Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/  
+Pinned by editor: no · BREAKING: no
 
 ## X — status: pending_approval · 182/280 chars (X counting)
 
 ```
-Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. (CNBC) https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html
+Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan. (Breitbart) https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/
 
-Common sense, served fast. #DailyRushReport #BreakingNews
+Common sense, served fast. #DailyRushReport
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. Story via CNBC. Link in bio.
+Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan. Story via Breitbart. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense #BreakingNews
+#DailyRushReport #News #Headlines #CommonSense
 ```
