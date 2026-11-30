@@ -1,0 +1,26 @@
+{
+  "file": "2026-11-30-1645.json",
+  "created": "2026-11-30T22:45:48.106862+00:00",
+  "created_ct": "Mon Nov 30, 2026 4:45 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Knicks dunk on New York Times after report that NBA champions won’t visit White House",
+    "original_headline": "Knicks dunk on New York Times after report that NBA champions won’t visit White House",
+    "url": "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
+    "source": "Washington Examiner",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Knicks dunk on New York Times after report that NBA champions won’t visit White House. (Washington Examiner) https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 191,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Knicks dunk on New York Times after report that NBA champions won’t visit White House. Story via Washington Examiner. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}
