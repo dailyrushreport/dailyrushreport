@@ -1,0 +1,26 @@
+{
+  "file": "2026-11-29-1834.json",
+  "created": "2026-11-30T00:34:12.882328+00:00",
+  "created_ct": "Sun Nov 29, 2026 6:34 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "original_headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. (CNBC) https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 182,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}

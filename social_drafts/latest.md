@@ -1,25 +1,25 @@
-# Social drafts — Sun Nov 29, 2026 12:23 PM CT
+# Social drafts — Sun Nov 29, 2026 6:34 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-11-29-1223.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-11-29-1834.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Supreme Court gears up for massive fight over assault weapons bans  
-Outlet: The Hill  
-Link: https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/  
-Pinned by editor: no · BREAKING: no
+Lead: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html  
+Pinned by editor: no · BREAKING: yes
 
-## X — status: pending_approval · 147/280 chars (X counting)
+## X — status: pending_approval · 182/280 chars (X counting)
 
 ```
-Supreme Court gears up for massive fight over assault weapons bans. (The Hill) https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/
+Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. (CNBC) https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html
 
-Common sense, served fast. #DailyRushReport
+Common sense, served fast. #DailyRushReport #BreakingNews
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Supreme Court gears up for massive fight over assault weapons bans. Story via The Hill. Link in bio.
+Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. Story via CNBC. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense
+#DailyRushReport #News #Headlines #CommonSense #BreakingNews
 ```
