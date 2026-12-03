@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-03-0550.json",
+  "created": "2026-12-03T11:50:16.512733+00:00",
+  "created_ct": "Thu Dec 3, 2026 5:50 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "original_headline": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks. (CNBC) https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 166,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
