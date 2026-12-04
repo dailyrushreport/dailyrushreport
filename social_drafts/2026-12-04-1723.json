@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-04-1723.json",
+  "created": "2026-12-04T23:23:31.453382+00:00",
+  "created_ct": "Fri Dec 4, 2026 5:23 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
+    "original_headline": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
+    "url": "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
+    "source": "Fox News",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf. (Fox News) https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 189,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf. Story via Fox News. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
