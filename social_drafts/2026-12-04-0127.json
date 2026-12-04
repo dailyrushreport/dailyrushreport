@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-04-0127.json",
+  "created": "2026-12-04T07:27:46.708051+00:00",
+  "created_ct": "Fri Dec 4, 2026 1:27 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+    "original_headline": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+    "url": "https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/",
+    "source": "NY Post",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile. (NY Post) https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 193,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile. Story via NY Post. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}

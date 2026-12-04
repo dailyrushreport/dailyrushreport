@@ -1,25 +1,25 @@
-# Social drafts — Thu Dec 3, 2026 5:50 AM CT
+# Social drafts — Fri Dec 4, 2026 1:27 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-03-0550.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-04-0127.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html  
-Pinned by editor: no · BREAKING: no
+Lead: Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile  
+Outlet: NY Post  
+Link: https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/  
+Pinned by editor: no · BREAKING: yes
 
-## X — status: pending_approval · 166/280 chars (X counting)
+## X — status: pending_approval · 193/280 chars (X counting)
 
 ```
-Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks. (CNBC) https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html
+Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile. (NY Post) https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/
 
-Common sense, served fast. #DailyRushReport
+Common sense, served fast. #DailyRushReport #BreakingNews
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks. Story via CNBC. Link in bio.
+Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile. Story via NY Post. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense
+#DailyRushReport #News #Headlines #CommonSense #BreakingNews
 ```
