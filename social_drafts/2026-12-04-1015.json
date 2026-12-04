@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-04-1015.json",
+  "created": "2026-12-04T16:14:58.496029+00:00",
+  "created_ct": "Fri Dec 4, 2026 10:15 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "original_headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress. (BBC) https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 146,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
