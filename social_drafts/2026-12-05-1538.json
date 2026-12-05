@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-05-1538.json",
+  "created": "2026-12-05T21:38:35.615230+00:00",
+  "created_ct": "Sat Dec 5, 2026 3:38 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump names Michael Waltz as White House press secretary",
+    "original_headline": "Trump names Michael Waltz as White House press secretary",
+    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump names Michael Waltz as White House press secretary. (CNBC) https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 133,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump names Michael Waltz as White House press secretary. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

@@ -1,17 +1,17 @@
-# Social drafts — Sat Dec 5, 2026 7:55 AM CT
+# Social drafts — Sat Dec 5, 2026 3:38 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-05-0755.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-05-1538.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Pilot rescued after US fighter jet downed in Strait of Hormuz  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/ck868y92xjy6o  
+Lead: Trump names Michael Waltz as White House press secretary  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 137/280 chars (X counting)
+## X — status: pending_approval · 133/280 chars (X counting)
 
 ```
-Pilot rescued after US fighter jet downed in Strait of Hormuz. (BBC) https://www.bbc.co.uk/news/articles/ck868y92xjy6o
+Trump names Michael Waltz as White House press secretary. (CNBC) https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Pilot rescued after US fighter jet downed in Strait of Hormuz. Story via BBC. Link in bio.
+Trump names Michael Waltz as White House press secretary. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
