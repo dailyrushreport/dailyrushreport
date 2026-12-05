@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cwkgr38l2g9yo",
   "https://www.bbc.co.uk/news/articles/cmp3vk6vr44po",
   "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
   "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
   "https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/",
   "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-  "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf"
+  "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
+  "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
  ],
  "current_lead": {
-  "url": "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
-  "since": "2026-12-04T23:23:31.453382+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+  "since": "2026-12-05T04:33:35.887850+00:00"
  },
- "last_build": "2026-12-04T23:23:31.453382+00:00",
+ "last_build": "2026-12-05T04:33:35.887850+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "FAILED (HTTPError: HTTP Error 503: Service Temporarily Unavailable) - used cache from 2026-12-04T07:27Z"
+  "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.axios.com/2026/11/04/jd-vance-iran-war-trump-election",
   "https://www.foxnews.com/politics/desantis-calls-gop-midterm-losses-extinction-level-event-explains-why-florida-survived",
   "https://www.breitbart.com/tech/2026/11/04/binance-north-korea-stole-6-3-billion-in-crypto-using-elaborate-fake-interview-scheme/",
   "https://www.cnbc.com/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
   "https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/",
   "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-  "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf"
+  "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
+  "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
  ]
 }

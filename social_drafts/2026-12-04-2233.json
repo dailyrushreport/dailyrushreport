@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-04-2233.json",
+  "created": "2026-12-05T04:33:35.887850+00:00",
+  "created_ct": "Fri Dec 4, 2026 10:33 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "original_headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "US Supreme Court will not stop Fort Hood attacker's execution. (BBC) https://www.bbc.co.uk/news/articles/ckr5g7840j06o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 137,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "US Supreme Court will not stop Fort Hood attacker's execution. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
