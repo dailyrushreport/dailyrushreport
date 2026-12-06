@@ -608,18 +608,12 @@ def write_sitemap():
         "    <changefreq>hourly</changefreq>\n"
         "    <priority>1.0</priority>\n"
         "  </url>\n"
-        "  <url>\n"
-        f"    <loc>{SITE}/feed.xml</loc>\n"
-        f"    <lastmod>{last}</lastmod>\n"
-        "    <changefreq>hourly</changefreq>\n"
-        "    <priority>0.6</priority>\n"
-        "  </url>\n"
         "</urlset>\n"
     )
     atomic_write(os.path.join(ROOT, "sitemap.xml"), body)
 
-def write_feed(lead, cols, mixed, S=None):
-    """RSS 2.0 of the headlines currently on the page, in page order."""
+def write_feed(lead, cols, mixed, S=None, limit=50):
+    """RSS 2.0 (with an Atom self link) of the newest ~50 headlines on the page: title, outlet, link, time."""
     items = [lead] + list(cols.get(1) or []) + list(cols.get(2) or []) + list(mixed or [])
     seen, out = set(), []
     for i in items:
@@ -628,35 +622,46 @@ def write_feed(lead, cols, mixed, S=None):
             continue
         seen.add(u)
         out.append(i)
-    now_rfc = email.utils.format_datetime(datetime.now(timezone.utc))
+    now_dt = datetime.now(timezone.utc)
+    now_rfc = email.utils.format_datetime(now_dt)
+
+    def when(i):
+        try:
+            d = datetime.fromisoformat(i.get("published")) if i.get("published") else None
+            if d is not None and d.tzinfo is None:
+                d = d.replace(tzinfo=timezone.utc)
+            return d if d and d <= now_dt else (now_dt if d else None)
+        except (ValueError, TypeError):
+            return None
+    stamped = [(when(i) or now_dt, n, i) for n, i in enumerate(out)]
+    stamped.sort(key=lambda t: (-t[0].timestamp(), t[1]))
+    stamped = stamped[:limit]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<rss version="2.0">',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
         "<channel>",
         "<title>Daily Rush Report</title>",
         f"<link>{SITE}/</link>",
+        f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>',
         "<description>The day's headlines, picked with common sense and served fast. Links go to the original publishers.</description>",
         "<language>en-us</language>",
+        "<ttl>30</ttl>",
         f"<lastBuildDate>{now_rfc}</lastBuildDate>",
+        f"<image><url>{SITE}/icons/icon-512.png</url><title>Daily Rush Report</title><link>{SITE}/</link></image>",
     ]
-    for i in out:
+    for d, _, i in stamped:
         title = i.get("display") or i["title"]
         src = i.get("source") or ""
-        pub = i.get("published")
-        try:
-            pub_rfc = email.utils.format_datetime(datetime.fromisoformat(pub)) if pub else now_rfc
-        except ValueError:
-            pub_rfc = now_rfc
         lines += [
             "<item>",
             f"<title>{html.escape(title)}</title>",
             f"<link>{html.escape(i['url'], quote=True)}</link>",
             f"<guid isPermaLink=\"true\">{html.escape(i['url'], quote=True)}</guid>",
-            f"<pubDate>{pub_rfc}</pubDate>",
+            f"<pubDate>{email.utils.format_datetime(d)}</pubDate>",
         ]
         if src:
             lines.append(f"<category>{html.escape(src)}</category>")
-            lines.append(f"<description>{html.escape(src)}</description>")
+            lines.append(f"<description>{html.escape(title)} ({html.escape(src)})</description>")
         lines.append("</item>")
     lines += ["</channel>", "</rss>", ""]
     atomic_write(os.path.join(ROOT, "feed.xml"), "\n".join(lines))
@@ -1474,8 +1479,9 @@ def render(lead, subleads, cols, feeds=(), S=None, banner=None, verse=None, mixe
             srcs.append((f["name"].upper(), f'<a href="{home}" target="_blank" rel="noopener">{html.escape(f["name"].upper())}</a>'))
     sources = ('<hr>\n<h2>SOURCES</h2>\n<p class="wire">' + "<br>\n".join(a for _, a in sorted(srcs)) + "</p>") if srcs else ""
     lead_t = lead.get("display") or lead["title"]
-    page_title = html.escape(lead_t + " | Daily Rush Report")
-    desc = html.escape("The day's headlines, picked with common sense and served fast. Links go to the original publishers.")
+    page_title = html.escape("Daily Rush Report: Today's Top News Headlines")
+    desc = html.escape("Today's top news headlines in one fast front page: politics, money, world and culture. Picked with common sense, linked straight to the original publishers.")
+    social_desc = html.escape("Top story: " + lead_t + " (" + (lead.get("source") or "news") + "). Today's top headlines, picked with common sense and served fast.")
     og_img = (lead.get("hero_photo") or lead.get("photo") or {}).get("img") or ""
     banner_html = ""
     if banner:
@@ -1484,33 +1490,59 @@ def render(lead, subleads, cols, feeds=(), S=None, banner=None, verse=None, mixe
                        f'target="_blank" rel="noopener">{html.escape(banner["title"])}</a>{bsrc}</p>\n')
     tip = '<a href="mailto:' + TIP_MAIL + '?subject=Story%20tip%20for%20Daily%20Rush%20Report">Tip us a story</a>'
     share = '<a href="#" class="share-page">Share</a>'
-    tools = f'<p class="tools">{tip} &middot; {share}</p>'
-    og_img_tags = (f'<meta property="og:image" content="{html.escape(og_img, quote=True)}">\n'
-                   f'<meta name="twitter:image" content="{html.escape(og_img, quote=True)}">\n') if og_img else ""
+    toggle = '<a href="#" class="theme-toggle" role="button">Dark mode</a>'
+    tools = f'<p class="tools">{tip} &middot; {share} &middot; {toggle}</p>'
+    img_url = html.escape(og_img, quote=True) if og_img else f"{SITE}/icons/icon-512.png"
+    og_img_tags = (f'<meta property="og:image" content="{img_url}">\n'
+                   f'<meta property="og:image:alt" content="{html.escape(lead_t, quote=True) if og_img else "Daily Rush Report"}">\n'
+                   f'<meta name="twitter:image" content="{img_url}">\n')
+    jsonld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Daily Rush Report",
+         "description": "Today's top news headlines, picked with common sense and served fast.", "inLanguage": "en-US"},
+        {"@type": "Organization", "@id": SITE + "/#org", "name": "Daily Rush Report", "url": SITE + "/",
+         "logo": SITE + "/icons/icon-512.png", "sameAs": ["https://x.com/dailyrushreport"]}]}, separators=(",", ":"))
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>try{{var t=localStorage.getItem("drr-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <title>{page_title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{SITE}/">
 <meta name="google-site-verification" content="kvgCw3X2x4_PsJ1DhQdT_5Qlg5GP8wwYRIfE93LYDOE" />
 <link rel="alternate" type="application/rss+xml" title="Daily Rush Report" href="{SITE}/feed.xml">
+<link rel="manifest" href="{SITE}/manifest.webmanifest">
+<link rel="icon" href="{SITE}/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{SITE}/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="{SITE}/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<meta name="application-name" content="Rush Report">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rush Report">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Daily Rush Report">
 <meta property="og:title" content="{page_title}">
-<meta property="og:description" content="{desc}">
+<meta property="og:description" content="{social_desc}">
 <meta property="og:url" content="{SITE}/">
 <meta name="twitter:card" content="{'summary_large_image' if og_img else 'summary'}">
 <meta name="twitter:title" content="{page_title}">
-<meta name="twitter:description" content="{desc}">
+<meta name="twitter:description" content="{social_desc}">
+<meta name="twitter:site" content="@dailyrushreport">
 {og_img_tags}<meta http-equiv="refresh" content="900">
+<script type="application/ld+json">{jsonld}</script>
 <script data-goatcounter="https://dailyrushreport.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
-:root{{--link-underline:underline;--red:#f00}}  /* set --link-underline:none to remove all underlines */
-html{{background:#fff;color:#000}}
-body{{margin:0 auto;max-width:1100px;padding:18px 10px 40px;background:#fff;color:#000;
+:root{{--link-underline:underline;--red:#f00;--bg:#fff;--fg:#000;color-scheme:light}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme=light]){{--red:#ff5c5c;--bg:#121212;--fg:#ececec;color-scheme:dark}}}}
+:root[data-theme=dark]{{--red:#ff5c5c;--bg:#121212;--fg:#ececec;color-scheme:dark}}
+:root[data-theme=light]{{--red:#f00;--bg:#fff;--fg:#000;color-scheme:light}}  /* set --link-underline:none to remove all underlines */
+html{{background:var(--bg);color:var(--fg)}}
+body{{margin:0 auto;max-width:1100px;padding:18px 10px 40px;background:var(--bg);color:var(--fg);
   font:bold 13px/1.25 "Courier New",Courier,"Nimbus Mono PS","Liberation Mono",monospace}}
-a,a:visited,a:hover,a:active{{color:#000;text-decoration:var(--link-underline)}}
+a,a:visited,a:hover,a:active{{color:var(--fg);text-decoration:var(--link-underline)}}
 a.red,a.red:visited,a.red:hover,a.red:active{{color:var(--red)}}
 .top{{text-align:center;font-family:Arial,Helvetica,"Liberation Sans",sans-serif;font-weight:bold}}
 .lead{{margin:6px 0 10px;font-size:clamp(26px,4.4vw,46px);line-height:1.12;text-transform:uppercase}}
@@ -1521,11 +1553,11 @@ a.red,a.red:visited,a.red:hover,a.red:active{{color:var(--red)}}
 .date{{margin:6px 0 18px;text-align:center;font-size:11px;font-weight:normal}}
 .cols{{display:grid;grid-template-columns:1fr 1fr 1fr}}
 .col{{padding:0 10px;min-width:0}}
-.col+.col{{border-left:1px solid #000}}
-h2{{margin:0 0 8px;font-size:11px;font-weight:normal;letter-spacing:.06em;border-bottom:1px solid #000;padding-bottom:3px}}
+.col+.col{{border-left:1px solid var(--fg)}}
+h2{{margin:0 0 8px;font-size:11px;font-weight:normal;letter-spacing:.06em;border-bottom:1px solid var(--fg);padding-bottom:3px}}
 .col h2:not(:first-child){{margin-top:4px}}
 .col p{{margin:0 0 12px;overflow-wrap:anywhere}}
-hr{{border:0;border-top:1px solid #000;margin:10px 0 12px}}
+hr{{border:0;border-top:1px solid var(--fg);margin:10px 0 12px}}
 .src{{font-size:11px;font-weight:normal;white-space:nowrap;text-transform:none}}
 .wire{{line-height:1.35}}
 figure{{margin:0}}
@@ -1540,11 +1572,14 @@ p.end{{margin:30px 0 0;font-size:11px;font-weight:normal;text-align:center}}
   font-size:clamp(16px,2.6vw,22px);line-height:1.2;text-transform:uppercase;border:2px solid var(--red);padding:8px 10px}}
 .updated{{display:block;margin-top:4px;font-size:13px;font-weight:bold;letter-spacing:.06em}}
 .tools{{margin:-8px 0 16px;text-align:center;font-size:11px;font-weight:normal}}
-.verse{{margin:16px 0 8px;padding:8px 0 0;border-top:1px solid #000;font-weight:normal;font-size:12px;line-height:1.45}}
+.verse{{margin:16px 0 8px;padding:8px 0 0;border-top:1px solid var(--fg);font-weight:normal;font-size:12px;line-height:1.45}}
 .vref{{font-weight:bold;letter-spacing:.04em}}
 .vsrc{{font-size:10px}}
 @media (max-width:700px){{body{{padding:12px 4px 30px;font-size:11px}}.col{{padding:0 4px}}.src{{font-size:9.5px;white-space:normal}}h2{{font-size:9.5px}}.updated{{font-size:12px}}}}
-@media (max-width:340px){{.cols{{grid-template-columns:1fr}}.col+.col{{border-left:0;border-top:1px solid #000;padding-top:10px}}}}
+@media (max-width:340px){{.cols{{grid-template-columns:1fr}}.col+.col{{border-left:0;border-top:1px solid var(--fg);padding-top:10px}}}}
+.theme-toggle{{white-space:nowrap}}
+:root[data-theme=dark] .ph img{{filter:brightness(.88) contrast(1.02)}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme=light]) .ph img{{filter:brightness(.88) contrast(1.02)}}}}
 </style></head>
 <body>
 {banner_html}<div class="top">
@@ -1567,9 +1602,29 @@ p.end{{margin:30px 0 0;font-size:11px;font-weight:normal;text-align:center}}
 </div>
 </div>
 <hr>
-<p class="end">Links go to original publishers. &middot; {tip} &middot; {share}</p>
+<p class="end">Links go to original publishers. &middot; {tip} &middot; {share} &middot; {toggle}</p>
 <script>
 (function(){{
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function eff(){{ return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }}
+  function paint(){{
+    var d = eff() === "dark";
+    Array.prototype.forEach.call(document.querySelectorAll("a.theme-toggle"), function(a){{ a.textContent = d ? "Light mode" : "Dark mode"; }});
+    if (root.getAttribute("data-theme")) {{
+      Array.prototype.forEach.call(document.querySelectorAll('meta[name="theme-color"]'), function(m){{ m.setAttribute("content", d ? "#121212" : "#ffffff"); m.removeAttribute("media"); }});
+    }}
+  }}
+  Array.prototype.forEach.call(document.querySelectorAll("a.theme-toggle"), function(a){{
+    a.addEventListener("click", function(e){{
+      e.preventDefault();
+      var next = eff() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try {{ localStorage.setItem("drr-theme", next); }} catch(err) {{}}
+      paint();
+    }});
+  }});
+  if (mq.addEventListener) mq.addEventListener("change", paint);
+  paint();
   var links = document.querySelectorAll("a.share-page");
   var data = {{title: document.title, url: "{SITE}/"}};
   Array.prototype.forEach.call(links, function(a){{
