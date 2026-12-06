@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/news/white-house/4816641/biden-book-sales-trail-obama-clinton/",
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
   "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
   "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
   "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+  "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-  "since": "2026-12-06T01:52:48.469556+00:00"
+  "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
+  "since": "2026-12-06T11:07:22.330838+00:00"
  },
- "last_build": "2026-12-06T02:51:38.381937+00:00",
+ "last_build": "2026-12-06T11:07:22.330838+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/05/liv-golf-liquidation-bc-partners.html",
   "https://nypost.com/2026/11/05/world-news/hong-kong-activist-joshua-wong-sentenced-to-10-more-years-in-prison/",
   "https://www.bbc.co.uk/news/articles/cwp9g3rlp8jlo",
   "https://www.washingtonexaminer.com/news/world/4793684/flights-diverted-europe-multiple-bomb-threats/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
   "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
   "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+  "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
  ]
 }
