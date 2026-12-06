@@ -1,25 +1,25 @@
-# Social drafts — Sun Dec 6, 2026 5:07 AM CT
+# Social drafts — Sun Dec 6, 2026 1:26 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-06-0507.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-06-1326.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary  
-Outlet: NY Post  
-Link: https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/  
-Pinned by editor: no · BREAKING: no
+Lead: Chuck Schumer won't seek reelection in 2028  
+Outlet: Axios  
+Link: https://www.axios.com/2026/12/06/chuck-schumer-retire-2028  
+Pinned by editor: no · BREAKING: yes
 
-## X — status: pending_approval · 159/280 chars (X counting)
+## X — status: pending_approval · 135/280 chars (X counting)
 
 ```
-Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary. (NY Post) https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/
+Chuck Schumer won't seek reelection in 2028. (Axios) https://www.axios.com/2026/12/06/chuck-schumer-retire-2028
 
-Common sense, served fast. #DailyRushReport
+Common sense, served fast. #DailyRushReport #BreakingNews
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary. Story via NY Post. Link in bio.
+Chuck Schumer won't seek reelection in 2028. Story via Axios. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense
+#DailyRushReport #News #Headlines #CommonSense #BreakingNews
 ```

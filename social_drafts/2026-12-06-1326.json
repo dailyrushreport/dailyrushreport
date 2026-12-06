@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-06-1326.json",
+  "created": "2026-12-06T19:26:03.162713+00:00",
+  "created_ct": "Sun Dec 6, 2026 1:26 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Chuck Schumer won't seek reelection in 2028",
+    "original_headline": "Chuck Schumer won't seek reelection in 2028",
+    "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+    "source": "Axios",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Chuck Schumer won't seek reelection in 2028. (Axios) https://www.axios.com/2026/12/06/chuck-schumer-retire-2028\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 135,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Chuck Schumer won't seek reelection in 2028. Story via Axios. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}
