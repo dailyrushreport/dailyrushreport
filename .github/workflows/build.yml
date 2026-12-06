@@ -27,7 +27,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Rebuild $(date -u +%FT%TZ)" && git push)
       - name: Stage public files
         run: |
-          mkdir -p _site && cp -r index.html CNAME .nojekyll archive sitemap.xml feed.xml robots.txt _site/
+          mkdir -p _site && cp -r index.html CNAME .nojekyll archive sitemap.xml feed.xml robots.txt manifest.webmanifest favicon.ico apple-touch-icon.png icons _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: _site}
