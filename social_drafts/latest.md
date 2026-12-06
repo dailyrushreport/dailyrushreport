@@ -1,17 +1,17 @@
-# Social drafts — Sat Dec 5, 2026 3:38 PM CT
+# Social drafts — Sat Dec 5, 2026 7:52 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-05-1538.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-05-1952.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Trump names Michael Waltz as White House press secretary  
+Lead: Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people  
 Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html  
+Link: https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 133/280 chars (X counting)
+## X — status: pending_approval · 170/280 chars (X counting)
 
 ```
-Trump names Michael Waltz as White House press secretary. (CNBC) https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html
+Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people. (CNBC) https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Trump names Michael Waltz as White House press secretary. Story via CNBC. Link in bio.
+Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

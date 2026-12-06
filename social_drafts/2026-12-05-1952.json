@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-05-1952.json",
+  "created": "2026-12-06T01:52:48.469556+00:00",
+  "created_ct": "Sat Dec 5, 2026 7:52 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "original_headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people. (CNBC) https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 170,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

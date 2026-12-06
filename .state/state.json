@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
   "https://www.washingtonexaminer.com/news/white-house/4816641/biden-book-sales-trail-obama-clinton/",
   "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
   "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
@@ -19,13 +18,14 @@
   "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
   "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
   "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-  "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+  "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-  "since": "2026-12-05T21:38:35.615230+00:00"
+  "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+  "since": "2026-12-06T01:52:48.469556+00:00"
  },
- "last_build": "2026-12-05T21:38:35.615230+00:00",
+ "last_build": "2026-12-06T01:52:48.469556+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok (fallback)",
+  "Washington Times World": "ok",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok (fallback)",
+  "Washington Times Politics": "ok",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -80,7 +80,7 @@
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok (fallback)",
+  "Gary Taubes": "ok",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-05T13:55Z"
+  "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html",
   "https://www.cnbc.com/2026/11/05/liv-golf-liquidation-bc-partners.html",
   "https://nypost.com/2026/11/05/world-news/hong-kong-activist-joshua-wong-sentenced-to-10-more-years-in-prison/",
   "https://www.bbc.co.uk/news/articles/cwp9g3rlp8jlo",
@@ -291,6 +290,7 @@
   "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
   "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
   "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-  "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+  "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+  "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
  ]
 }
