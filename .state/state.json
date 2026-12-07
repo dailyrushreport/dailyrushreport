@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
   "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
   "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
   "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
   "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
   "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
-  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
  ],
  "current_lead": {
-  "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
-  "since": "2026-12-06T19:26:03.162713+00:00"
+  "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+  "since": "2026-12-07T01:21:23.652257+00:00"
  },
- "last_build": "2026-12-06T19:26:03.162713+00:00",
+ "last_build": "2026-12-07T01:21:23.652257+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -59,7 +59,7 @@
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
-  "The Dispatch": "ok",
+  "The Dispatch": "FAILED (URLError: <urlopen error [Errno 101] Network is unreachable>) - used cache from 2026-12-06T19:26Z",
   "Ars Technica": "ok",
   "The Verge": "ok",
   "Fox News Tech": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/cwp9g3rlp8jlo",
   "https://www.washingtonexaminer.com/news/world/4793684/flights-diverted-europe-multiple-bomb-threats/",
   "https://www.washingtonexaminer.com/news/white-house/4793778/trump-fake-dan-sullivan-votes-alaska-senate/",
   "https://www.cnbc.com/2026/11/05/bomb-threats-flights-europe.html",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
   "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
   "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
-  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
  ]
 }
