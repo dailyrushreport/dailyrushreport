@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
   "https://nypost.com/2026/11/28/sports/triple-h-logan-paul-pay-tribute-to-late-bronson-reed-before-wwe-survivor-series/",
   "https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/",
   "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
   "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
   "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
-  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+  "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-  "since": "2026-12-07T01:21:23.652257+00:00"
+  "url": "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/",
+  "since": "2026-12-07T10:03:33.125791+00:00"
  },
- "last_build": "2026-12-07T01:21:23.652257+00:00",
+ "last_build": "2026-12-07T10:03:33.125791+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -59,7 +59,7 @@
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
-  "The Dispatch": "FAILED (URLError: <urlopen error [Errno 101] Network is unreachable>) - used cache from 2026-12-06T19:26Z",
+  "The Dispatch": "ok",
   "Ars Technica": "ok",
   "The Verge": "ok",
   "Fox News Tech": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/news/world/4793684/flights-diverted-europe-multiple-bomb-threats/",
   "https://www.washingtonexaminer.com/news/white-house/4793778/trump-fake-dan-sullivan-votes-alaska-senate/",
   "https://www.cnbc.com/2026/11/05/bomb-threats-flights-europe.html",
   "https://www.cnbc.com/2026/11/05/as-california-billionaire-tax-fizzles-democrats-plan-taxes-on-wealthy.html",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
   "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
   "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
-  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+  "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
  ]
 }

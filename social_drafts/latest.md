@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 6, 2026 7:21 PM CT
+# Social drafts — Mon Dec 7, 2026 4:03 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-06-1921.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-07-0403.json x` or `... instagram` (prints the final text to copy).
 
-Lead: No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html  
+Lead: CENTCOM Says F-16 Went Down After ‘Incorrect Targeting’ by U.S. Aircraft — Pentagon Retires Term ‘Friendly Fire’  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 184/280 chars (X counting)
+## X — status: pending_approval · 194/280 chars (X counting)
 
 ```
-No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. (CNBC) https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html
+CENTCOM Says F-16 Went Down After ‘Incorrect Targeting’ by U.S. Aircraft — Pentagon Retires Term ‘Friendly Fire’. (Breitbart) https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. Story via CNBC. Link in bio.
+CENTCOM Says F-16 Went Down After ‘Incorrect Targeting’ by U.S. Aircraft — Pentagon Retires Term ‘Friendly Fire’. Story via Breitbart. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
