@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-07-1755.json",
+  "created": "2026-12-07T23:55:01.803010+00:00",
+  "created_ct": "Mon Dec 7, 2026 5:55 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
+    "original_headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
+    "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Uncle Nearest whiskey founders charged in $250 million fraud. (CNBC) https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 137,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Uncle Nearest whiskey founders charged in $250 million fraud. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
