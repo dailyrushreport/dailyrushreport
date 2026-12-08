@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-08-0257.json",
+  "created": "2026-12-08T08:57:42.618072+00:00",
+  "created_ct": "Tue Dec 8, 2026 2:57 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+    "original_headline": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+    "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+    "source": "Fox News",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'. (Fox News) https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 188,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'. Story via Fox News. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

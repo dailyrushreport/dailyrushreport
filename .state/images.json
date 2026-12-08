@@ -1,183 +1,4 @@
 {
-"https://justthenews.com/government/security/f-16-fighter-jet-pilot-rescued-after-plane-goes-down-near-strait-hormuz": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/Jie-Cai-_Jacky_-Liang-640x335.jpeg",
-"w": 640,
-"h": 335,
-"credit": "Jiming Wu\\/GoFundMe",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.washingtonexaminer.com/news/white-house/4824111/trump-california-santiago-peak-john-wayne/": {
-"v": 2,
-"photo": {
-"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26339058159092.jpg?resize=1200,683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26339000770524-e1796441526315.jpg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.bbc.co.uk/news/articles/ckr5g7840j06o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.jpost.com/diaspora/article-917159": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749296",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c3zxv7r15wpno": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GS0M4MEw4OXY4QlkzaEp3NzZyZElqczd6aV9DZUNNcERCd3ZIV3QydzVMZk52T1dYUVkwbXNSdFB1Ty1KejZGNHh2ZFZGYUtLd1A4N1lIOEh0SHVQRnI4N1pYLUNFMVk?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.theguardian.com/sport/2026/dec/04/florida-gators-womens-basketball-moriah-murray-altercation": {
-"v": 2,
-"photo": {
-"img": "https://i.guim.co.uk/img/media/89b74226767ca5846cd8a7e6b57895aaf02120c0/60_0_4499_3600/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=1d1ce8741fe0e6437dccc8e2a1583a1b",
-"w": 700,
-"h": 560,
-"credit": "Don Juan Moore/Getty Images",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTlxa3VKNW1tN1NPLXQ1YndyS0RUNHQ1Sk93NXN4WlIzQlNKV2o1bFY2SHFvZ2FJNzFnemVPY3cxYnBBaVRXT2tuUHRSNkNzYWxyd3BBNEEwYnRJUEMzRVhqNEszajZEQUtyV05kMU1XTDg4X3pIV21WSWcyamE3eWtubDFnYUpG?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.thecentersquare.com/national/article_251210a1-165d-4bb5-9703-7b0fc8dc02b2.html": {
-"v": 2,
-"photo": {
-"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/f/29/f292c71d-8d6b-4c0d-a445-8cea73b24db6/68d828563d017.image.jpg?crop=1200%2C630%2C0%2C22",
-"w": 1200,
-"h": 630,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": {
-"v": 2,
-"photo": {
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-"w": 1200,
-"h": 624,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.thefp.com/p/orwell-in-the-courtroom": {
-"v": 2,
-"photo": {
-"img": "https://substackcdn.com/image/fetch/$s_!a-qc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F556692fe-6757-423e-b9bf-8e66228f9d45_1024x683.jpeg",
-"w": 1024,
-"h": 683,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://unherd.com/2026/12/in-defence-of-the-leather-jacket/?edition=us": {
-"v": 2,
-"photo": {
-"img": "https://unherd.com/wp-content/uploads/2026/12/GettyImages-930259646.jpg",
-"w": 1024,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://www.outdoorlife.com/hunting/this-big-buck-developed-a-bizarre-strategy-for-escaping-deer-drives/": {
-"v": 2,
-"photo": {
-"img": "https://www.outdoorlife.com/wp-content/uploads/2024/04/whitetail_buck_flagging_tail.jpg?quality=85",
-"w": 2000,
-"h": 1174,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
-"https://nypost.com/2026/12/04/us-news/babysitters-hubby-refuses-her-pleas-to-call-911-after-florida-tot-3-gets-head-fatally-stuck-in-play-kitchen-docs/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151038189.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-05T04:33:35.887850+00:00"
-},
 "https://justthenews.com/government/congress/firing-execution-fort-hood-shooter-nidal-hasan-take-place-saturday": {
 "v": 2,
 "photo": null,
@@ -1910,5 +1731,212 @@
 "via": "page"
 },
 "checked": "2026-12-07T23:55:01.803010+00:00"
+},
+"https://justthenews.com/politics-policy/all-things-trump/watch-live-trump-speaks-reporters-red-carpet-kennedy-center-honors": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/president-trump-arch-1.jpg?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.washingtonexaminer.com/news/justice/4825997/judge-halts-trump-release-additional-usaid-files/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/AP26058696996372.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338526999567-e1796410948268.jpg?w=900",
+"w": 900,
+"h": 505,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cj5y177legd0o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.breitbart.com/politics/2026/12/07/jd-vance-rejects-conservative-socialist-label/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/AP26341664864126-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "AP Photo\\/Julia Demaree Nikhinson",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.bloomberg.com/news/articles/2026-12-08/airline-profit-set-to-decline-in-2027-on-record-jet-fuel-bill": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748779",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://reason.com/volokh/2026/12/08/open-thread-412/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/d5fdba6d75da58ee31f4d049f4a0aa4ae3e1be48/450_0_4484_3589/master/4484.jpg?width=700&quality=85&auto=format&fit=max&s=1dc195a2e98f04f023c49d917a87b323",
+"w": 700,
+"h": 560,
+"credit": "Steph Chambers/Getty Images",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-december-3-2026.jpg?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFo5VHNvd0NQZ0ZwREM3YkZfb1RtQUJPNjBJb3ZUSS13bGphUVREYWgtN0VqN3FscGhoQ3dlRXpPWS1nNUJ5OXp6ZnR2TFBaczNBLWhxUXdYMkw1NkFPUnJpRkRIblViS3dpQU5xQzBnekRKZVhGdzlmZXRQNnlOekNXRXJERnB3WHo2amttWlhmOTVVYTZGVVJ1VlZjRDR1?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/": {
+"v": 2,
+"photo": {
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+"w": 1152,
+"h": 648,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave": {
+"v": 2,
+"photo": {
+"img": "https://substackcdn.com/image/fetch/$s_!8dK0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b161672-e770-487f-92d4-622e105e31d4_1024x683.jpeg",
+"w": 1024,
+"h": 683,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+"w": 1008,
+"h": 524,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5315184.jpg?imageId=5315184&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c6qxv55882z1o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
+"w": 976,
+"h": 548,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://nypost.com/2026/12/08/us-news/moment-las-vegas-cops-find-missing-nyc-grandma-alisa-goods-in-drainage-ditch-bodycam/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151390794.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
+},
+"https://www.foxbusiness.com/economy/post-recalls-cereals-sold-walmart-aldi-amazon-after-reports-choking-dental-injuries": {
+"v": 2,
+"photo": {
+"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/recalled-bowl-cereals-post.png",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-08T08:57:42.618072+00:00"
 }
 }
