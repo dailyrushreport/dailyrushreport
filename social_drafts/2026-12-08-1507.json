@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-08-1507.json",
+  "created": "2026-12-08T21:07:33.416667+00:00",
+  "created_ct": "Tue Dec 8, 2026 3:07 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "For the first time since Nazi Germany, the far right will run a German state",
+    "original_headline": "For the first time since Nazi Germany, the far right will run a German state",
+    "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+    "source": "Axios",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "For the first time since Nazi Germany, the far right will run a German state. (Axios) https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 154,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "For the first time since Nazi Germany, the far right will run a German state. Story via Axios. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

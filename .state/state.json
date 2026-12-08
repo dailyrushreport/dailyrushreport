@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
   "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
   "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
   "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
   "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/",
   "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-  "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money"
+  "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+  "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era"
  ],
  "current_lead": {
-  "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
-  "since": "2026-12-08T08:57:42.618072+00:00"
+  "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+  "since": "2026-12-08T21:07:33.416667+00:00"
  },
- "last_build": "2026-12-08T08:57:42.618072+00:00",
+ "last_build": "2026-12-08T21:07:33.416667+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok (fallback)",
+  "Washington Times World": "ok",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok (fallback)",
+  "Washington Times Politics": "ok",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -70,17 +70,17 @@
   "Outdoor Life": "ok",
   "Art of Manliness": "ok",
   "IEEE Spectrum": "ok",
-  "The Register": "ok",
+  "The Register": "FAILED (ParseError: not well-formed (invalid token): line 7, column 22) - used cache from 2026-12-08T08:57Z",
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-07T23:55Z",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-07T23:55Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok (fallback)",
+  "Gary Taubes": "ok",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/05/as-california-billionaire-tax-fizzles-democrats-plan-taxes-on-wealthy.html",
   "https://www.axios.com/2026/11/05/justice-department-midterms-harmeet-dhillon-steps-down",
   "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo",
   "https://www.breitbart.com/politics/2026/11/05/president-trump-votes-for-alaskas-fake-dan-sullivan-should-go-to-real-dan-sullivan-no-other-fair-solution/",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
   "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/",
   "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-  "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money"
+  "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+  "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era"
  ]
 }
