@@ -1,17 +1,17 @@
-# Social drafts — Tue Dec 8, 2026 11:57 PM CT
+# Social drafts — Wed Dec 9, 2026 1:54 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-08-2357.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-09-1354.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Stock futures slip as traders await Fed interest rate decision: Live updates  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html  
+Lead: Delaware site picked to host Biden presidential library asks not to be chosen  
+Outlet: Fox News  
+Link: https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 153/280 chars (X counting)
+## X — status: pending_approval · 158/280 chars (X counting)
 
 ```
-Stock futures slip as traders await Fed interest rate decision: Live updates. (CNBC) https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html
+Delaware site picked to host Biden presidential library asks not to be chosen. (Fox News) https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Stock futures slip as traders await Fed interest rate decision: Live updates. Story via CNBC. Link in bio.
+Delaware site picked to host Biden presidential library asks not to be chosen. Story via Fox News. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
   "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
   "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
   "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
   "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
-  "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+  "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+  "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-  "since": "2026-12-09T05:57:38.056089+00:00"
+  "url": "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
+  "since": "2026-12-09T19:54:02.738991+00:00"
  },
- "last_build": "2026-12-09T05:57:38.056089+00:00",
+ "last_build": "2026-12-09T19:54:02.738991+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-07T23:55Z",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "FAILED (HTTPError: HTTP Error 503: Service Unavailable; youtube page ValueError: no ytInitialData) - used cache from 2026-12-08T21:07Z",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo",
   "https://www.breitbart.com/politics/2026/11/05/president-trump-votes-for-alaskas-fake-dan-sullivan-should-go-to-real-dan-sullivan-no-other-fair-solution/",
   "https://www.washingtonexaminer.com/news/supreme-court/4794552/pirro-office-investigation-supreme-court-dobbs-leak/",
   "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
   "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
-  "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+  "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+  "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen"
  ]
 }

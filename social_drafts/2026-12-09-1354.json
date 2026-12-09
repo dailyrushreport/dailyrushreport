@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-09-1354.json",
+  "created": "2026-12-09T19:54:02.738991+00:00",
+  "created_ct": "Wed Dec 9, 2026 1:54 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Delaware site picked to host Biden presidential library asks not to be chosen",
+    "original_headline": "Delaware site picked to host Biden presidential library asks not to be chosen",
+    "url": "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
+    "source": "Fox News",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Delaware site picked to host Biden presidential library asks not to be chosen. (Fox News) https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 158,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Delaware site picked to host Biden presidential library asks not to be chosen. Story via Fox News. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
