@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-08-2357.json",
+  "created": "2026-12-09T05:57:38.056089+00:00",
+  "created_ct": "Tue Dec 8, 2026 11:57 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "original_headline": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Stock futures slip as traders await Fed interest rate decision: Live updates. (CNBC) https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 153,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Stock futures slip as traders await Fed interest rate decision: Live updates. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
