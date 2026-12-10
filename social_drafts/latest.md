@@ -1,17 +1,17 @@
-# Social drafts — Wed Dec 9, 2026 1:54 PM CT
+# Social drafts — Thu Dec 10, 2026 2:39 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-09-1354.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-10-0239.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Delaware site picked to host Biden presidential library asks not to be chosen  
-Outlet: Fox News  
-Link: https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen  
+Lead: Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 158/280 chars (X counting)
+## X — status: pending_approval · 177/280 chars (X counting)
 
 ```
-Delaware site picked to host Biden presidential library asks not to be chosen. (Fox News) https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen
+Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record. (CNBC) https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Delaware site picked to host Biden presidential library asks not to be chosen. Story via Fox News. Link in bio.
+Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

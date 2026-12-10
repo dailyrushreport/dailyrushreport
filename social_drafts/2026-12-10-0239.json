@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-10-0239.json",
+  "created": "2026-12-10T08:39:46.287443+00:00",
+  "created_ct": "Thu Dec 10, 2026 2:39 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+    "original_headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+    "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record. (CNBC) https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 177,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

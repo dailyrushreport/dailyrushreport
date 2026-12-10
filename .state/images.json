@@ -1,190 +1,4 @@
 {
-"https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/woman-in-hospital.jpg?ve=1&tl=1",
-"w": 931,
-"h": 523,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://justthenews.com/government/federal-agencies/us-strikes-disables-iran-linked-tanker-gulf-oman": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.dailysignal.com/2026/12/06/cia-director-on-nation-security/": {
-"v": 2,
-"photo": {
-"img": "https://static.dailysignalmedia.org/2026/12/GettyImages-2269582622.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://dailycaller.com/2026/12/06/colorado-lauren-boebert-announces-decision-not-seek-reelection-fox-news": {
-"v": 2,
-"photo": {
-"img": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/GettyImages-2264350748.jpg",
-"w": 1280,
-"h": 549,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1782781855&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.thefp.com/p/the-grossly-inaccurate-settler-violence": {
-"v": 2,
-"photo": {
-"img": "https://substack-post-media.s3.amazonaws.com/public/images/d58f2ee2-8bfe-4807-a548-e0b657ffbfd5_1024x683.jpeg",
-"w": 1024,
-"h": 683,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.bbc.co.uk/news/articles/cje39dnq1lplo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.jpost.com/israel-news/culture/article-917335": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749546",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/3d-printed-robot-hand.jpg?ve=1&tl=1",
-"w": 931,
-"h": 523,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.artofmanliness.com/strength/fitness/5-lessons-from-the-iron/": {
-"v": 2,
-"photo": {
-"img": "https://www.artofmanliness.com/wp-content/uploads/2023/12/iron-lessons-thumb.jpg",
-"w": 600,
-"h": 369,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://nypost.com/2026/12/06/sports/peter-rosenberg-set-to-leave-espn-new-york-with-next-chapter-possibly-in-works/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FUntitled-3.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-41.png?w=900",
-"w": 898,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://unherd.com/2026/12/europe-is-sleepwalking-into-war-with-russia/?edition=us": {
-"v": 2,
-"photo": {
-"img": "https://unherd.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-06T130245.188.jpg",
-"w": 1920,
-"h": 1280,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/ef5f52e8-alef-flying-car-1.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.outdoorlife.com/hunting/old-mule-deer-bucks-are-smarter/": {
-"v": 2,
-"photo": {
-"img": "https://www.outdoorlife.com/wp-content/uploads/2026/12/muledeeropener.jpg?quality=85",
-"w": 2000,
-"h": 1309,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
-"https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover": {
-"v": 2,
-"photo": {
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-"w": 1200,
-"h": 624,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-07T01:21:23.652257+00:00"
-},
 "https://justthenews.com/nation/states/center-square/texas-democrats-demand-answers-after-fourth-ice-shooting-texas": {
 "v": 2,
 "photo": null,
@@ -1540,5 +1354,222 @@
 "via": "feed"
 },
 "checked": "2026-12-09T19:54:02.738991+00:00"
+},
+"https://justthenews.com/government/congress/house-democrats-approve-committee-leadership-term-limits": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-fbi-kash-patel.jpg?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.breitbart.com/clips/2026/12/09/democrat-khanna-republican-massie-both-mulling-2028-presidential-runs/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/Democrat-Khanna-Republican-Massie-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "Screenshot\\/CNN",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnRsN1ZHVzZrOVV0blkzYVc4aTl0Wl8tYjd5U283Z2gtNlliOFVoZjhlcl9BcUZUQ250UjV2LXhqTzltTEdCbHhYbTVUQ3pyRjA4TTVRZ2pmcUV6UVV0eDdKeHo2TXBrYTd3XzVUeDhzNGFuRV9TbTF4WVFRNUF5eU5meUczbG01a0Z4OVZtWjBPTk9HSWJUVHoyNzFmdFVBVTcxZWdCdGh6MXVienMtdWxWRkNZUnlxTE42dkFXUTNkOEU?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://thehill.com/homenews/senate/6269737-mitch-mcconnell-senate-return/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/mcconnellmitch_091426gn11_w.jpg?w=900",
+"w": 900,
+"h": 505,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.foxbusiness.com/business-leaders/nvidia-slashes-embattled-ceo-jensen-huangs-salary-1-following-reinstatement": {
+"v": 2,
+"photo": {
+"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/jensen-huang-senate-testimony-01.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.jpost.com/diaspora/article-917706": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750064",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://thedispatch.com/article/senate-democrats-filibuster-debate/": {
+"v": 2,
+"photo": {
+"img": "https://thedispatch.com/wp-content/uploads/2026/12/warren-fetterman-congress.jpg?w=1024",
+"w": 1024,
+"h": 646,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTkxGaFlQWkFhQXRwV092Ull5V2U1eW5rNmZ2TFZ0OTVQenljeDVucnkySlpjdHZoaU1jcEQzMkxtZmhsdVNaUFNOcGd6MHlOcHdoOGVMLXVkczhyOW1DTXZjdHVJV2c2T09PZjBUa3ZmQ3c5UjFnU3hHQmV0VUZ1RFdfZ3Z0QWpzMkp3?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108567898-1796863963073-gettyimages-73399197-Huty16059149.jpeg?v=1796863973&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://reason.com/volokh/2026/12/10/open-thread-414/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&strip=all&crop=0,10.798320425817,100,78.403359148365",
+"w": 900,
+"h": 469,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+"w": 1200,
+"h": 627,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/ai-toy-safety-failures-001.jpg?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/VQYYzd4BCgY3ny2XCAWvFD-1920-80.jpg",
+"w": 1920,
+"h": 1080,
+"credit": "NASA/Sandra Joseph, Robert Murray, Chris Lynch",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5315749.jpg?imageId=5315749&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/": {
+"v": 2,
+"photo": {
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+"w": 768,
+"h": 589,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://nypost.com/2026/12/10/media/hillary-clinton-says-trump-deserves-some-credit-for-securing-border-but-deported-fewer-than-clinton-obama/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151621627.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/249762.jpg?imageId=249762&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
+},
+"https://www.outdoorlife.com/conservation/blm-sells-contested-leases-colorado/": {
+"v": 2,
+"photo": {
+"img": "https://www.outdoorlife.com/wp-content/uploads/2026/12/elk_calf.jpg?quality=85&w=2048",
+"w": 2048,
+"h": 1152,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-10T08:39:46.287443+00:00"
 }
 }
