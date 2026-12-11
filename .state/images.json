@@ -1,211 +1,4 @@
 {
-"https://justthenews.com/politics-policy/all-things-trump/watch-live-trump-speaks-reporters-red-carpet-kennedy-center-honors": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/president-trump-arch-1.jpg?ve=1&tl=1",
-"w": 931,
-"h": 523,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.washingtonexaminer.com/news/justice/4825997/judge-halts-trump-release-additional-usaid-files/": {
-"v": 2,
-"photo": {
-"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/AP26058696996372.jpg?resize=1200,683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338526999567-e1796410948268.jpg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.bbc.co.uk/news/articles/cj5y177legd0o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg",
-"w": 976,
-"h": 549,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.breitbart.com/politics/2026/12/07/jd-vance-rejects-conservative-socialist-label/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/AP26341664864126-640x335.jpg",
-"w": 640,
-"h": 335,
-"credit": "AP Photo\\/Julia Demaree Nikhinson",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-08/airline-profit-set-to-decline-in-2027-on-record-jet-fuel-bill": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748779",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://reason.com/volokh/2026/12/08/open-thread-412/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl": {
-"v": 2,
-"photo": {
-"img": "https://i.guim.co.uk/img/media/d5fdba6d75da58ee31f4d049f4a0aa4ae3e1be48/450_0_4484_3589/master/4484.jpg?width=700&quality=85&auto=format&fit=max&s=1dc195a2e98f04f023c49d917a87b323",
-"w": 700,
-"h": 560,
-"credit": "Steph Chambers/Getty Images",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-december-3-2026.jpg?ve=1&tl=1",
-"w": 931,
-"h": 523,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFo5VHNvd0NQZ0ZwREM3YkZfb1RtQUJPNjBJb3ZUSS13bGphUVREYWgtN0VqN3FscGhoQ3dlRXpPWS1nNUJ5OXp6ZnR2TFBaczNBLWhxUXdYMkw1NkFPUnJpRkRIblViS3dpQU5xQzBnekRKZVhGdzlmZXRQNnlOekNXRXJERnB3WHo2amttWlhmOTVVYTZGVVJ1VlZjRDR1?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/": {
-"v": 2,
-"photo": {
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
-"w": 1152,
-"h": 648,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave": {
-"v": 2,
-"photo": {
-"img": "https://substackcdn.com/image/fetch/$s_!8dK0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b161672-e770-487f-92d4-622e105e31d4_1024x683.jpeg",
-"w": 1024,
-"h": 683,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox": {
-"v": 2,
-"photo": {
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-"w": 1008,
-"h": 524,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/5315184.jpg?imageId=5315184&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c6qxv55882z1o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://nypost.com/2026/12/08/us-news/moment-las-vegas-cops-find-missing-nyc-grandma-alisa-goods-in-drainage-ditch-bodycam/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151390794.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
-"https://www.foxbusiness.com/economy/post-recalls-cereals-sold-walmart-aldi-amazon-after-reports-choking-dental-injuries": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/recalled-bowl-cereals-post.png",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-08T08:57:42.618072+00:00"
-},
 "https://justthenews.com/government/security/chinese-ceo-acting-behalf-megaspeed-diverted-nvidia-ai-chips-china-indictment": {
 "v": 2,
 "photo": null,
@@ -1382,5 +1175,244 @@
 "via": "page"
 },
 "checked": "2026-12-11T02:09:22.514310+00:00"
+},
+"https://justthenews.com/government/federal-agencies/rubio-drops-surprise-announcement-bringing-major-government-process": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Screenshot-2026-12-11-122840.png?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.dailysignal.com/2026/12/11/hanson-new-york-needs-justice-not-lecture-white-supremacy/": {
+"v": 2,
+"photo": {
+"img": "https://static.dailysignalmedia.org/2026/12/261211-Amanda_Gorman.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.breitbart.com/sports/2026/12/10/protect-college-sports-act-fails-advance-house-representatives/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/Chip-Somodevilla_Getty-Images-2-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "Chip Somodevilla\\/Getty Images",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/0aacef2aa651be6c08513f24979896bcdb86f1f2/673_0_4889_3910/master/4889.jpg?width=700&quality=85&auto=format&fit=max&s=c6aa2698503f7bda4a8217e1f05f23b6",
+"w": 700,
+"h": 560,
+"credit": "Rebecca Noble/Reuters",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline": {
+"v": 2,
+"photo": {
+"img": "https://images.axios.com/B-m2kgfKYFD3SaiNgqymeG1KSi4=/0x0:7222x4062/1366x768/2026/12/11/1797005072355.jpeg",
+"w": 1366,
+"h": 768,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cm8792v3zn8lo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg",
+"w": 976,
+"h": 548,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.washingtonexaminer.com/news/crime/4831167/illegal-immigrants-honduras-evaded-ice-charges-crash/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2023/12/asylum-seekers-060319-e1797007924569.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.nationalreview.com/article/obama-tries-to-fix-a-patriotism-deficit-he-made-worse": {
+"v": 2,
+"photo": {
+"img": "https://www.nationalreview.com/images/scms/yu68q2re/production/6979df145cca53e5d8855246d717c48932e32f60-2057x1200.jpg?w=600",
+"w": 600,
+"h": 350,
+"credit": "Ty Wright/Getty Images",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c3n0lvylpgevo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+"w": 976,
+"h": 548,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.thecentersquare.com/nevada/article_4726e8db-963f-44b6-99f9-7d70c6b2a24e.html": {
+"v": 2,
+"photo": {
+"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/7/52/752835a7-8ea5-4988-8631-b39905322492/68d7ff6989041.image.jpg?crop=1200%2C630%2C0%2C22",
+"w": 1200,
+"h": 630,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwamlIVnpjWlhpd1FuQ2VSTUctdUF2VEFYa0F0X2hyMVdHT3RQYUZqZlRYUUpHUERCSnZTendBalMtWEZpRl94VUJDcEw4RnY3ZDZzYkMxQmlUelNC?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://reason.com/volokh/2026/12/11/our-friend-with-the-attractive-busty-jewess-problem-loses-pseudonymity-appeal-in-third-circuit/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.jpost.com/middle-east/isis-threat/article-917880": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747942",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/": {
+"v": 2,
+"photo": {
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
+"w": 1152,
+"h": 648,
+"credit": "Jonathan Gitlin",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/106893116-1623077055881-gettyimages-1233318272-STITCH_FIX_EARNS.jpeg?v=1754661397&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+"w": 1200,
+"h": 627,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+"w": 1200,
+"h": 624,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo": {
+"v": 2,
+"photo": {
+"img": "https://spectrum.ieee.org/media-library/image.png?id=68906533&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+"w": 1200,
+"h": 600,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/aQy3RRbgQB8JBafJZey9bK-2000-80.jpg",
+"w": 2000,
+"h": 1125,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5309512.jpg?imageId=5309512&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
+},
+"https://nypost.com/2026/12/11/us-news/crossing-gates-were-down-when-lirr-train-fatally-struck-long-island-teacher-source-said/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151818292.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-11T18:26:59.185291+00:00"
 }
 }
