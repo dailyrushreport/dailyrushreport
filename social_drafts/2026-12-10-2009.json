@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-10-2009.json",
+  "created": "2026-12-11T02:09:22.514310+00:00",
+  "created_ct": "Thu Dec 10, 2026 8:09 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Report: Kamala Harris to Endorse, Fundraise for Alexandria Ocasio-Cortez’s 2028 Senate Bid",
+    "original_headline": "Report: Kamala Harris to Endorse, Fundraise for Alexandria Ocasio-Cortez’s 2028 Senate Bid",
+    "url": "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
+    "source": "Breitbart",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Report: Kamala Harris to Endorse, Fundraise for Alexandria Ocasio-Cortez’s 2028 Senate Bid. (Breitbart) https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 172,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Report: Kamala Harris to Endorse, Fundraise for Alexandria Ocasio-Cortez’s 2028 Senate Bid. Story via Breitbart. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

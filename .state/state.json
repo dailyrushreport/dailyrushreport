@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
   "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
   "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
   "https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/",
@@ -19,13 +18,14 @@
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
-  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
+  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+  "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-  "since": "2026-12-10T08:39:46.287443+00:00"
+  "url": "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
+  "since": "2026-12-11T02:09:22.514310+00:00"
  },
- "last_build": "2026-12-10T08:39:46.287443+00:00",
+ "last_build": "2026-12-11T02:09:22.514310+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -74,7 +74,7 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-10T08:39Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/news/supreme-court/4794552/pirro-office-investigation-supreme-court-dobbs-leak/",
   "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo",
   "https://www.breitbart.com/politics/2026/11/05/harmeet-dhillon-resigns-as-head-dojs-civil-rights-division-more-departures-expected-to-follow/",
   "https://thehill.com/policy/defense/6203115-hegseth-tennessee-senate-seat-blackburn/",
@@ -291,6 +290,7 @@
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
-  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
+  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+  "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/"
  ]
 }
