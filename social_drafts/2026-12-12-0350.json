@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-12-0350.json",
+  "created": "2026-12-12T09:50:08.625401+00:00",
+  "created_ct": "Sat Dec 12, 2026 3:50 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Senate passes funding bill to avert US government shutdown",
+    "original_headline": "Senate passes funding bill to avert US government shutdown",
+    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Senate passes funding bill to avert US government shutdown. (BBC) https://www.bbc.co.uk/news/articles/cwj0538ngd21o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 134,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Senate passes funding bill to avert US government shutdown. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

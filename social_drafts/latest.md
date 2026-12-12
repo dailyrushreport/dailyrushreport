@@ -1,17 +1,17 @@
-# Social drafts — Fri Dec 11, 2026 12:27 PM CT
+# Social drafts — Sat Dec 12, 2026 3:50 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-11-1227.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-12-0350.json x` or `... instagram` (prints the final text to copy).
 
-Lead: God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie  
+Lead: Senate passes funding bill to avert US government shutdown  
 Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cm8792v3zn8lo  
+Link: https://www.bbc.co.uk/news/articles/cwj0538ngd21o  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 157/280 chars (X counting)
+## X — status: pending_approval · 134/280 chars (X counting)
 
 ```
-God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie. (BBC) https://www.bbc.co.uk/news/articles/cm8792v3zn8lo
+Senate passes funding bill to avert US government shutdown. (BBC) https://www.bbc.co.uk/news/articles/cwj0538ngd21o
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie. Story via BBC. Link in bio.
+Senate passes funding bill to avert US government shutdown. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
