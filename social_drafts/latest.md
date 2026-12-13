@@ -1,17 +1,17 @@
-# Social drafts — Sat Dec 12, 2026 3:50 AM CT
+# Social drafts — Sat Dec 12, 2026 7:39 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-12-0350.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-12-1939.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Senate passes funding bill to avert US government shutdown  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cwj0538ngd21o  
+Lead: Israeli Prime Minister Gadi Eisenkot Taps Veteran Diplomat Ron Prosor as Ambassador to U.S.  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 134/280 chars (X counting)
+## X — status: pending_approval · 172/280 chars (X counting)
 
 ```
-Senate passes funding bill to avert US government shutdown. (BBC) https://www.bbc.co.uk/news/articles/cwj0538ngd21o
+Israeli Prime Minister Gadi Eisenkot Taps Veteran Diplomat Ron Prosor as Ambassador to U.S. (Breitbart) https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Senate passes funding bill to avert US government shutdown. Story via BBC. Link in bio.
+Israeli Prime Minister Gadi Eisenkot Taps Veteran Diplomat Ron Prosor as Ambassador to U.S. Story via Breitbart. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
