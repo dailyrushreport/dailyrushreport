@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
   "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf",
   "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
   "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
@@ -19,13 +18,14 @@
   "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
   "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
   "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-  "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/"
+  "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/",
+  "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/"
  ],
  "current_lead": {
-  "url": "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/",
-  "since": "2026-12-13T01:39:52.206780+00:00"
+  "url": "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/",
+  "since": "2026-12-13T15:12:36.343230+00:00"
  },
- "last_build": "2026-12-13T01:39:52.206780+00:00",
+ "last_build": "2026-12-13T15:12:36.343230+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/06/health/wisconsin-infant-dies-of-measles-as-state-sees-first-death-from-disease-since-1990/",
   "https://www.bbc.co.uk/news/articles/c6e3xxwk3k11o",
   "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
   "https://www.cnbc.com/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html",
@@ -291,6 +290,7 @@
   "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
   "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
   "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-  "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/"
+  "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/",
+  "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/"
  ]
 }
