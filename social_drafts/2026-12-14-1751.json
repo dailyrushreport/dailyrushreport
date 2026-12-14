@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-14-1751.json",
+  "created": "2026-12-14T23:50:59.878390+00:00",
+  "created_ct": "Mon Dec 14, 2026 5:51 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Judge dismisses criminal leak case against James Comey",
+    "original_headline": "Judge dismisses criminal leak case against James Comey",
+    "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Judge dismisses criminal leak case against James Comey. (CNBC) https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 131,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Judge dismisses criminal leak case against James Comey. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
