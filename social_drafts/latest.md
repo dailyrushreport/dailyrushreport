@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 13, 2026 9:12 AM CT
+# Social drafts — Sun Dec 13, 2026 11:47 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-13-0912.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-13-2347.json x` or `... instagram` (prints the final text to copy).
 
-Lead: LA goes red as democratic socialist Nithya Raman prepares to take power  
-Outlet: NY Post  
-Link: https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/  
+Lead: Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'  
+Outlet: Fox News  
+Link: https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 151/280 chars (X counting)
+## X — status: pending_approval · 188/280 chars (X counting)
 
 ```
-LA goes red as democratic socialist Nithya Raman prepares to take power. (NY Post) https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/
+Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'. (Fox News) https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-LA goes red as democratic socialist Nithya Raman prepares to take power. Story via NY Post. Link in bio.
+Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'. Story via Fox News. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
