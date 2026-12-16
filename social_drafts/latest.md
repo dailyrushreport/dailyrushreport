@@ -1,17 +1,17 @@
-# Social drafts — Wed Dec 16, 2026 2:14 AM CT
+# Social drafts — Wed Dec 16, 2026 1:01 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-16-0214.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-16-1301.json x` or `... instagram` (prints the final text to copy).
 
-Lead: ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not  
+Lead: Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology  
 Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html  
+Link: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 148/280 chars (X counting)
+## X — status: pending_approval · 169/280 chars (X counting)
 
 ```
-‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not. (CNBC) https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html
+Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology. (CNBC) https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not. Story via CNBC. Link in bio.
+Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

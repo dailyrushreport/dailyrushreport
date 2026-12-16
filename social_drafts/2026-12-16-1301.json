@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-16-1301.json",
+  "created": "2026-12-16T19:01:34.252698+00:00",
+  "created_ct": "Wed Dec 16, 2026 1:01 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+    "original_headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+    "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology. (CNBC) https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 169,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
