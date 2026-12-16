@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
   "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
   "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
   "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/",
   "https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men",
   "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-  "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory"
+  "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
+  "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
  ],
  "current_lead": {
-  "url": "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
-  "since": "2026-12-15T17:32:07.487924+00:00"
+  "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+  "since": "2026-12-16T08:14:36.242711+00:00"
  },
- "last_build": "2026-12-15T17:32:07.487924+00:00",
+ "last_build": "2026-12-16T08:14:36.242711+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,7 +51,7 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-14T23:50Z",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/06/chris-murphy-stroke-hospital-senate.html",
   "https://thehill.com/homenews/state-watch/6205559-houston-mayor-ice-cooperation/",
   "https://www.washingtonexaminer.com/policy/immigration/4796344/houston-mayor-limits-police-cooperation-ice/",
   "https://nypost.com/2026/11/07/us-news/houston-mayor-john-whitmire-reverses-course-on-ice-cooperation-after-blue-wave-crashes-in-texas/",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/",
   "https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men",
   "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-  "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory"
+  "https://www.foxbusiness.com/fox-news-tech/apple-ships-first-us-assembled-mac-minis-houston-factory",
+  "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
  ]
 }

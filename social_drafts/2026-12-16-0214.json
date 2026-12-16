@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-16-0214.json",
+  "created": "2026-12-16T08:14:36.242711+00:00",
+  "created_ct": "Wed Dec 16, 2026 2:14 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+    "original_headline": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+    "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not. (CNBC) https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 148,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
