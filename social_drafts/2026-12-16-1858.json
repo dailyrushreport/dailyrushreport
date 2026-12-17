@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-16-1858.json",
+  "created": "2026-12-17T00:58:42.804994+00:00",
+  "created_ct": "Wed Dec 16, 2026 6:58 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+    "original_headline": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+    "url": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+    "source": "Washington Examiner",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing. (Washington Examiner) https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 177,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing. Story via Washington Examiner. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
