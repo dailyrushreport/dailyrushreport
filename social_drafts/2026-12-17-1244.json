@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-17-1244.json",
+  "created": "2026-12-17T18:44:50.977865+00:00",
+  "created_ct": "Thu Dec 17, 2026 12:44 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "original_headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel. (CNBC) https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 180,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
