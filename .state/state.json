@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
   "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
@@ -19,13 +18,14 @@
   "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
   "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
-  "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
+  "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-  "since": "2026-12-17T18:44:50.977865+00:00"
+  "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+  "since": "2026-12-17T22:36:54.513841+00:00"
  },
- "last_build": "2026-12-17T18:44:50.977865+00:00",
+ "last_build": "2026-12-17T22:36:54.513841+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.foxnews.com/world/gunman-opens-fire-moving-car-european-tourist-hotspot-leaving-5-dead-12-wounded",
   "https://nypost.com/2026/11/07/us-news/trump-offers-ufc-boss-dana-white-role-of-white-house-press-secretary/",
   "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo",
   "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms",
@@ -291,6 +290,7 @@
   "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
   "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
-  "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
+  "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
  ]
 }
