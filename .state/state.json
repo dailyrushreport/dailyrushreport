@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
   "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/",
   "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
   "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
   "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
   "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
-  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+  "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-  "since": "2026-12-17T06:53:15.128590+00:00"
+  "url": "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
+  "since": "2026-12-17T13:53:10.726427+00:00"
  },
- "last_build": "2026-12-17T06:53:15.128590+00:00",
+ "last_build": "2026-12-17T13:53:10.726427+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok (youtube page)",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.breitbart.com/politics/2026/11/06/chris-murphy-to-miss-several-weeks-of-senate-votes-after-stroke/",
   "https://www.foxnews.com/politics/newsoms-death-row-commutations-spark-da-revolt-prosecutors-warn-legal-fight",
   "https://www.foxnews.com/world/gunman-opens-fire-moving-car-european-tourist-hotspot-leaving-5-dead-12-wounded",
   "https://nypost.com/2026/11/07/us-news/trump-offers-ufc-boss-dana-white-role-of-white-house-press-secretary/",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
   "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
   "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
-  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+  "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/"
  ]
 }
