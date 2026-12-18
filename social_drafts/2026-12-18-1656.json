@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-18-1656.json",
+  "created": "2026-12-18T22:56:28.242622+00:00",
+  "created_ct": "Fri Dec 18, 2026 4:56 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "original_headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. (BBC) https://www.bbc.co.uk/news/articles/ck1l00re22gyo\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 159,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

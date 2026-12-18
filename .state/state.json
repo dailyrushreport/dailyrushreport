@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
   "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
   "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
   "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
@@ -19,13 +18,14 @@
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
-  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+  "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-  "since": "2026-12-18T19:06:44.251436+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+  "since": "2026-12-18T22:56:28.242622+00:00"
  },
- "last_build": "2026-12-18T19:06:44.251436+00:00",
+ "last_build": "2026-12-18T22:56:28.242622+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "ok"
+  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-18T19:06Z"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/08/sports/notre-dame-fends-off-miami-as-another-no-1-team-falls-again/",
   "https://nypost.com/2026/11/08/media/podcasters-jennifer-welch-angie-sullivan-apologize-after-laughing-at-insensitive-charlie-kirk-joke/",
   "https://thehill.com/homenews/administration/6206479-dana-white-trump-press-secretary/",
   "https://nypost.com/2026/11/08/betting/betmgm-bonus-code-postbet-get-up-to-1500-back-in-bonus-bets-for-jets-vs-chiefs/",
@@ -291,6 +290,7 @@
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
-  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+  "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
  ]
 }
