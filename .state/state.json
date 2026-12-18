@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
   "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
   "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-  "since": "2026-12-18T07:29:18.941768+00:00"
+  "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
+  "since": "2026-12-18T14:13:53.560026+00:00"
  },
- "last_build": "2026-12-18T07:29:18.941768+00:00",
+ "last_build": "2026-12-18T14:13:53.560026+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -36,7 +36,7 @@
   "Daily Caller": "ok",
   "Daily Wire": "ok",
   "Free Beacon": "ok",
-  "Breitbart": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-18T01:51Z",
+  "Breitbart": "ok",
   "Just the News": "ok",
   "RealClearPolitics": "ok",
   "The Free Press": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -80,7 +80,7 @@
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok",
+  "Gary Taubes": "ok (fallback)",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms",
   "https://www.breitbart.com/politics/2026/11/07/israeli-president-herzog-tasks-eisenkot-with-forming-government-in-setback-for-netanyahu/",
   "https://nypost.com/2026/11/08/sports/notre-dame-fends-off-miami-as-another-no-1-team-falls-again/",
   "https://nypost.com/2026/11/08/media/podcasters-jennifer-welch-angie-sullivan-apologize-after-laughing-at-insensitive-charlie-kirk-joke/",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/"
  ]
 }
