@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
   "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
   "https://www.breitbart.com/politics/2026/12/10/report-kamala-harris-to-endorse-fundraise-for-alexandria-ocasio-cortezs-2028-senate-bid/",
   "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/"
+  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
+  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
  ],
  "current_lead": {
-  "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
-  "since": "2026-12-18T14:13:53.560026+00:00"
+  "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+  "since": "2026-12-18T19:06:44.251436+00:00"
  },
- "last_build": "2026-12-18T14:13:53.560026+00:00",
+ "last_build": "2026-12-18T19:06:44.251436+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -74,7 +74,7 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-18T01:51Z",
+  "Zoe Harcombe": "ok",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.breitbart.com/politics/2026/11/07/israeli-president-herzog-tasks-eisenkot-with-forming-government-in-setback-for-netanyahu/",
   "https://nypost.com/2026/11/08/sports/notre-dame-fends-off-miami-as-another-no-1-team-falls-again/",
   "https://nypost.com/2026/11/08/media/podcasters-jennifer-welch-angie-sullivan-apologize-after-laughing-at-insensitive-charlie-kirk-joke/",
   "https://thehill.com/homenews/administration/6206479-dana-white-trump-press-secretary/",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/"
+  "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
+  "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
  ]
 }

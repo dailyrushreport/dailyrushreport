@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-18-1306.json",
+  "created": "2026-12-18T19:06:44.251436+00:00",
+  "created_ct": "Fri Dec 18, 2026 1:06 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+    "original_headline": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+    "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend. (CNBC) https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 155,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
