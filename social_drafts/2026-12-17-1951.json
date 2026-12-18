@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-17-1951.json",
+  "created": "2026-12-18T01:51:33.775705+00:00",
+  "created_ct": "Thu Dec 17, 2026 7:51 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "AG Blanche says he has no knowledge on Alice Huang indictment",
+    "original_headline": "AG Blanche says he has no knowledge on Alice Huang indictment",
+    "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+    "source": "Axios",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "AG Blanche says he has no knowledge on Alice Huang indictment. (Axios) https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 139,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "AG Blanche says he has no knowledge on Alice Huang indictment. Story via Axios. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

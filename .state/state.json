@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
   "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-  "since": "2026-12-17T22:36:54.513841+00:00"
+  "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+  "since": "2026-12-18T01:51:33.775705+00:00"
  },
- "last_build": "2026-12-17T22:36:54.513841+00:00",
+ "last_build": "2026-12-18T01:51:33.775705+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/07/us-news/trump-offers-ufc-boss-dana-white-role-of-white-house-press-secretary/",
   "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo",
   "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms",
   "https://www.breitbart.com/politics/2026/11/07/israeli-president-herzog-tasks-eisenkot-with-forming-government-in-setback-for-netanyahu/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
  ]
 }
