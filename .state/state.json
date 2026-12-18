@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://www.foxnews.com/politics/delaware-site-picked-host-biden-presidential-library-asks-not-be-chosen",
   "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
+  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
  ],
  "current_lead": {
-  "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-  "since": "2026-12-18T01:51:33.775705+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+  "since": "2026-12-18T07:29:18.941768+00:00"
  },
- "last_build": "2026-12-18T01:51:33.775705+00:00",
+ "last_build": "2026-12-18T07:29:18.941768+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -36,7 +36,7 @@
   "Daily Caller": "ok",
   "Daily Wire": "ok",
   "Free Beacon": "ok",
-  "Breitbart": "ok",
+  "Breitbart": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-18T01:51Z",
   "Just the News": "ok",
   "RealClearPolitics": "ok",
   "The Free Press": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok (fallback)",
+  "Washington Times World": "ok",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok (fallback)",
+  "Washington Times Politics": "ok",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -74,13 +74,13 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-18T01:51Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok (fallback)",
+  "Gary Taubes": "ok",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo",
   "https://www.foxnews.com/world/israeli-president-picks-netanyahu-rival-form-government-coalition-battle-looms",
   "https://www.breitbart.com/politics/2026/11/07/israeli-president-herzog-tasks-eisenkot-with-forming-government-in-setback-for-netanyahu/",
   "https://nypost.com/2026/11/08/sports/notre-dame-fends-off-miami-as-another-no-1-team-falls-again/",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
+  "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
  ]
 }

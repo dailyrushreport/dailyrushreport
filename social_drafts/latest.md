@@ -1,17 +1,17 @@
-# Social drafts — Thu Dec 17, 2026 7:51 PM CT
+# Social drafts — Fri Dec 18, 2026 1:29 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-17-1951.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-18-0129.json x` or `... instagram` (prints the final text to copy).
 
-Lead: AG Blanche says he has no knowledge on Alice Huang indictment  
-Outlet: Axios  
-Link: https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony  
+Lead: Trump says he has 'nothing to hide' after Congress overrides Epstein files veto  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 139/280 chars (X counting)
+## X — status: pending_approval · 155/280 chars (X counting)
 
 ```
-AG Blanche says he has no knowledge on Alice Huang indictment. (Axios) https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony
+Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. (BBC) https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-AG Blanche says he has no knowledge on Alice Huang indictment. Story via Axios. Link in bio.
+Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

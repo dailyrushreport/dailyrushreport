@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-18-0129.json",
+  "created": "2026-12-18T07:29:18.941768+00:00",
+  "created_ct": "Fri Dec 18, 2026 1:29 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "original_headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. (BBC) https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 155,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
