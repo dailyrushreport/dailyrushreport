@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
   "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
   "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/",
   "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
   "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-  "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+  "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+  "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
-  "since": "2026-12-19T01:49:29.770096+00:00"
+  "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+  "since": "2026-12-19T07:11:32.474309+00:00"
  },
- "last_build": "2026-12-19T01:49:29.770096+00:00",
+ "last_build": "2026-12-19T07:11:32.474309+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -70,7 +70,7 @@
   "Outdoor Life": "ok",
   "Art of Manliness": "ok",
   "IEEE Spectrum": "ok",
-  "The Register": "ok",
+  "The Register": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-19T01:49Z",
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://thehill.com/homenews/administration/6206479-dana-white-trump-press-secretary/",
   "https://nypost.com/2026/11/08/betting/betmgm-bonus-code-postbet-get-up-to-1500-back-in-bonus-bets-for-jets-vs-chiefs/",
   "https://www.washingtonexaminer.com/news/world/4796750/russia-targets-emergency-crews-ukraine-war/",
   "https://thehill.com/homenews/media/6206667-trump-shares-dana-white-cartoon/",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
   "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-  "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+  "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+  "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
  ]
 }
