@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/",
   "https://nypost.com/2026/12/13/us-news/la-braces-for-first-socialist-mayor-as-nithya-raman-takes-over-city-hall/",
   "https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men",
   "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
   "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
   "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html"
+  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+  "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-  "since": "2026-12-19T13:26:14.670423+00:00"
+  "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+  "since": "2026-12-19T17:45:16.277135+00:00"
  },
- "last_build": "2026-12-19T13:26:14.670423+00:00",
+ "last_build": "2026-12-19T17:45:16.277135+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -49,7 +49,7 @@
   "BBC": "ok",
   "WSJ Opinion": "ok",
   "The Jerusalem Post": "ok",
-  "The Times of Israel": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-19T07:11Z",
+  "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
   "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/news/world/4796750/russia-targets-emergency-crews-ukraine-war/",
   "https://thehill.com/homenews/media/6206667-trump-shares-dana-white-cartoon/",
   "https://www.foxnews.com/us/video-shows-small-plane-clip-pickup-truck-during-emergency-landing-busy-florida-road",
   "https://thehill.com/homenews/6207197-trump-dana-white-press-secretary-joke/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
   "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
   "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html"
+  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+  "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
  ]
 }

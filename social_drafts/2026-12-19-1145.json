@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-19-1145.json",
+  "created": "2026-12-19T17:45:16.277135+00:00",
+  "created_ct": "Sat Dec 19, 2026 11:45 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "original_headline": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus. (CNBC) https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 152,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
