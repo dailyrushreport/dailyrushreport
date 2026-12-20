@@ -1,188 +1,4 @@
 {
-"https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
-"w": 976,
-"h": 549,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.washingtonexaminer.com/news/campaigns/presidential/4837277/kamala-harris-actively-thinking-2028-president-run/": {
-"v": 2,
-"photo": {
-"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26306086002858.jpg?resize=1200,683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.breitbart.com/politics/2026/12/16/michelle-obama-recalls-getting-sex-toy-suggestions-from-daughters-and-their-friends-i-love-that-for-them/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/AP25014565132913-640x335.jpg",
-"w": 640,
-"h": 335,
-"credit": "AP Photo\\/Jacquelyn Martin",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/05/AP20254624331138-e1755175644469.jpg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia": {
-"v": 2,
-"photo": {
-"img": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=700&quality=85&auto=format&fit=max&s=5ca7b274872b4f4584f98f393edb7700",
-"w": 700,
-"h": 560,
-"credit": "Mark Schiefelbein/AP",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://justthenews.com/government/congress/house-ethics-committee-recommends-censuring-cuellar-accepting-gifts-foreign": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751211",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxPckRyLXRBcEUyWklXd3RhVzBSc2tIelNBQkFfbW55RXZyVFhxcWVQSGE2Mkw2TkVOQ3Q5SF96bmNzRU0tMHZOeFV3WDRHNlI5TmpuVkMtbmFRVTMxVG1La1FnQU9GWEFqaFRmbDIwbldyQVNPT1JnT1ZmYWYyVFpKTUw1MFFMMEw4VFF3QkVQdGl1TVVrNHdzMlJjM0JJUVJsX1RoWEFqUXV4Wm9wSWc?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108550948-1794573022571-gettyimages-2302630052-dji_20261029182210_0600_d_hkadcwbh.jpeg?v=1794573148&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGszbm9hVU5SZlpMeGFkTEhYTkoyV2p6bGs3TEwya09pbXUwemh6cmcwbmhwSnI5VUNtMzhPbkFwUzM0di01TXpfTm1yb1FnQlNod1psUU9zSFR6eXBWaUZtNnFuUHhONVNMaW5YZzY3bWlVR3o3ME85bFJsQWdpeWU1UmhfTlRIWEVYS1NTd2xna00?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://nypost.com/2026/12/17/us-news/newly-elected-mayor-sits-out-pledge-of-allegiance-during-swearing-in/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FUntitled-01-3-1.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/1624827.jpg?imageId=1624827&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/261466.jpg?imageId=261466&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission": {
-"v": 2,
-"photo": {
-"img": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-2560-80.jpg",
-"w": 2560,
-"h": 1440,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.thefp.com/p/fight-club-stop-all-the-clock-changes-daylight-savings": {
-"v": 2,
-"photo": {
-"img": "https://substack-post-media.s3.amazonaws.com/public/images/4c5ccbfa-d784-41c8-9105-47653cd5d6b6_2000x1125.jpeg",
-"w": 2000,
-"h": 1125,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
-"https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/10/google-hq-employees-building.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-17T06:53:15.128590+00:00"
-},
 "https://justthenews.com/government/congress/watch-live-commerces-lutnick-testifies-senate-banking-nvidia-ai-chips-export": {
 "v": 2,
 "photo": null,
@@ -1656,7 +1472,7 @@
 "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFX0FSd2tITDdCMWx6SEk4N1BNV2lZZWV4RTBMOWRqZnA2RGpFMlRaREFHOGJ3TkxRcEhnVThkbm5CTlhwbTd0OVZNVWFoc1RjaFQ4djhsTkJRRDRiYXpGZ3hXdGFPUFJsUVBEWkJSUlptWnQtMTVWaA?oc=5": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-20T02:45:39.097555+00:00"
+"checked": "2026-12-20T08:51:05.879082+00:00"
 },
 "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars": {
 "v": 2,
@@ -3084,7 +2900,7 @@
 "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-20T02:45:39.097555+00:00"
+"checked": "2026-12-20T08:51:05.879082+00:00"
 },
 "https://www.washingtonexaminer.com/policy/4840731/project-2029-heritage-democrats-plan-post-trump-era/": {
 "v": 2,
@@ -3156,5 +2972,146 @@
 "via": "feed"
 },
 "checked": "2026-12-20T02:45:39.097555+00:00"
+},
+"https://justthenews.com/world/energy-costs-europe": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/minnesota-state-capitol.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.breitbart.com/politics/2026/12/19/consumers-defenses-sal-nuzzo-free-market-florida-republicans-defied-national-midterm-mood-because-good-policies-make-good-politics/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/sal-nuzzo-bbn-640x335.png",
+"w": 640,
+"h": 335,
+"credit": "Matthew Perdie\\/Breitbart News",
+"via": "page"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.washingtonexaminer.com/news/senate/4840817/thune-predicts-socialists-harm-democrats-2028/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26314805367812-e1797605330464.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://reason.com/volokh/2026/12/20/open-thread-424/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.jpost.com/defense-and-tech/article-918744": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/678942",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751525",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c933g3k08dd7o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+"w": 976,
+"h": 548,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5ldW9tMFp1Z05RX3l3NDVEd2M2WVpIbmh5cFdpV2J1RmdOajk0V1RMSXRDUWdEU1UwZTVvSjJYSjBrMGs0bUNISlJDSnlnZFM2ekxISnhrRTFPNDlILVdfdEpnWlRFT1RpQ2RqempMRUIxTFFUZGZ5TWVtOWRZWGx3VEdzTmhST1Y0Yzhwa0VkRjRMVnJTSEhoWS1NMzhLRHBrLWJMSDJwd3p6ZTlV?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-2048-80.jpg",
+"w": 2048,
+"h": 1152,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.bbc.co.uk/news/articles/ckvg22q6wl24o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=700&quality=85&auto=format&fit=max&s=be4a87f76a0b07f661bec46f1d775d31",
+"w": 700,
+"h": 560,
+"credit": "Tom Williams/CQ-Roll Call, Inc/Getty Images",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
+},
+"https://nypost.com/2026/12/20/us-news/colorado-mom-michelle-vanek-disappeared-on-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-opyc9589n-1797754408333.jpg?quality%3D90%26strip%3Dall%261797736477",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-20T08:51:05.879082+00:00"
 }
 }
