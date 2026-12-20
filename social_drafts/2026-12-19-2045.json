@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-19-2045.json",
+  "created": "2026-12-20T02:45:39.097555+00:00",
+  "created_ct": "Sat Dec 19, 2026 8:45 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Melania Trump fires back at Massie over Epstein files insinuation",
+    "original_headline": "Melania Trump fires back at Massie over Epstein files insinuation",
+    "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Melania Trump fires back at Massie over Epstein files insinuation. (The Hill) https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 146,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Melania Trump fires back at Massie over Epstein files insinuation. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
