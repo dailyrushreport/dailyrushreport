@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-20-0857.json",
+  "created": "2026-12-20T14:57:08.082485+00:00",
+  "created_ct": "Sun Dec 20, 2026 8:57 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Congress approves explosive changes for college sports",
+    "original_headline": "Congress approves explosive changes for college sports",
+    "url": "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
+    "source": "Axios",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Congress approves explosive changes for college sports. (Axios) https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 132,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Congress approves explosive changes for college sports. Story via Axios. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
