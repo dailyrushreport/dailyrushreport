@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-20-1609.json",
+  "created": "2026-12-20T22:09:29.462386+00:00",
+  "created_ct": "Sun Dec 20, 2026 4:09 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
+    "original_headline": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
+    "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy. (The Hill) https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 172,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}
