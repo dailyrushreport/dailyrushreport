@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
   "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
@@ -19,13 +18,14 @@
   "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
   "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
-  "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+  "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+  "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-  "since": "2026-12-21T17:04:06.747219+00:00"
+  "url": "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+  "since": "2026-12-21T23:43:06.926510+00:00"
  },
- "last_build": "2026-12-21T17:04:06.747219+00:00",
+ "last_build": "2026-12-21T23:43:06.926510+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -74,7 +74,7 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-21T17:04Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/09/betting/bills-vs-vikings-prediction-nfl-week-9-odds-picks-best-bet-for-monday-night-football/",
   "https://www.foxnews.com/outkick-sports/rachel-maddow-says-trans-sports-debate-made-up-issue-harm-trans-people",
   "https://www.cnbc.com/2026/11/09/pete-hegseth-impeachment-articles-massie.html",
   "https://www.bbc.co.uk/news/articles/c6zxjx01vyleo",
@@ -291,6 +290,7 @@
   "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
   "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
-  "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+  "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+  "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/"
  ]
 }

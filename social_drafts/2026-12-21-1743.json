@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-21-1743.json",
+  "created": "2026-12-21T23:43:06.926510+00:00",
+  "created_ct": "Mon Dec 21, 2026 5:43 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+    "original_headline": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+    "url": "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Frankie Valli, legendary Four Seasons frontman, dies at 92. (The Hill) https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 139,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Frankie Valli, legendary Four Seasons frontman, dies at 92. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
