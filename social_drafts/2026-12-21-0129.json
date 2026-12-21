@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-21-0129.json",
+  "created": "2026-12-21T07:29:20.010124+00:00",
+  "created_ct": "Mon Dec 21, 2026 1:29 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
+    "original_headline": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
+    "url": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’. (The Hill) https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 165,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 20, 2026 7:24 PM CT
+# Social drafts — Mon Dec 21, 2026 1:29 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-20-1924.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-21-0129.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Newsom ‘doesn’t understand’ politics and hasn’t impressed voters nationwide, Dingell says  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/  
+Lead: Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’  
+Outlet: The Hill  
+Link: https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 181/280 chars (X counting)
+## X — status: pending_approval · 165/280 chars (X counting)
 
 ```
-Newsom ‘doesn’t understand’ politics and hasn’t impressed voters nationwide, Dingell says. (Washington Examiner) https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/
+Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’. (The Hill) https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Newsom ‘doesn’t understand’ politics and hasn’t impressed voters nationwide, Dingell says. Story via Washington Examiner. Link in bio.
+Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’. Story via The Hill. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

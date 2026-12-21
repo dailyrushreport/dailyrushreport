@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
@@ -19,13 +18,14 @@
   "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
   "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/"
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+  "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
  ],
  "current_lead": {
-  "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
-  "since": "2026-12-21T01:24:24.054290+00:00"
+  "url": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
+  "since": "2026-12-21T07:29:20.010124+00:00"
  },
- "last_build": "2026-12-21T01:24:24.054290+00:00",
+ "last_build": "2026-12-21T07:29:20.010124+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,24 +75,23 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok",
+  "Dr. Ken Berry": "ok (youtube page)",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok",
-  "Ben Bikman": "ok",
+  "Eric Westman / Adapt Your Life": "ok (youtube page)",
+  "Ben Bikman": "ok (youtube page)",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok",
+  "Jason Fung": "ok (youtube page)",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok",
+  "Low Carb Down Under": "ok (youtube page)",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "ok"
+  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-21T01:24Z"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/09/business/nvidia-falls-7-over-probe-into-ceo-jensen-huangs-affair-with-alleged-chinese-spy/",
   "https://www.washingtonexaminer.com/news/world/4797095/russell-brand-sentenced-10-years-prison/",
   "https://nypost.com/2026/11/09/betting/bills-vs-vikings-prediction-nfl-week-9-odds-picks-best-bet-for-monday-night-football/",
   "https://www.foxnews.com/outkick-sports/rachel-maddow-says-trans-sports-debate-made-up-issue-harm-trans-people",
@@ -291,6 +290,7 @@
   "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
   "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/"
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+  "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
  ]
 }
