@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
   "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "https://nypost.com/2026/12/17/sports/bucky-irving-posts-photo-of-mystery-woman-in-new-twist-to-retirement-drama/",
   "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
@@ -19,13 +18,14 @@
   "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
   "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
+  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/"
  ],
  "current_lead": {
-  "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-  "since": "2026-12-20T22:09:29.462386+00:00"
+  "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+  "since": "2026-12-21T01:24:24.054290+00:00"
  },
- "last_build": "2026-12-20T22:09:29.462386+00:00",
+ "last_build": "2026-12-21T01:24:24.054290+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html",
   "https://nypost.com/2026/11/09/business/nvidia-falls-7-over-probe-into-ceo-jensen-huangs-affair-with-alleged-chinese-spy/",
   "https://www.washingtonexaminer.com/news/world/4797095/russell-brand-sentenced-10-years-prison/",
   "https://nypost.com/2026/11/09/betting/bills-vs-vikings-prediction-nfl-week-9-odds-picks-best-bet-for-monday-night-football/",
@@ -291,6 +290,7 @@
   "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
   "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
+  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/"
  ]
 }
