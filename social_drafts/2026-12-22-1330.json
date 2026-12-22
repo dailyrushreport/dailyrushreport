@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-22-1330.json",
+  "created": "2026-12-22T19:30:25.356492+00:00",
+  "created_ct": "Tue Dec 22, 2026 1:30 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "original_headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Israel's Eisenkot lands in Florida for first meeting with Trump. (CNBC) https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 140,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Israel's Eisenkot lands in Florida for first meeting with Trump. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

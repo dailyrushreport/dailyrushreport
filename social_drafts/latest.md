@@ -1,17 +1,17 @@
-# Social drafts — Tue Dec 22, 2026 6:18 AM CT
+# Social drafts — Tue Dec 22, 2026 1:30 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-22-0618.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-22-1330.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Lauren Boebert launches Cameo account after resigning from Congress  
-Outlet: NY Post  
-Link: https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/  
+Lead: Israel's Eisenkot lands in Florida for first meeting with Trump  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 147/280 chars (X counting)
+## X — status: pending_approval · 140/280 chars (X counting)
 
 ```
-Lauren Boebert launches Cameo account after resigning from Congress. (NY Post) https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/
+Israel's Eisenkot lands in Florida for first meeting with Trump. (CNBC) https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Lauren Boebert launches Cameo account after resigning from Congress. Story via NY Post. Link in bio.
+Israel's Eisenkot lands in Florida for first meeting with Trump. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

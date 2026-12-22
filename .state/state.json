@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-reveals-what-it-was-like-to-first-see-sons-creep-killer-luigi-mangione/",
   "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
   "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
   "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-  "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/"
+  "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
+  "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html"
  ],
  "current_lead": {
-  "url": "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
-  "since": "2026-12-22T12:18:40.554946+00:00"
+  "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+  "since": "2026-12-22T19:30:25.356492+00:00"
  },
- "last_build": "2026-12-22T12:18:40.554946+00:00",
+ "last_build": "2026-12-22T19:30:25.356492+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -36,7 +36,7 @@
   "Daily Caller": "ok",
   "Daily Wire": "ok",
   "Free Beacon": "ok",
-  "Breitbart": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-22T04:47Z",
+  "Breitbart": "ok",
   "Just the News": "ok",
   "RealClearPolitics": "ok",
   "The Free Press": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -70,17 +70,17 @@
   "Outdoor Life": "ok",
   "Art of Manliness": "ok",
   "IEEE Spectrum": "ok",
-  "The Register": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-22T04:47Z",
+  "The Register": "ok",
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-22T04:47Z",
+  "Zoe Harcombe": "ok",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok",
+  "Gary Taubes": "ok (fallback)",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/c6zxjx01vyleo",
   "https://thehill.com/homenews/administration/6209270-dana-white-press-briefing-trump/",
   "https://www.breitbart.com/crime/2026/11/09/charlie-kirk-assassination-trial-judge-sets-2028-start-date-for-suspect-tyler-robinson/",
   "https://www.thefp.com/p/the-good-news-about-jensen-huangs-affair",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
   "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
   "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-  "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/"
+  "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
+  "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html"
  ]
 }
