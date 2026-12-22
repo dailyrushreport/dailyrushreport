@@ -1,17 +1,17 @@
-# Social drafts — Mon Dec 21, 2026 10:47 PM CT
+# Social drafts — Tue Dec 22, 2026 6:18 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-21-2247.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-22-0618.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html  
+Lead: Lauren Boebert launches Cameo account after resigning from Congress  
+Outlet: NY Post  
+Link: https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 159/280 chars (X counting)
+## X — status: pending_approval · 147/280 chars (X counting)
 
 ```
-Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. (CNBC) https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html
+Lauren Boebert launches Cameo account after resigning from Congress. (NY Post) https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. Story via CNBC. Link in bio.
+Lauren Boebert launches Cameo account after resigning from Congress. Story via NY Post. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

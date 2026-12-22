@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-22-0618.json",
+  "created": "2026-12-22T12:18:40.554946+00:00",
+  "created_ct": "Tue Dec 22, 2026 6:18 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Lauren Boebert launches Cameo account after resigning from Congress",
+    "original_headline": "Lauren Boebert launches Cameo account after resigning from Congress",
+    "url": "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
+    "source": "NY Post",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Lauren Boebert launches Cameo account after resigning from Congress. (NY Post) https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 147,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Lauren Boebert launches Cameo account after resigning from Congress. Story via NY Post. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
