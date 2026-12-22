@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-21-2247.json",
+  "created": "2026-12-22T04:47:20.400312+00:00",
+  "created_ct": "Mon Dec 21, 2026 10:47 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "original_headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. (CNBC) https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 159,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

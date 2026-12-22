@@ -1,17 +1,17 @@
-# Social drafts — Mon Dec 21, 2026 5:43 PM CT
+# Social drafts — Mon Dec 21, 2026 10:47 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-21-1743.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-21-2247.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Frankie Valli, legendary Four Seasons frontman, dies at 92  
-Outlet: The Hill  
-Link: https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/  
+Lead: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 139/280 chars (X counting)
+## X — status: pending_approval · 159/280 chars (X counting)
 
 ```
-Frankie Valli, legendary Four Seasons frontman, dies at 92. (The Hill) https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/
+Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. (CNBC) https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Frankie Valli, legendary Four Seasons frontman, dies at 92. Story via The Hill. Link in bio.
+Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
