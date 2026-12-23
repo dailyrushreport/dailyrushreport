@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-23-0020.json",
+  "created": "2026-12-23T06:20:37.829065+00:00",
+  "created_ct": "Wed Dec 23, 2026 12:20 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "original_headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. (BBC) https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 164,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

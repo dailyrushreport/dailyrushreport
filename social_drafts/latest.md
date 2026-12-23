@@ -1,17 +1,17 @@
-# Social drafts — Tue Dec 22, 2026 6:02 PM CT
+# Social drafts — Wed Dec 23, 2026 12:20 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-22-1802.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-23-0020.json x` or `... instagram` (prints the final text to copy).
 
-Lead: US CDC sets out plan to regain measles elimination status  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html  
+Lead: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 134/280 chars (X counting)
+## X — status: pending_approval · 164/280 chars (X counting)
 
 ```
-US CDC sets out plan to regain measles elimination status. (CNBC) https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html
+No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. (BBC) https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-US CDC sets out plan to regain measles elimination status. Story via CNBC. Link in bio.
+No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
