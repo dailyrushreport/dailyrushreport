@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-23-1401.json",
+  "created": "2026-12-23T20:01:52.632452+00:00",
+  "created_ct": "Wed Dec 23, 2026 2:01 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
+    "original_headline": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
+    "url": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. (The Hill) https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 161,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

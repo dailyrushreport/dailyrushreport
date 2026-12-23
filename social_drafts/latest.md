@@ -1,17 +1,17 @@
-# Social drafts — Wed Dec 23, 2026 8:08 AM CT
+# Social drafts — Wed Dec 23, 2026 2:01 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-23-0808.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-23-1401.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Trump library foundation buys Red Cross headquarters: What to know  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/  
+Lead: Iranian drones targeting US forces in Middle East contained Nvidia chips: Report  
+Outlet: The Hill  
+Link: https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 158/280 chars (X counting)
+## X — status: pending_approval · 161/280 chars (X counting)
 
 ```
-Trump library foundation buys Red Cross headquarters: What to know. (Washington Examiner) https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/
+Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. (The Hill) https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Trump library foundation buys Red Cross headquarters: What to know. Story via Washington Examiner. Link in bio.
+Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. Story via The Hill. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
