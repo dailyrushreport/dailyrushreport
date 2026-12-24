@@ -1,17 +1,17 @@
-# Social drafts — Thu Dec 24, 2026 8:30 AM CT
+# Social drafts — Thu Dec 24, 2026 2:21 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-24-0830.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-24-1421.json x` or `... instagram` (prints the final text to copy).
 
-Lead: US and China agree to extend trade truce by six months  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o  
+Lead: NORAD Santa tracker 2026: Where is Santa Claus now? How to follow his route live  
+Outlet: NY Post  
+Link: https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 130/280 chars (X counting)
+## X — status: pending_approval · 160/280 chars (X counting)
 
 ```
-US and China agree to extend trade truce by six months. (BBC) https://www.bbc.co.uk/news/articles/cwr55m6j35r9o
+NORAD Santa tracker 2026: Where is Santa Claus now? How to follow his route live. (NY Post) https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-US and China agree to extend trade truce by six months. Story via BBC. Link in bio.
+NORAD Santa tracker 2026: Where is Santa Claus now? How to follow his route live. Story via NY Post. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
