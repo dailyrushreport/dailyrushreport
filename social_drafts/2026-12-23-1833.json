@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-23-1833.json",
+  "created": "2026-12-24T00:33:29.684187+00:00",
+  "created_ct": "Wed Dec 23, 2026 6:33 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Nvidia chips found in Iranian attack drones that targeted US forces: Report",
+    "original_headline": "Nvidia chips found in Iranian attack drones that targeted US forces: Report",
+    "url": "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
+    "source": "Washington Examiner",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Nvidia chips found in Iranian attack drones that targeted US forces: Report. (Washington Examiner) https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 167,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Nvidia chips found in Iranian attack drones that targeted US forces: Report. Story via Washington Examiner. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

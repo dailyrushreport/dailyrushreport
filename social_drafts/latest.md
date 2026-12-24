@@ -1,17 +1,17 @@
-# Social drafts — Wed Dec 23, 2026 2:01 PM CT
+# Social drafts — Wed Dec 23, 2026 6:33 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-23-1401.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-23-1833.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Iranian drones targeting US forces in Middle East contained Nvidia chips: Report  
-Outlet: The Hill  
-Link: https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/  
+Lead: Nvidia chips found in Iranian attack drones that targeted US forces: Report  
+Outlet: Washington Examiner  
+Link: https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 161/280 chars (X counting)
+## X — status: pending_approval · 167/280 chars (X counting)
 
 ```
-Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. (The Hill) https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/
+Nvidia chips found in Iranian attack drones that targeted US forces: Report. (Washington Examiner) https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Iranian drones targeting US forces in Middle East contained Nvidia chips: Report. Story via The Hill. Link in bio.
+Nvidia chips found in Iranian attack drones that targeted US forces: Report. Story via Washington Examiner. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
