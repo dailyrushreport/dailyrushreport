@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-24-0053.json",
+  "created": "2026-12-24T06:53:51.395368+00:00",
+  "created_ct": "Thu Dec 24, 2026 12:53 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+    "original_headline": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+    "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+    "source": "Fox Business",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump extends China trade truce by 6 months as he weighs chip export curbs. (Fox Business) https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 159,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump extends China trade truce by 6 months as he weighs chip export curbs. Story via Fox Business. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

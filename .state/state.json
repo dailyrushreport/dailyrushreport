@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
   "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
   "https://www.breitbart.com/crime/2026/12/19/soldier-who-placed-polymarket-wagers-on-capture-of-nicolas-maduro-found-guilty-of-wire-fraud/",
   "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
   "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/",
   "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-  "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/"
+  "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
+  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
  ],
  "current_lead": {
-  "url": "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
-  "since": "2026-12-24T00:33:29.684187+00:00"
+  "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+  "since": "2026-12-24T06:53:51.395368+00:00"
  },
- "last_build": "2026-12-24T00:33:29.684187+00:00",
+ "last_build": "2026-12-24T06:53:51.395368+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -55,7 +55,7 @@
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-23T20:01Z",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok",
+  "Dr. Ken Berry": "ok (youtube page)",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok",
-  "Ben Bikman": "ok",
-  "Gary Taubes": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-23T20:01Z",
-  "Jason Fung": "ok",
+  "Eric Westman / Adapt Your Life": "ok (youtube page)",
+  "Ben Bikman": "ok (youtube page)",
+  "Gary Taubes": "ok (fallback)",
+  "Jason Fung": "ok (youtube page)",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok",
+  "Low Carb Down Under": "ok (youtube page)",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/10/us-news/fbi-is-looking-into-nvidia-boss-jensen-huangs-affair-with-suspected-chinese-spy-trump-says/",
   "https://www.cnbc.com/2026/11/10/iran-fridge-cyberattacks-france.html",
   "https://thehill.com/homenews/administration/6210801-trump-praises-hegseth-impeachment/",
   "https://thehill.com/homenews/state-watch/6211337-moore-to-work-miller/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
   "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/",
   "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-  "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/"
+  "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
+  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
  ]
 }
