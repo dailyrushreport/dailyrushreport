@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
   "https://www.breitbart.com/crime/2026/12/19/soldier-who-placed-polymarket-wagers-on-capture-of-nicolas-maduro-found-guilty-of-wire-fraud/",
   "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
   "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
@@ -19,13 +18,14 @@
   "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/",
   "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
-  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
  ],
  "current_lead": {
-  "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
-  "since": "2026-12-24T06:53:51.395368+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+  "since": "2026-12-24T14:30:23.977779+00:00"
  },
- "last_build": "2026-12-24T06:53:51.395368+00:00",
+ "last_build": "2026-12-24T14:30:23.977779+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok (youtube page)",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/10/iran-fridge-cyberattacks-france.html",
   "https://thehill.com/homenews/administration/6210801-trump-praises-hegseth-impeachment/",
   "https://thehill.com/homenews/state-watch/6211337-moore-to-work-miller/",
   "https://www.foxbusiness.com/economy/gas-prices-fall-below-4-gallon-first-time-since-july",
@@ -291,6 +290,7 @@
   "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/",
   "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
-  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+  "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
  ]
 }

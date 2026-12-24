@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-24-0830.json",
+  "created": "2026-12-24T14:30:23.977779+00:00",
+  "created_ct": "Thu Dec 24, 2026 8:30 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "US and China agree to extend trade truce by six months",
+    "original_headline": "US and China agree to extend trade truce by six months",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "US and China agree to extend trade truce by six months. (BBC) https://www.bbc.co.uk/news/articles/cwr55m6j35r9o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 130,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "US and China agree to extend trade truce by six months. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
