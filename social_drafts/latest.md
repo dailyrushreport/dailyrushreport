@@ -1,17 +1,17 @@
-# Social drafts — Fri Dec 25, 2026 1:58 PM CT
+# Social drafts — Fri Dec 25, 2026 5:41 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-25-1358.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-25-1741.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Finland says object it shot down earlier this week was likely a Russian cruise missile  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html  
+Lead: US storms leave thousands without power and travel disrupted on Christmas Day  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/ck055pjm7gyno  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 163/280 chars (X counting)
+## X — status: pending_approval · 153/280 chars (X counting)
 
 ```
-Finland says object it shot down earlier this week was likely a Russian cruise missile. (CNBC) https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html
+US storms leave thousands without power and travel disrupted on Christmas Day. (BBC) https://www.bbc.co.uk/news/articles/ck055pjm7gyno
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Finland says object it shot down earlier this week was likely a Russian cruise missile. Story via CNBC. Link in bio.
+US storms leave thousands without power and travel disrupted on Christmas Day. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

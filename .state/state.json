@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
   "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
   "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
   "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/",
-  "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+  "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+  "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-  "since": "2026-12-25T19:58:06.270908+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+  "since": "2026-12-25T23:41:13.971808+00:00"
  },
- "last_build": "2026-12-25T19:58:06.270908+00:00",
+ "last_build": "2026-12-25T23:41:13.971808+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -77,7 +77,7 @@
   "Zoe Harcombe": "ok",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
-  "MAHA / HHS": "ok",
+  "MAHA / HHS": "FAILED (HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-25T19:58Z",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
   "Gary Taubes": "ok (fallback)",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/11/world-news/us-treasury-chief-scott-bessent-moved-to-military-base-after-iranian-threats/",
   "https://www.cnbc.com/2026/11/11/us-army-soldier-russia-espionage-arrest.html",
   "https://www.cnbc.com/2026/11/11/us-iran-war-trump-hormuz-bessent-threats.html",
   "https://thehill.com/regulation/court-battles/6213054-donald-trump-bbc-lawsuit-new-ruling-celebration/",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
   "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
   "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/",
-  "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+  "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+  "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
  ]
 }
