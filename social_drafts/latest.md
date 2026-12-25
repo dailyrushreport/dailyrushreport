@@ -1,17 +1,17 @@
-# Social drafts — Thu Dec 24, 2026 6:26 PM CT
+# Social drafts — Fri Dec 25, 2026 12:40 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-24-1826.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-25-0040.json x` or `... instagram` (prints the final text to copy).
 
-Lead: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says  
+Lead: Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties  
 Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html  
+Link: https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 164/280 chars (X counting)
+## X — status: pending_approval · 154/280 chars (X counting)
 
 ```
-UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says. (CNBC) https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
+Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties. (CNBC) https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says. Story via CNBC. Link in bio.
+Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
