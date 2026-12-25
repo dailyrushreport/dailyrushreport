@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
   "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
   "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-  "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html"
+  "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+  "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-  "since": "2026-12-25T06:40:32.913887+00:00"
+  "url": "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/",
+  "since": "2026-12-25T14:24:41.825537+00:00"
  },
- "last_build": "2026-12-25T06:40:32.913887+00:00",
+ "last_build": "2026-12-25T14:24:41.825537+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok (fallback)",
+  "Washington Times World": "ok",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok (fallback)",
+  "Washington Times Politics": "ok",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -74,16 +74,16 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-25T06:40Z",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
-  "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok (youtube page)",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
+  "Gary Taubes": "ok",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/10/pete-hegseth-impeachment-massie-iran.html",
   "https://www.breitbart.com/politics/2026/11/10/house-republicans-reject-impeachment-effort-against-hegseth/",
   "https://nypost.com/2026/11/11/world-news/us-treasury-chief-scott-bessent-moved-to-military-base-after-iranian-threats/",
   "https://www.cnbc.com/2026/11/11/us-army-soldier-russia-espionage-arrest.html",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
   "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-  "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html"
+  "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+  "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/"
  ]
 }
