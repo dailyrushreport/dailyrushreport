@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
   "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
   "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
   "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
@@ -19,13 +18,14 @@
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
   "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-  "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/"
+  "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
+  "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
  ],
  "current_lead": {
-  "url": "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
-  "since": "2026-12-24T20:21:51.582151+00:00"
+  "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+  "since": "2026-12-25T00:26:39.281414+00:00"
  },
- "last_build": "2026-12-24T20:21:51.582151+00:00",
+ "last_build": "2026-12-25T00:26:39.281414+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "ok"
+  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-24T20:21Z"
  },
  "drafted_leads": [
-  "https://thehill.com/homenews/state-watch/6211337-moore-to-work-miller/",
   "https://www.foxbusiness.com/economy/gas-prices-fall-below-4-gallon-first-time-since-july",
   "https://www.cnbc.com/2026/11/10/pete-hegseth-impeachment-massie-iran.html",
   "https://www.breitbart.com/politics/2026/11/10/house-republicans-reject-impeachment-effort-against-hegseth/",
@@ -291,6 +290,7 @@
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
   "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-  "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/"
+  "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
+  "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
  ]
 }
