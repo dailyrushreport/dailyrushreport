@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-26-0443.json",
+  "created": "2026-12-26T10:43:03.843716+00:00",
+  "created_ct": "Sat Dec 26, 2026 4:43 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "original_headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says. (BBC) https://www.bbc.co.uk/news/articles/cm700e9dg8xwo\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 138,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
