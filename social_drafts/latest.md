@@ -1,17 +1,17 @@
-# Social drafts — Sat Dec 26, 2026 10:42 AM CT
+# Social drafts — Sat Dec 26, 2026 2:33 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-26-1042.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-26-1433.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Cubans spot US Navy warship off coast over Christmas  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/  
+Lead: U.S. Navy warship spotted off Cuba as fears of a strike grow  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 144/280 chars (X counting)
+## X — status: pending_approval · 137/280 chars (X counting)
 
 ```
-Cubans spot US Navy warship off coast over Christmas. (Washington Examiner) https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/
+U.S. Navy warship spotted off Cuba as fears of a strike grow. (CNBC) https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Cubans spot US Navy warship off coast over Christmas. Story via Washington Examiner. Link in bio.
+U.S. Navy warship spotted off Cuba as fears of a strike grow. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

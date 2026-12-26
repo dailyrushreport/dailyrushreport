@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-26-1433.json",
+  "created": "2026-12-26T20:33:46.808693+00:00",
+  "created_ct": "Sat Dec 26, 2026 2:33 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "original_headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "U.S. Navy warship spotted off Cuba as fears of a strike grow. (CNBC) https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 137,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "U.S. Navy warship spotted off Cuba as fears of a strike grow. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
