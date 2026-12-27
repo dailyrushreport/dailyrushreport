@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 27, 2026 7:44 AM CT
+# Social drafts — Sun Dec 27, 2026 12:38 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-27-0744.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-27-1238.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Scores injured as pro-Netanyahu protesters clash with Israeli police  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/c50mmvep8xwzo  
+Lead: Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt  
+Outlet: Washington Examiner  
+Link: https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 144/280 chars (X counting)
+## X — status: pending_approval · 178/280 chars (X counting)
 
 ```
-Scores injured as pro-Netanyahu protesters clash with Israeli police. (BBC) https://www.bbc.co.uk/news/articles/c50mmvep8xwzo
+Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt. (Washington Examiner) https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Scores injured as pro-Netanyahu protesters clash with Israeli police. Story via BBC. Link in bio.
+Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt. Story via Washington Examiner. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

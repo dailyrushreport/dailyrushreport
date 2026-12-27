@@ -1,237 +1,4 @@
 {
-"https://www.scotusblog.com/2026/12/heading-into-christmas-break/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.dailysignal.com/2026/12/24/quiet-rivalry-gulf/": {
-"v": 2,
-"photo": {
-"img": "https://static.dailysignalmedia.org/2026/12/261222_Saudi.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.foxnews.com/outkick-sports/troy-aikman-nfl-roger-goodell-taken-exception-things-said-broadcasts": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/troy-aikman-bears-seahawks-lumen-field.jpg?ve=1&tl=1",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.washingtonexaminer.com/news/crime/4844276/patel-says-fbi-arrested-almost-1700-terrorist-actors/": {
-"v": 2,
-"photo": {
-"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/05/AP26111810260286-e1780451941505.jpg?resize=1200,683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.bbc.co.uk/news/articles/cwr55m6j35r9o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a676f9b29fd44.43439400-e1791395513114.jpeg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill": {
-"v": 2,
-"photo": {
-"img": "https://i.guim.co.uk/img/media/2c56e9ac6e12a818572d4d1f49e558efae4efac8/346_0_3459_2767/master/3459.jpg?width=700&quality=85&auto=format&fit=max&s=a34a2867e22b3e83398bdf9e9ebcb55a",
-"w": 700,
-"h": 560,
-"credit": "Saul Loeb/AFP/Getty Images",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://justthenews.com/politics-policy/energy/energy-department-targets-foreign-produced-infrastructure-creates-risks-us": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUxPajUtUV85VElqbGg3bGtvT1lGXzdrWVBwWnkzZDVlUmlaNzNWVDZuLV9TNmMwVHI0Q2h0aG9YUW5IU0hTZFg0LUdZZUdOSDhfZHFqWnFwazVpWWs2SllGWE8tZjdtMlNmQmxfQTF2aE5SRllnRVl5WHBGUGRxVTR0YVFES1JkZnZCc1BvOE9xSUd1WF94dmtPMnlLb1hSZWdWeDhfWlVUM3JNX2xaczA3Z2dwUEZp?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108236130-17647881752025-11-10t115351z_950930649_rc2lu7aydd2o_rtrmadp_0_openai-healthcare.jpeg?v=1764788189&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.jpost.com/international/article-919284": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752223",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://reason.com/volokh/2026/12/24/mass-high-court-discusses-restrictions-on-citizen-speech-at-town-board-meetings/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.bbc.co.uk/news/articles/cr200g58l81yo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.upi.com/Odd_News/2026/12/24/lotto-virginia-lottery-mileage-pick-5/4181798118692/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
-"v": 2,
-"photo": {
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"w": 1200,
-"h": 624,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://spectrum.ieee.org/wheeled-humanoid-robot": {
-"v": 2,
-"photo": {
-"img": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
-"w": 1200,
-"h": 600,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.thefp.com/p/matt-taibbi-on-jd-vance-vs-the-groypers": {
-"v": 2,
-"photo": {
-"img": "https://substackcdn.com/image/fetch/$s_!zD7a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0fcc870-4892-4991-8dfb-807f9bdd6a8a_2300x1294.jpeg",
-"w": 2300,
-"h": 1294,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026": {
-"v": 2,
-"photo": {
-"img": "https://cdn.mos.cms.futurecdn.net/F8zhaUkF2n4DfbBvhuMLzV-1920-80.png",
-"w": 1920,
-"h": 1080,
-"credit": "Roscosmos",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/5318327.jpg?imageId=5318327&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://nypost.com/2026/12/24/business/dutch-court-orders-immediate-meta-glasses-ban-over-privacy-concerns/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153013146.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/5318396.jpg?imageId=5318396&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
-"https://www.foxbusiness.com/economy/historic-nevada-mining-town-booms-again-after-billion-dollar-obama-era-solar-projects-collapse": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/tonopah-sign.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T14:30:23.977779+00:00"
-},
 "https://www.dailysignal.com/2026/12/24/trump-doj-texas-voter-rolls-2026-election/": {
 "v": 2,
 "photo": {
@@ -2493,5 +2260,234 @@
 "via": "feed"
 },
 "checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://justthenews.com/world/middle-east/israel-kills-hezbollahs-military-chief": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/1200/675/f-35a-jet.png?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.dailysignal.com/2026/12/27/democrat-texas-comptroller-more-dangerous/": {
+"v": 2,
+"photo": {
+"img": "https://static.dailysignalmedia.org/2026/12/261227-Sarah_Eckhardt.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/AP21070751125193-e1798393780188.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cq788x74yjz2o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.axios.com/2026/12/27/trump-china-taiwan-invasion": {
+"v": 2,
+"photo": {
+"img": "https://images.axios.com/-I2t2YAyJXY_hHl9EWHiVrUKEMw=/0x146:3383x2049/1366x768/2026/12/26/1798320632025.jpeg",
+"w": 1366,
+"h": 768,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3NmT1dOWEJsQlJ6MzFPZmxhNG9fWFhQMFI0REszZTVOV1E2cFdhVi1RNUJ1WGw5LTB4VGJqTUNWRnh2bmVwaURrUEJsYy1sU1ZPc2thRnM4MkdzVkh5V3B3VElyUF93WUtRNlRmSXdlT2tMbUwtNjVqTWpvRWpkdGN5S01IUXJLWWRaUFVUMXlkUDhzbTNtZzNsd0VGakZmTjdOakczalg0aWdm?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDRrYVlDbktsRlpFMjBqRklZbWtzZ3phTUlxN0J4dW1EZlRYYXpxSnNPN1dtY2RfOTB2NEtzZ2dqOWhnd3Q4N3ZrV0pXSDZ0SFZraEx2LVVrOXl6ajNpcGU3bFN6NWZnSU5MQ282NkFMeG9EM25pd2tHUFVnZnBSNlRGc0lGS0dlLWo3Rml4eFMzSVozaGRwQU5XUDcxTTFWa2xjSFNyRjNqMWdXeUJXd3JBWXgxLXBXMUh1T0ozREZmOE5SbjJMclFMcw?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/taiwan-binoculars-china.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QOHlVTUpHSUg5d0E0cnhiWDQ1RHh4T0twbzdpRHpvTGFHWklBSWdRNjM3dXlqdEhqMWd3TkRpMVNuNWttYVdhcU1hXy1PdERCT3B6eFdGV1M2cnpSM0RDNUI3X3c?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.jpost.com/israel-news/defense-news/article-919517": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751668",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.jpost.com/middle-east/article-919519": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/744778",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-2400-80.jpg",
+"w": 2400,
+"h": 1350,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://dailycaller.com/2026/12/27/dominican-republic-seize-large-diesel-shipment-with-american-help-military-invasion-rumors": {
+"v": 2,
+"photo": {
+"img": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/GettyImages-2279705817-.jpg",
+"w": 1280,
+"h": 549,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.sciencedaily.com/releases/2026/12/261221080327.htm": {
+"v": 2,
+"photo": {
+"img": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://spectrum.ieee.org/jetzero-blended-wing-body": {
+"v": 2,
+"photo": {
+"img": "https://spectrum.ieee.org/media-library/image.jpg?id=68900116&width=1200&height=600&coordinates=0%2C153%2C0%2C154",
+"w": 1200,
+"h": 600,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
+"w": 1200,
+"h": 635,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.sciencedaily.com/releases/2026/12/261215075915.htm": {
+"v": 2,
+"photo": {
+"img": "https://www.sciencedaily.com/images/1920/egyptian-mummy-head-close.webp",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://spectrum.ieee.org/top-power-energy-news-2026": {
+"v": 2,
+"photo": {
+"img": "https://spectrum.ieee.org/media-library/colorful-overlapping-silhouettes-of-electrical-transmission-towers.jpg?id=68953855&width=1200&height=600&coordinates=0%2C146%2C0%2C350",
+"w": 1200,
+"h": 600,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/bed62220d8f0445d327ecbce4fe0f26978e03aea/1273_0_6365_5092/master/6365.jpg?width=700&quality=85&auto=format&fit=max&s=6068f0a20f4cbadced6a1383cfd02e54",
+"w": 700,
+"h": 560,
+"credit": "Nick Wass/AP",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/254867.jpg?imageId=254867&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://www.outdoorlife.com/survival/our-dream-safari-turned-into-a-nightmare-when-our-camp-was-attacked-by-rebels/": {
+"v": 2,
+"photo": {
+"img": "https://www.outdoorlife.com/wp-content/uploads/2026/12/rebels.jpg?quality=85&w=2048",
+"w": 2048,
+"h": 1325,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://nypost.com/2026/12/27/us-news/group-of-tourists-plunge-through-cracked-ice-at-big-bear-lake/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153150136.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T18:38:30.894453+00:00"
 }
 }
