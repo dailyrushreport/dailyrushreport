@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-27-1642.json",
+  "created": "2026-12-27T22:42:41.250882+00:00",
+  "created_ct": "Sun Dec 27, 2026 4:42 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Livvy Dunne Announces Engagement to MLB Player Paul Skenes",
+    "original_headline": "Livvy Dunne Announces Engagement to MLB Player Paul Skenes",
+    "url": "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
+    "source": "Breitbart",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Livvy Dunne Announces Engagement to MLB Player Paul Skenes. (Breitbart) https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 140,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Livvy Dunne Announces Engagement to MLB Player Paul Skenes. Story via Breitbart. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

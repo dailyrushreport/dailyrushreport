@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 27, 2026 12:38 PM CT
+# Social drafts — Sun Dec 27, 2026 4:42 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-27-1238.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-27-1642.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/  
+Lead: Livvy Dunne Announces Engagement to MLB Player Paul Skenes  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 178/280 chars (X counting)
+## X — status: pending_approval · 140/280 chars (X counting)
 
 ```
-Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt. (Washington Examiner) https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/
+Livvy Dunne Announces Engagement to MLB Player Paul Skenes. (Breitbart) https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt. Story via Washington Examiner. Link in bio.
+Livvy Dunne Announces Engagement to MLB Player Paul Skenes. Story via Breitbart. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

@@ -1,226 +1,4 @@
 {
-"https://www.dailysignal.com/2026/12/24/trump-doj-texas-voter-rolls-2026-election/": {
-"v": 2,
-"photo": {
-"img": "https://static.dailysignalmedia.org/2026/12/GettyImages-2306689163.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://justthenews.com/politics-policy/all-things-trump/trump-says-hell-sign-chip-export-control-bill-despite-his-concerns": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://justthenews.com/politics-policy/all-things-trump/federal-judge-dismisses-lawsuit-seeking-block-trump-library-miami": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2025/05/682be001ce8a24.57491814-e1798125313590.jpeg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/Judge-640x335.jpeg",
-"w": 640,
-"h": 335,
-"credit": "(Photo by David L. Ryan\\/The Boston Globe via Getty Images)",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkRMMXNCUUZmc2NMZ1NweXk2THFaMDVPMC05XzcxZV8zX2hsMUZfQXByLXQtdlBzT3ZqMjZDZFpvbGRmOGhZNHRaaktEak83LW9McllpQWlYTWFEWWhMeC0wVHhEZ2FfOE1BQV9KMkpwWk13NXRxcDlwdHlKRGNpdUFRX0Q1UGRjNTBGQnhzd2dIeTVHQjRJbnN1QkZzaEwtZ1lpdVZDQ0JleVktU3hkX3VDS2t6NE1YZHBYQS1EUjQ?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.jpost.com/israel-news/article-919317": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752273",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://news.google.com/rss/articles/CBMiggFBVV95cUxQNFpxVUVZaUtRNzdtM21qN1NwY2RMSlVtelhTLXpKY09PakZVM3pxYk94SG5lenFWaUdHN21xYXRRQnVDVF85ZVYySmZVejJYbVQwamRJMThZQmN1OWNHWkEzeGJvSDl5dG5kbm9QdmtVWklsa2xqbzdha0Z2ZW1zMi13?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/car-headlights-road-forest.jpg?ve=1&tl=1",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://reason.com/volokh/2026/12/24/the-environmental-benefits-of-electrification-brazil-edition/": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": {
-"v": 2,
-"photo": {
-"img": "https://cdn.mos.cms.futurecdn.net/M6t7EwYnCCcq2fDm8K2kgU-1920-80.jpg",
-"w": 1920,
-"h": 1080,
-"credit": "NASA",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us": {
-"v": 2,
-"photo": {
-"img": "https://cdn.mos.cms.futurecdn.net/4tyQCztJb8meieV8znS9jX-1920-80.jpg",
-"w": 1920,
-"h": 1080,
-"credit": "ESA",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
-"v": 2,
-"photo": {
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"w": 1200,
-"h": 624,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/": {
-"v": 2,
-"photo": {
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-"w": 1152,
-"h": 648,
-"credit": "National Geographic/Jeff Hester",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.sciencedaily.com/releases/2026/12/261221073211.htm": {
-"v": 2,
-"photo": {
-"img": "https://www.sciencedaily.com/images/1920/mediterranean-tsunami.webp",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424": {
-"v": 2,
-"photo": {
-"img": "https://image.theregister.com/1685686.jpg?imageId=1685686&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.foxbusiness.com/lifestyle/entrepreneur-pledges-1m-match-first-trump-account-deposits-christmas-day": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/brad-gerstner-speaking.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-ecfncdmp7-1798140708410.jpg?quality%3D90%26strip%3Dall%261798122721",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://nypost.com/2026/12/24/us-news/walt-disney-studios-commissary-shut-down-over-vermin-infestation-in-burbank/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153024844.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
-"https://www.outdoorlife.com/survival/trapper-dogsled-frozen-river-rescue/": {
-"v": 2,
-"photo": {
-"img": "https://www.outdoorlife.com/wp-content/uploads/2026/12/OutdoorLife_musher_ice.jpg?quality=85",
-"w": 2000,
-"h": 1287,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T20:21:51.582151+00:00"
-},
 "https://justthenews.com/government/security/hegseth-approves-dhs-request-more-military-flights-deportations-next-year": {
 "v": 2,
 "photo": null,
@@ -1057,7 +835,7 @@
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwamlIVnpjWlhpd1FuQ2VSTUctdUF2VEFYa0F0X2hyMVdHT3RQYUZqZlRYUUpHUERCSnZTendBalMtWEZpRl94VUJDcEw4RnY3ZDZzYkMxQmlUelNC?oc=5": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-27T00:13:39.765416+00:00"
+"checked": "2026-12-27T22:42:41.250882+00:00"
 },
 "https://www.breitbart.com/national-security/2026/12/25/iiran-vows-to-destroy-u-s-super-intelligence-infrastructure-if-conflict-resumes/": {
 "v": 2,
@@ -1399,7 +1177,7 @@
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZm0tSW82b3paZEprbmZzWldENWg2Y1JOMW1MMXBISEk2amJ6LWR1MlBFT2F1VUNpVGllVlh3a29YaGE3VGdEazU5MzR1MkdidzVka1BtQW5jdWF5TVdrbF9OOVZrb3B2RktWLWNHdnVhTlJOX0hNVUhab09wUi1vS2dNaw?oc=5": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-27T13:44:46.103641+00:00"
+"checked": "2026-12-27T22:42:41.250882+00:00"
 },
 "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528": {
 "v": 2,
@@ -2489,5 +2267,147 @@
 "via": "feed"
 },
 "checked": "2026-12-27T18:38:30.894453+00:00"
+},
+"https://justthenews.com/politics-policy/trump-bans-money-transfers-somalia": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/Katie-Flores_Variety-via-Getty-Images-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "Katie Flores\\/Variety via Getty Images",
+"via": "page"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cw2447qzr0vro": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.thecentersquare.com/illinois/article_89131f3f-5919-4146-b4cc-675178ba603c.html": {
+"v": 2,
+"photo": {
+"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/4/ca/4ca60fd7-a34f-45bb-ab05-cba235cccde3/6b19a88cdd0b3.image.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+"w": 1200,
+"h": 630,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+"w": 976,
+"h": 548,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350794972606-e1798136262510.jpg?w=900",
+"w": 900,
+"h": 505,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.nationalreview.com/article/citizen-clint": {
+"v": 2,
+"photo": {
+"img": "https://www.nationalreview.com/images/scms/yu68q2re/production/2f44e165b443257d5d36f04bfb38fadbbce2610a-2057x1200.jpg?w=600",
+"w": 600,
+"h": 350,
+"credit": "Fred Prouser/Reuters",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=700&quality=85&auto=format&fit=max&s=a1a5d683035e9d0858b79186091457c8",
+"w": 700,
+"h": 560,
+"credit": "Nick Wass/AP",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.foxnews.com/travel/battle-superyachts-turning-luxury-island-spectacle-excess": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mega-yachts-sailboats-gustavia-harbor.png?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.jpost.com/american-politics/article-919532": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752250",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://nypost.com/2026/12/27/us-news/republicans-split-on-cuba-strikes-to-finish-the-job/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FCOMP-2026-07-14T162918Z_1647173373_RC2QDMAJKNPJ_RTRMADP_3_USA-CONGRESS-REPUBLICANS-1.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
+},
+"https://www.outdoorlife.com/fishing/stop-filleting-your-bluegills-use-this-method-instead-for-the-ultimate-fish-fry/": {
+"v": 2,
+"photo": {
+"img": "https://www.outdoorlife.com/wp-content/uploads/2026/03/fishfry.jpg?quality=85",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T22:42:41.250882+00:00"
 }
 }
