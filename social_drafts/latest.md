@@ -1,17 +1,17 @@
-# Social drafts — Sat Dec 26, 2026 6:13 PM CT
+# Social drafts — Sun Dec 27, 2026 12:10 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-26-1813.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-27-0010.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Boko Haram kills 56 Chadian soldiers in deadly raid  
-Outlet: Washington Examiner  
-Link: https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/  
+Lead: Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 143/280 chars (X counting)
+## X — status: pending_approval · 154/280 chars (X counting)
 
 ```
-Boko Haram kills 56 Chadian soldiers in deadly raid. (Washington Examiner) https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/
+Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. (CNBC) https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Boko Haram kills 56 Chadian soldiers in deadly raid. Story via Washington Examiner. Link in bio.
+Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. Story via CNBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

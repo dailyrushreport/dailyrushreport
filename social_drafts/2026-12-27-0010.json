@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-27-0010.json",
+  "created": "2026-12-27T06:10:36.455504+00:00",
+  "created_ct": "Sun Dec 27, 2026 12:10 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+    "original_headline": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+    "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. (CNBC) https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 154,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
   "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
   "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
   "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
   "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/"
+  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+  "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
  ],
  "current_lead": {
-  "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
-  "since": "2026-12-27T00:13:39.765416+00:00"
+  "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+  "since": "2026-12-27T06:10:36.455504+00:00"
  },
- "last_build": "2026-12-27T00:13:39.765416+00:00",
+ "last_build": "2026-12-27T06:10:36.455504+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -74,16 +74,16 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok",
+  "Zoe Harcombe": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-27T00:13Z",
+  "Dr. Ken Berry": "ok (youtube page)",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok",
-  "Ben Bikman": "ok",
+  "Eric Westman / Adapt Your Life": "ok (youtube page)",
+  "Ben Bikman": "ok (youtube page)",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok",
+  "Jason Fung": "ok (youtube page)",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok",
+  "Low Carb Down Under": "ok (youtube page)",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/11/sports/rex-ryans-lawyer-ex-jets-coach-addresses-arrest/",
   "https://www.washingtonexaminer.com/news/campaigns/congressional/4788383/scott-colom-wins-mississippi-senate-race/",
   "https://nypost.com/2026/11/11/us-news/army-guard-scolds-pentagon-officials-including-pete-hegseth-heard-laughing-at-tomb-of-the-unknown-soldier/",
   "https://www.breitbart.com/politics/2026/11/11/democrat-scott-colom-wins-mississippi-senate-seat-defeating-sen-cindy-hyde-smith/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
   "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/"
+  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+  "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
  ]
 }
