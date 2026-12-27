@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-27-0744.json",
+  "created": "2026-12-27T13:44:46.103641+00:00",
+  "created_ct": "Sun Dec 27, 2026 7:44 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "original_headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police. (BBC) https://www.bbc.co.uk/news/articles/c50mmvep8xwzo\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 144,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

@@ -1,161 +1,4 @@
 {
-"https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mobile-police-car-alabama-inmate.png?ve=1&tl=1",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.washingtonexaminer.com/news/4844146/texas-warehouse-collapse-three-dead/": {
-"v": 2,
-"photo": {
-"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26357803734265.jpg?resize=1200,683",
-"w": 1200,
-"h": 683,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.breitbart.com/politics/2026/12/23/exclusive-true-hypocrisy-education-department-democrat-hysteria-furniture-costs/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/july31-26-US-Secretary-of-Education-Linda-McMahon-getty-640x335.jpg",
-"w": 640,
-"h": 335,
-"credit": "Aaron Schwartz \\/ AFP via Getty Images",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://justthenews.com/government/diplomacy/trump-says-christmas-ceasefire-between-russia-and-ukraine-has-begun": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/trump-chip-bill-china-retaliation.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/GettyImages-2305184826-640x335.png",
-"w": 640,
-"h": 335,
-"credit": "China Pool\\/Getty Images",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://dailycaller.com/2026/12/23/nonprofit-founder-gambling-wire-fraud": {
-"v": 2,
-"photo": {
-"img": "https://cdn01.dailycaller.com/wp-content/uploads/2026/12/Gambling-US--1.jpg",
-"w": 3008,
-"h": 1289,
-"credit": "(Photo by William Thomas Cain/Getty Images)",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWZ4R3VDS1J5Y3VpR2docmdnak00RXN3ekxHanBZTTZhRkFFQkFqOWF2bE1QYTRleXdOUmFqODMyN1VVUktOekRCV2o0TGxITjVMd2NFLVpDYzY0QWNIdDQtbGFqMkJkS05hLVEzYWtSd254dGhyb25NNXB2UHNBNGVWVFFvNUtDdi0yXzVJWlhFUQ?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ01jMVpFRjkyREc3eGZDVGZ1VXF4SGVJSDRveU9vQ0tWbUhMVHo1UEtGZFJvMjdCUVdmU3NiLXZZMEt4dVpVdnNSSGR3OHpWdzlMRGt6LXhRbWdhb2tQT2wxOUFhOW5ybjFmWEk4b0J1YmgyWVJ4dVRmYlpZbFl1X25IcUtQWGFmQjFtckNtVQ?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.jpost.com/israel-news/culture/article-919195": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752081",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.bbc.co.uk/news/articles/cr1553welkl7o": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
-"w": 976,
-"h": 548,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://nypost.com/2026/12/24/lifestyle/delta-passenger-flushes-wedding-down-plane-toilet-during-flight/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftoilet-seat-lid-open-aircraft-152997048.jpg?quality%3D90%26strip%3Dall",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
-"https://www.thefp.com/p/the-day-the-groypers-crashed-vances-maga-conservatism-election-2028": {
-"v": 2,
-"photo": {
-"img": "https://substack-post-media.s3.amazonaws.com/public/images/95cd83df-520b-4294-b6ef-3585aba0b576_2300x1294.jpeg",
-"w": 2300,
-"h": 1294,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-24T06:53:51.395368+00:00"
-},
 "https://www.scotusblog.com/2026/12/heading-into-christmas-break/": {
 "v": 2,
 "photo": null,
@@ -1789,7 +1632,7 @@
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZm0tSW82b3paZEprbmZzWldENWg2Y1JOMW1MMXBISEk2amJ6LWR1MlBFT2F1VUNpVGllVlh3a29YaGE3VGdEazU5MzR1MkdidzVka1BtQW5jdWF5TVdrbF9OOVZrb3B2RktWLWNHdnVhTlJOX0hNVUhab09wUi1vS2dNaw?oc=5": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-26T10:43:03.843716+00:00"
+"checked": "2026-12-27T13:44:46.103641+00:00"
 },
 "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528": {
 "v": 2,
@@ -2436,5 +2279,219 @@
 "via": "feed"
 },
 "checked": "2026-12-27T06:10:36.455504+00:00"
+},
+"https://www.dailysignal.com/2026/12/27/texas-legislature-2027-political-showdown/": {
+"v": 2,
+"photo": {
+"img": "https://static.dailysignalmedia.org/2026/12/GettyImages-2232687348-1.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.thecentersquare.com/national/article_e6803247-514f-431d-9c23-adc77d221dfb.html": {
+"v": 2,
+"photo": {
+"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/5/cc/5cc0c5ee-6582-4c40-bbc9-c9493818df98/6905266e8e21e.image.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
+"w": 1200,
+"h": 630,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.washingtonexaminer.com/news/campaigns/state/4840153/gop-somali-fraud-messaging-blunted-minnesota-blue-wave/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26220751953838.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b145ead6bd844.35124382-e1798376570998.jpeg?w=900",
+"w": 900,
+"h": 505,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c50mmvep8xwzo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=700&quality=85&auto=format&fit=max&s=e66bd3b115fddb0859a9572f5c564a4f",
+"w": 700,
+"h": 560,
+"credit": "Green-wood Cemetery",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c3y0085rxvlko": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://news.google.com/rss/articles/CBMia0FVX3lxTE9TQ2xPRVY1MTN0SkZzM0FTLVRRZEJ3ekEwNndkcV9GcktBMzVzMkVPMTdzeTJSeDhEdzNOdVNab1FIWmdwbnZqSV9GMldrMllmX3hTb3pOOEhsY1QwMllPV1RQQ3E2aDh0ckQw?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108280515-17739488232026-02-02t143952z_1938667201_rc2pdjapww51_rtrmadp_0_iran-crisis-diplomacy.jpeg?v=1773948881&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.jpost.com/israel-news/article-919494": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/739504",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/": {
+"v": 2,
+"photo": {
+"img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/Listicle-1200x675.jpg",
+"w": 1200,
+"h": 675,
+"credit": "Chernetskaya/VanderWolfImages/Allagreeg/Pablo Caridad/Dreamstime",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/3d8UT5CmYLHg3pfSCMjbo3-1920-80.jpg",
+"w": 1920,
+"h": 1080,
+"credit": "NASA",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg",
+"w": 1699,
+"h": 956,
+"credit": "Mark Johnston",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cqy7rremp6lmo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8feb/live/af41c770-feb7-11f1-9254-ef00a0bb8b1e.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cq62p2ryk2pko": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5313346.jpg?imageId=5313346&x=0&y=63.19&cropw=100&croph=35.83&panox=0&panoy=63.19&panow=100&panoh=35.83&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joe-burrow-bengals-colts-nfl-game.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.foxbusiness.com/business-leaders/ceo-sunday-how-new-years-day-hot-tub-conversation-convinced-steven-galanis-quit-his-job-build-cameo": {
+"v": 2,
+"photo": {
+"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/steven-galanis-ceo-cameo1.jpg",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit": {
+"v": 2,
+"photo": {
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+"w": 1200,
+"h": 627,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
+},
+"https://nypost.com/2026/12/27/business/coinbase-says-hackers-exploited-platform-bug-to-steal-small-amount-of-corporate-cash/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42883131.jpg?quality%3D90%26strip%3Dall",
+"w": 5492,
+"h": 3661,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-27T13:44:46.103641+00:00"
 }
 }

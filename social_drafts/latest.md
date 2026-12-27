@@ -1,17 +1,17 @@
-# Social drafts — Sun Dec 27, 2026 12:10 AM CT
+# Social drafts — Sun Dec 27, 2026 7:44 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-27-0010.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-27-0744.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html  
+Lead: Scores injured as pro-Netanyahu protesters clash with Israeli police  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/c50mmvep8xwzo  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 154/280 chars (X counting)
+## X — status: pending_approval · 144/280 chars (X counting)
 
 ```
-Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. (CNBC) https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
+Scores injured as pro-Netanyahu protesters clash with Israeli police. (BBC) https://www.bbc.co.uk/news/articles/c50mmvep8xwzo
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends. Story via CNBC. Link in bio.
+Scores injured as pro-Netanyahu protesters clash with Israeli police. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
