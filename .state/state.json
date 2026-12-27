@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
   "https://nypost.com/2026/12/22/us-news/lauren-boebert-launches-cameo-account-after-resigning-early-from-congress/",
   "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
   "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
-  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/"
  ],
  "current_lead": {
-  "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-  "since": "2026-12-26T20:33:46.808693+00:00"
+  "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+  "since": "2026-12-27T00:13:39.765416+00:00"
  },
- "last_build": "2026-12-26T20:33:46.808693+00:00",
+ "last_build": "2026-12-27T00:13:39.765416+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -36,7 +36,7 @@
   "Daily Caller": "ok",
   "Daily Wire": "ok",
   "Free Beacon": "ok",
-  "Breitbart": "FAILED (HTTPError: HTTP Error 403: Forbidden) - used cache from 2026-12-26T16:42Z",
+  "Breitbart": "ok",
   "Just the News": "ok",
   "RealClearPolitics": "ok",
   "The Free Press": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -74,13 +74,13 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-26T16:42Z",
+  "Zoe Harcombe": "ok",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok",
+  "Gary Taubes": "ok (fallback)",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.foxnews.com/outkick-sports/ex-nfl-coach-rex-ryan-turns-himself-nashville-police-allegedly-running-two-pedestrians-feet",
   "https://nypost.com/2026/11/11/sports/rex-ryans-lawyer-ex-jets-coach-addresses-arrest/",
   "https://www.washingtonexaminer.com/news/campaigns/congressional/4788383/scott-colom-wins-mississippi-senate-race/",
   "https://nypost.com/2026/11/11/us-news/army-guard-scolds-pentagon-officials-including-pete-hegseth-heard-laughing-at-tomb-of-the-unknown-soldier/",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
-  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/"
  ]
 }

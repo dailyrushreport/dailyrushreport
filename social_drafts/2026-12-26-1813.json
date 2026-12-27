@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-26-1813.json",
+  "created": "2026-12-27T00:13:39.765416+00:00",
+  "created_ct": "Sat Dec 26, 2026 6:13 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+    "original_headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+    "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+    "source": "Washington Examiner",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Boko Haram kills 56 Chadian soldiers in deadly raid. (Washington Examiner) https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 143,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Boko Haram kills 56 Chadian soldiers in deadly raid. Story via Washington Examiner. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
