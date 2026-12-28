@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-27-2030.json",
+  "created": "2026-12-28T02:30:30.265727+00:00",
+  "created_ct": "Sun Dec 27, 2026 8:30 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Serbia's student-led movement declares victory in presidential election",
+    "original_headline": "Serbia's student-led movement declares victory in presidential election",
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Serbia's student-led movement declares victory in presidential election. (BBC) https://www.bbc.co.uk/news/articles/cw2447qzr0vro\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 147,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Serbia's student-led movement declares victory in presidential election. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

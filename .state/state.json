@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/news/white-house/4843384/trump-library-foundation-red-cross-headquarters-what-to-know/",
   "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
   "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
-  "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/"
+  "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
+  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
  ],
  "current_lead": {
-  "url": "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
-  "since": "2026-12-27T22:42:41.250882+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+  "since": "2026-12-28T02:30:30.265727+00:00"
  },
- "last_build": "2026-12-27T22:42:41.250882+00:00",
+ "last_build": "2026-12-28T02:30:30.265727+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/cw7vppyr80eeo",
   "https://nypost.com/2026/11/12/us-news/11-month-old-buried-alive-for-24-hours-miraculously-released-from-hospital-as-dad-is-charged-with-attempted-murder/",
   "https://www.bbc.co.uk/news/articles/c8zx964glvwxo",
   "https://www.cnbc.com/2026/11/11/democrat-scott-colom-projected-to-win-mississippi-senate-election-over-incumbent-hyde-smith.html",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
-  "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/"
+  "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
+  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
  ]
 }
