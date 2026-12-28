@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
   "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
   "https://nypost.com/2026/12/24/lifestyle/norad-santa-tracker-2026-how-to-track-santa-claus-live-on-christmas-eve/",
@@ -19,13 +18,14 @@
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
   "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+  "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job"
  ],
  "current_lead": {
-  "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
-  "since": "2026-12-28T10:35:23.277423+00:00"
+  "url": "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
+  "since": "2026-12-28T21:15:18.609124+00:00"
  },
- "last_build": "2026-12-28T10:35:23.277423+00:00",
+ "last_build": "2026-12-28T21:15:18.609124+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -49,7 +49,7 @@
   "BBC": "ok",
   "WSJ Opinion": "ok",
   "The Jerusalem Post": "ok",
-  "The Times of Israel": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-28T02:30Z",
+  "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
   "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
@@ -74,7 +74,7 @@
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "ok",
+  "Zoe Harcombe": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-28T10:35Z",
   "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/c8zx964glvwxo",
   "https://www.cnbc.com/2026/11/11/democrat-scott-colom-projected-to-win-mississippi-senate-election-over-incumbent-hyde-smith.html",
   "https://www.washingtonexaminer.com/news/washington-secrets/4800748/trump-lame-duck-agenda-familiar/",
   "https://www.washingtonexaminer.com/news/world/4801571/spacex-denies-latest-volodymyr-zelensky-starshield-interference-claims-ukraine/",
@@ -291,6 +290,7 @@
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
   "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
+  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+  "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job"
  ]
 }

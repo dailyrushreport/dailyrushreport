@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-28-1515.json",
+  "created": "2026-12-28T21:15:18.609124+00:00",
+  "created_ct": "Mon Dec 28, 2026 3:15 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job",
+    "original_headline": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job",
+    "url": "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
+    "source": "Fox News",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job. (Fox News) https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 180,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job. Story via Fox News. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
