@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
   "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
   "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
-  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-  "since": "2026-12-28T02:30:30.265727+00:00"
+  "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+  "since": "2026-12-28T10:35:23.277423+00:00"
  },
- "last_build": "2026-12-28T02:30:30.265727+00:00",
+ "last_build": "2026-12-28T10:35:23.277423+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -49,7 +49,7 @@
   "BBC": "ok",
   "WSJ Opinion": "ok",
   "The Jerusalem Post": "ok",
-  "The Times of Israel": "ok (fallback)",
+  "The Times of Israel": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-28T02:30Z",
   "Fox News World": "ok",
   "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/12/us-news/11-month-old-buried-alive-for-24-hours-miraculously-released-from-hospital-as-dad-is-charged-with-attempted-murder/",
   "https://www.bbc.co.uk/news/articles/c8zx964glvwxo",
   "https://www.cnbc.com/2026/11/11/democrat-scott-colom-projected-to-win-mississippi-senate-election-over-incumbent-hyde-smith.html",
   "https://www.washingtonexaminer.com/news/washington-secrets/4800748/trump-lame-duck-agenda-familiar/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
-  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+  "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips"
  ]
 }

@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-28-0435.json",
+  "created": "2026-12-28T10:35:23.277423+00:00",
+  "created_ct": "Mon Dec 28, 2026 4:35 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+    "original_headline": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+    "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+    "source": "Fox Business",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips. (Fox Business) https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 185,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips. Story via Fox Business. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
