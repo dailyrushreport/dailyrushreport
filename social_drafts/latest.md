@@ -1,25 +1,25 @@
-# Social drafts — Mon Dec 28, 2026 9:49 PM CT
+# Social drafts — Tue Dec 29, 2026 5:49 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-28-2149.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-29-0549.json x` or `... instagram` (prints the final text to copy).
 
-Lead: U.S. Forces Destroy IRGC Sea Drone Suspected of Laying Mines in Strait of Hormuz  
-Outlet: Breitbart  
-Link: https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/  
-Pinned by editor: no · BREAKING: yes
+Lead: Florida official warns drone danger is far from over despite US strikes on Havana port  
+Outlet: NY Post  
+Link: https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/  
+Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 176/280 chars (X counting)
+## X — status: pending_approval · 166/280 chars (X counting)
 
 ```
-U.S. Forces Destroy IRGC Sea Drone Suspected of Laying Mines in Strait of Hormuz. (Breitbart) https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/
+Florida official warns drone danger is far from over despite US strikes on Havana port. (NY Post) https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/
 
-Common sense, served fast. #DailyRushReport #BreakingNews
+Common sense, served fast. #DailyRushReport
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-U.S. Forces Destroy IRGC Sea Drone Suspected of Laying Mines in Strait of Hormuz. Story via Breitbart. Link in bio.
+Florida official warns drone danger is far from over despite US strikes on Havana port. Story via NY Post. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense #BreakingNews
+#DailyRushReport #News #Headlines #CommonSense
 ```
