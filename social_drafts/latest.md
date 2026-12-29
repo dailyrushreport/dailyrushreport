@@ -1,25 +1,25 @@
-# Social drafts — Tue Dec 29, 2026 5:49 AM CT
+# Social drafts — Tue Dec 29, 2026 1:21 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-29-0549.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-29-1321.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Florida official warns drone danger is far from over despite US strikes on Havana port  
-Outlet: NY Post  
-Link: https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/  
-Pinned by editor: no · BREAKING: no
+Lead: House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February  
+Outlet: CNBC  
+Link: https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html  
+Pinned by editor: no · BREAKING: yes
 
-## X — status: pending_approval · 166/280 chars (X counting)
+## X — status: pending_approval · 167/280 chars (X counting)
 
 ```
-Florida official warns drone danger is far from over despite US strikes on Havana port. (NY Post) https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/
+House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. (CNBC) https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
 
-Common sense, served fast. #DailyRushReport
+Common sense, served fast. #DailyRushReport #BreakingNews
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Florida official warns drone danger is far from over despite US strikes on Havana port. Story via NY Post. Link in bio.
+House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. Story via CNBC. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense
+#DailyRushReport #News #Headlines #CommonSense #BreakingNews
 ```

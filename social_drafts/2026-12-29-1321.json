@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-29-1321.json",
+  "created": "2026-12-29T19:21:22.934318+00:00",
+  "created_ct": "Tue Dec 29, 2026 1:21 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "original_headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "source": "CNBC",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. (CNBC) https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 167,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. Story via CNBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}
