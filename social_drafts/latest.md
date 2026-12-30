@@ -1,25 +1,25 @@
-# Social drafts — Tue Dec 29, 2026 1:21 PM CT
+# Social drafts — Tue Dec 29, 2026 6:52 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-29-1321.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-29-1852.json x` or `... instagram` (prints the final text to copy).
 
-Lead: House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February  
-Outlet: CNBC  
-Link: https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html  
-Pinned by editor: no · BREAKING: yes
+Lead: China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/  
+Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 167/280 chars (X counting)
+## X — status: pending_approval · 159/280 chars (X counting)
 
 ```
-House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. (CNBC) https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
+China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader. (Breitbart) https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/
 
-Common sense, served fast. #DailyRushReport #BreakingNews
+Common sense, served fast. #DailyRushReport
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February. Story via CNBC. Link in bio.
+China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader. Story via Breitbart. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense #BreakingNews
+#DailyRushReport #News #Headlines #CommonSense
 ```
