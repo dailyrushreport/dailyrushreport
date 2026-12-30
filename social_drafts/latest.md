@@ -1,17 +1,17 @@
-# Social drafts — Wed Dec 30, 2026 9:25 AM CT
+# Social drafts — Wed Dec 30, 2026 3:31 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-30-0925.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-30-1531.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report  
-Outlet: NY Post  
-Link: https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/  
+Lead: Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement  
+Outlet: Fox Business  
+Link: https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 186/280 chars (X counting)
+## X — status: pending_approval · 178/280 chars (X counting)
 
 ```
-Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report. (NY Post) https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/
+Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement. (Fox Business) https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report. Story via NY Post. Link in bio.
+Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement. Story via Fox Business. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
   "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
   "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
@@ -19,13 +18,14 @@
   "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
   "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
   "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-  "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/"
+  "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
+  "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement"
  ],
  "current_lead": {
-  "url": "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
-  "since": "2026-12-30T15:25:41.411320+00:00"
+  "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
+  "since": "2026-12-30T21:31:01.071841+00:00"
  },
- "last_build": "2026-12-30T15:25:41.411320+00:00",
+ "last_build": "2026-12-30T21:31:01.071841+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -80,7 +80,7 @@
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "ok (fallback)",
+  "Gary Taubes": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-30T15:25Z",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "ok"
+  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2026-12-30T15:25Z"
  },
  "drafted_leads": [
-  "https://www.foxbusiness.com/markets/colette-kress-named-nvidia-interim-ceo-jensen-huangs-abrupt-resignation-raises-investor-concerns",
   "https://www.foxbusiness.com/technology/meet-nvidias-new-interim-ceo-fortune-rise-colette-kress",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4802337/donald-trump-jr-leaves-adviser-role-kalshi/",
   "https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html",
@@ -291,6 +290,7 @@
   "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
   "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
   "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-  "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/"
+  "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
+  "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement"
  ]
 }
