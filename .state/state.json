@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
   "https://nypost.com/2026/12/25/sports/what-karl-anthony-towns-220-million-contract-means-for-knicks-cap-flexibility/",
   "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
   "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
@@ -19,13 +18,14 @@
   "https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/",
   "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/",
   "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-  "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/"
+  "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
+  "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
  ],
  "current_lead": {
-  "url": "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
-  "since": "2026-12-30T00:52:34.647501+00:00"
+  "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+  "since": "2026-12-30T07:28:38.063618+00:00"
  },
- "last_build": "2026-12-30T00:52:34.647501+00:00",
+ "last_build": "2026-12-30T07:28:38.063618+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -51,11 +51,11 @@
   "The Jerusalem Post": "ok",
   "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "ok",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "ok",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -70,20 +70,20 @@
   "Outdoor Life": "ok",
   "Art of Manliness": "ok",
   "IEEE Spectrum": "ok",
-  "The Register": "FAILED (ParseError: not well-formed (invalid token): line 7, column 22) - used cache from 2026-12-29T19:21Z",
+  "The Register": "ok",
   "City Journal": "ok",
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
-  "Zoe Harcombe": "FAILED (HTTPError: HTTP Error 415: Unsupported Media Type) - used cache from 2026-12-29T19:21Z",
-  "Dr. Ken Berry": "ok",
+  "Zoe Harcombe": "ok",
+  "Dr. Ken Berry": "ok (youtube page)",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok",
-  "Ben Bikman": "ok",
-  "Gary Taubes": "ok",
-  "Jason Fung": "ok",
+  "Eric Westman / Adapt Your Life": "ok (youtube page)",
+  "Ben Bikman": "ok (youtube page)",
+  "Gary Taubes": "ok (fallback)",
+  "Jason Fung": "ok (youtube page)",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok",
+  "Low Carb Down Under": "ok (youtube page)",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/12/trump-iran-deal-hormuz-strait.html",
   "https://www.foxnews.com/politics/soldier-scolded-hegseth-entourage-tomb-unknown-soldier-receives-special-honor-pentagon-chief",
   "https://www.foxbusiness.com/markets/colette-kress-named-nvidia-interim-ceo-jensen-huangs-abrupt-resignation-raises-investor-concerns",
   "https://www.foxbusiness.com/technology/meet-nvidias-new-interim-ceo-fortune-rise-colette-kress",
@@ -291,6 +290,7 @@
   "https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/",
   "https://nypost.com/2026/12/29/us-news/florida-lt-gov-jay-collins-warns-drone-danger-is-far-from-over-despite-us-strikes-on-havana-port/",
   "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-  "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/"
+  "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
+  "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
  ]
 }

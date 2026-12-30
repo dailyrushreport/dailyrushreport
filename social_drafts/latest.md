@@ -1,17 +1,17 @@
-# Social drafts — Tue Dec 29, 2026 6:52 PM CT
+# Social drafts — Wed Dec 30, 2026 1:28 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-29-1852.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-30-0128.json x` or `... instagram` (prints the final text to copy).
 
-Lead: China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader  
-Outlet: Breitbart  
-Link: https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/  
+Lead: Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max  
+Outlet: Fox News  
+Link: https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 159/280 chars (X counting)
+## X — status: pending_approval · 162/280 chars (X counting)
 
 ```
-China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader. (Breitbart) https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/
+Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max. (Fox News) https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader. Story via Breitbart. Link in bio.
+Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max. Story via Fox News. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
