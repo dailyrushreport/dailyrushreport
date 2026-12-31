@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-30-2001.json",
+  "created": "2026-12-31T02:01:24.700010+00:00",
+  "created_ct": "Wed Dec 30, 2026 8:01 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "original_headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Bishop says more than 30 Christians beheaded in Mozambique. (BBC) https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 134,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Bishop says more than 30 Christians beheaded in Mozambique. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
