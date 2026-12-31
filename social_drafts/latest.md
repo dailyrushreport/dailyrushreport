@@ -1,17 +1,17 @@
-# Social drafts — Thu Dec 31, 2026 3:39 AM CT
+# Social drafts — Thu Dec 31, 2026 11:36 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-31-0339.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-31-1136.json x` or `... instagram` (prints the final text to copy).
 
-Lead: California's Rose Parade postponed for first time ever over relentless storm  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cm2kkvd35dldo  
+Lead: Trump signs legislation banning Chinese cars through 2042  
+Outlet: The Hill  
+Link: https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 152/280 chars (X counting)
+## X — status: pending_approval · 138/280 chars (X counting)
 
 ```
-California's Rose Parade postponed for first time ever over relentless storm. (BBC) https://www.bbc.co.uk/news/articles/cm2kkvd35dldo
+Trump signs legislation banning Chinese cars through 2042. (The Hill) https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-California's Rose Parade postponed for first time ever over relentless storm. Story via BBC. Link in bio.
+Trump signs legislation banning Chinese cars through 2042. Story via The Hill. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```

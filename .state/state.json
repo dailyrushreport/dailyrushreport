@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
   "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
   "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
@@ -19,13 +18,14 @@
   "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
   "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-  "since": "2026-12-31T09:39:16.427595+00:00"
+  "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+  "since": "2026-12-31T17:36:25.590155+00:00"
  },
- "last_build": "2026-12-31T09:39:16.427595+00:00",
+ "last_build": "2026-12-31T17:36:25.590155+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html",
   "https://nypost.com/2026/11/13/business/microsoft-platforms-including-outlook-teams-down-as-tech-giant-struggles-to-fix-outage/",
   "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
   "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o",
@@ -291,6 +290,7 @@
   "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
   "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
  ]
 }

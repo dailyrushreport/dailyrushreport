@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-31-1136.json",
+  "created": "2026-12-31T17:36:25.590155+00:00",
+  "created_ct": "Thu Dec 31, 2026 11:36 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump signs legislation banning Chinese cars through 2042",
+    "original_headline": "Trump signs legislation banning Chinese cars through 2042",
+    "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump signs legislation banning Chinese cars through 2042. (The Hill) https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 138,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump signs legislation banning Chinese cars through 2042. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

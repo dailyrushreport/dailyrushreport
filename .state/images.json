@@ -2,148 +2,7 @@
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwamlIVnpjWlhpd1FuQ2VSTUctdUF2VEFYa0F0X2hyMVdHT3RQYUZqZlRYUUpHUERCSnZTendBalMtWEZpRl94VUJDcEw4RnY3ZDZzYkMxQmlUelNC?oc=5": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-30T21:31:01.071841+00:00"
-},
-"https://justthenews.com/government/white-house/trump-says-us-has-launched-precision-military-strike-eliminate-cubas-drone": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.nationalreview.com/article/the-havana-strikes": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b164e56aadbd7.78185761-e1798451573473.jpeg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates": {
-"v": 2,
-"photo": {
-"img": "https://i.guim.co.uk/img/media/0fcb3f7cbb9c03b8a9aab7e2fa2e5eb35a23f9c7/853_0_6467_5174/master/6467.jpg?width=700&quality=85&auto=format&fit=max&s=a741e234edf7baccaa147ccf50071e17",
-"w": 700,
-"h": 560,
-"credit": "Adalberto Roque/AFP/Getty Images",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/Secretary-Treasury-Scott-Bessent-Vice-President-JD-Vance-july31-2026-getty-640x335.jpg",
-"w": 640,
-"h": 335,
-"credit": "Anna Moneymaker\\/Getty Images",
-"via": "page"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/megaspeed-ai-cloud-singapore-01.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.axios.com/2026/12/28/religion-schools-classroom-midterms-evangelicals": {
-"v": 2,
-"photo": {
-"img": "https://images.axios.com/1twaKG87Zv6BzVbt-A9uxjD22t4=/0x0:4502x2532/1366x768/2026/11/24/1795551177669.jpeg",
-"w": 1366,
-"h": 768,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://reason.com/2026/12/28/brickbat-der-kommissar/": {
-"v": 2,
-"photo": {
-"img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/CA-Capitol-AI-Regulation-1200x675.jpg",
-"w": 1200,
-"h": 675,
-"credit": "BROKER/Alex Grichenko/Newscom",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.jpost.com/environment-and-climate-change/article-919562": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749203",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-"w": 976,
-"h": 549,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c3x22jev7rpqo": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-"w": 976,
-"h": 549,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
-},
-"https://www.foxbusiness.com/lifestyle/costco-credit-card-holders-days-left-claim-rewards-deadline": {
-"v": 2,
-"photo": {
-"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/01/costco-membership-board.jpg",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T10:35:23.277423+00:00"
+"checked": "2026-12-31T17:36:25.590155+00:00"
 },
 "https://justthenews.com/government/courts-law/trump-administration-asks-scotus-lift-block-homelessness-program-overhaul": {
 "v": 2,
@@ -2151,5 +2010,211 @@
 "via": "page"
 },
 "checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/mehmet-oz-8-11-fox-news-001.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34187719c6a5.43981662-e1798736051514.jpeg?w=900",
+"w": 900,
+"h": 507,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.breitbart.com/europe/2026/12/31/gucci-parent-company-ceo-apologizes-for-saying-brands-top-spenders-were-milked-like-cows/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/gucci-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "Shane Anthony Sinclair\\/Getty",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/1b3c664a01c8c5d19d39dccef8f224543103949a/406_0_3710_2968/master/3710.jpg?width=700&quality=85&auto=format&fit=max&s=9e2d045536c200348a82a1de8a22ff0d",
+"w": 700,
+"h": 560,
+"credit": "Kevin Carter/Getty Images",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://justthenews.com/government/white-house/trump-signs-bill-banning-chinese-vehicles-least-15-years": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://reason.com/2026/12/31/despite-trumps-tariffs-americas-trade-deficit-hit-a-record-high/": {
+"v": 2,
+"photo": {
+"img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/12.30.26-v1-1-1200x675.jpg",
+"w": 1200,
+"h": 675,
+"credit": "Samuel Corum/Sipa USA/Newscom",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2d7de9d8c172.63752336.jpeg?w=900",
+"w": 900,
+"h": 599,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.thecentersquare.com/ohio/article_0e5119cf-f4de-456a-b549-829edae4f6af.html": {
+"v": 2,
+"photo": {
+"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/a/59/a59ec951-7ed4-4b60-8fcf-a1e9d4911834/68d56d202d67f.image.jpg?crop=1200%2C630%2C0%2C22",
+"w": 1200,
+"h": 630,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.upi.com/Odd_News/2026/12/31/lotto-massachusetts-state-lottery-christmas-gift/1181798734588/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.jpost.com/israel-news/article-919971": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/686997",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.thefp.com/p/tough-love-my-brothers-kids-dont-know-i-exist": {
+"v": 2,
+"photo": {
+"img": "https://substackcdn.com/image/fetch/$s_!298a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6dfa385-db30-40bb-a15d-0ce4773627de_1022x1024.jpeg",
+"w": 1022,
+"h": 1024,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.sciencedaily.com/releases/2026/12/261215010430.htm": {
+"v": 2,
+"photo": {
+"img": "https://www.sciencedaily.com/images/1920/dust-in-cassiopeia-a.webp",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026": {
+"v": 2,
+"photo": {
+"img": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg",
+"w": 1920,
+"h": 1080,
+"credit": "NASA/John Kraus",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5318761.jpg?imageId=5318761&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.outdoorlife.com/fishing/10-fishing-gear-hacks-will-save-you-money/": {
+"v": 2,
+"photo": {
+"img": "https://www.outdoorlife.com/wp-content/uploads/2023/12/easy_fishing_gear_hacks.jpg?quality=85",
+"w": 2000,
+"h": 1250,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://www.city-journal.org/article/robert-duvall-life-movies": {
+"v": 2,
+"photo": {
+"img": "https://assets.manhattan.institute/image/upload/cms-uploads/mZWaPekud9eSYW8lj4whR9jaIR42lGnhn2FY4iFx.jpg",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
+},
+"https://nypost.com/2026/12/31/us-news/staten-island-man-takes-trashy-matters-into-own-hands-after-city-fails-to-clean-nasty-nyc-dumping-grounds/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153384419.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T17:36:25.590155+00:00"
 }
 }
