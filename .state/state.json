@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
   "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
   "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
   "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
@@ -19,13 +18,14 @@
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
   "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
   "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+  "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
  ],
  "current_lead": {
-  "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
-  "since": "2026-12-31T17:36:25.590155+00:00"
+  "url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
+  "since": "2026-12-31T22:56:01.163492+00:00"
  },
- "last_build": "2026-12-31T17:36:25.590155+00:00",
+ "last_build": "2026-12-31T22:56:01.163492+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/13/business/microsoft-platforms-including-outlook-teams-down-as-tech-giant-struggles-to-fix-outage/",
   "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
   "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o",
   "https://thehill.com/homenews/administration/6218907-trump-staffers-require-approval-meetings/",
@@ -291,6 +290,7 @@
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
   "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
   "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+  "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+  "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
  ]
 }

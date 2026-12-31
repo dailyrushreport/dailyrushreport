@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-31-1656.json",
+  "created": "2026-12-31T22:56:01.163492+00:00",
+  "created_ct": "Thu Dec 31, 2026 4:56 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "FCC approves up to 88,000 satellites for second set of data centers in space",
+    "original_headline": "FCC approves up to 88,000 satellites for second set of data centers in space",
+    "url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "FCC approves up to 88,000 satellites for second set of data centers in space. (The Hill) https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 157,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "FCC approves up to 88,000 satellites for second set of data centers in space. Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}
