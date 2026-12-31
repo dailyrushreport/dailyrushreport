@@ -4,142 +4,6 @@
 "photo": null,
 "checked": "2026-12-30T21:31:01.071841+00:00"
 },
-"https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.foxnews.com/outkick-sports/zach-ertz-hasnt-spoken-nick-sirianni-eagles-denied-receptions-record-report": {
-"v": 2,
-"photo": {
-"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zach-ertz-philadelphia-eagles-warmup_001-scaled.jpg?ve=1&tl=1",
-"w": 1200,
-"h": 675,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://justthenews.com/government/congress/trump-refuses-sign-export-control-bill-stopping-nvidia-chip-sales-china": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/": {
-"v": 2,
-"photo": {
-"img": "https://thehill.com/wp-content/uploads/sites/2/2024/03/65f7b698f40220.56551042-e1798416274512.jpeg?w=900",
-"w": 900,
-"h": 505,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.breitbart.com/middle-east/2026/12/27/report-iran-sources-claim-fatalities-from-iraq-drone-strike-were-irgc-officers/": {
-"v": 2,
-"photo": {
-"img": "https://media.breitbart.com/media/2026/12/AP26355733480266-640x335.jpg",
-"w": 640,
-"h": 335,
-"credit": "AP Photo\\/Hadi Mizban",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.nationalreview.com/article/twilight-of-the-cuban-regime": {
-"v": 2,
-"photo": {
-"img": "https://www.nationalreview.com/images/scms/yu68q2re/production/1d7c13525c2fe89059850b102abc1f71ed8e4995-2057x1200.jpg?w=600",
-"w": 600,
-"h": 350,
-"credit": "Norlys Perez/Reuters",
-"via": "feed"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.thecentersquare.com/illinois/article_f8e56e5f-3b33-41db-8a35-eb79deebdf4c.html": {
-"v": 2,
-"photo": {
-"img": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/0/44/0445d60b-616d-44f3-8c98-d12a187489b5/68ed3cc741f7e.image.jpg?crop=1280%2C672%2C0%2C23&resize=1200%2C630&order=crop%2Cresize",
-"w": 1200,
-"h": 630,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkQ3Q0ZIY3M3ZlVyNjloTFpCOHdlWFFsOTZmR0lsLUwtbk5hT18tSmFScWdqV1V5TFlUQmZxcDJWMlZfMWpzLTQ0b3JtQmM4RU40dEhYSllENUtvc3ktc0IzbktwMzJ0bEFFeFBoTUo5Um5IRmNick1iSkJBR1lXb1VLS2pMLTF2TEUweXFfdWxxR2xYeU5yQVE5b041UzhQZ0xEbGR1VWhTb1JvTkQzemExcXVXYzQ?oc=5": {
-"v": 2,
-"photo": null,
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html": {
-"v": 2,
-"photo": {
-"img": "https://image.cnbcfm.com/api/v1/image/108577501-1798356787842-gettyimages-2310789134-AFP_E3F66ZQ.jpeg?v=1798356823&w=1920&h=1080",
-"w": 1920,
-"h": 1080,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539": {
-"v": 2,
-"photo": {
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752566",
-"w": 1280,
-"h": 720,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://www.bbc.co.uk/news/articles/c3n0019vj08do": {
-"v": 2,
-"photo": {
-"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-"w": 976,
-"h": 549,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://nypost.com/2026/12/27/sports/kyle-shanahan-gives-blunt-assessment-of-brock-purdy-in-49ers-loss/": {
-"v": 2,
-"photo": {
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-agkiehajo-1798423601382.jpg?quality%3D90%26strip%3Dall%261798405707",
-"w": 2000,
-"h": 1333,
-"credit": "",
-"via": "feed"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
-"https://unherd.com/2026/12/should-we-bring-back-the-woolly-mammoth/?edition=us": {
-"v": 2,
-"photo": {
-"img": "https://unherd.com/wp-content/uploads/2026/12/Mammoth.jpeg",
-"w": 1024,
-"h": 688,
-"credit": "",
-"via": "page"
-},
-"checked": "2026-12-28T02:30:30.265727+00:00"
-},
 "https://justthenews.com/government/white-house/trump-says-us-has-launched-precision-military-strike-eliminate-cubas-drone": {
 "v": 2,
 "photo": null,
@@ -1834,7 +1698,7 @@
 "https://www.upi.com/Odd_News/2026/12/30/canada-british-columbia-hydro-most-memorable-outages/7061798652074/": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-30T21:31:01.071841+00:00"
+"checked": "2026-12-31T09:39:16.427595+00:00"
 },
 "https://www.upi.com/Odd_News/2026/12/30/lotto-maryland-lottery-coffee-craving/2331798650755/": {
 "v": 2,
@@ -2091,5 +1955,201 @@
 "via": "feed"
 },
 "checked": "2026-12-31T02:01:24.700010+00:00"
+},
+"https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/d5ca60613e2a5a32247e588a6c0fdc240d64ffaf/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=64c8ecdd199fda1b41896e88cf2cea10",
+"w": 700,
+"h": 560,
+"credit": "Composite: Guardian Design, Getty Images",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/massachusetts-state-house-public-records-bill.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://justthenews.com/nation/states/center-square/washington-court-rejects-emergency-stay-girls-sports-lawsuit": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.foxnews.com/media/democrats-heading-conflict-fetterman-foreign-relations-committee-cnn-analyst-warns": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/john-fetterman-senate-fox-news.png?ve=1&tl=1",
+"w": 931,
+"h": 523,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team": {
+"v": 2,
+"photo": {
+"img": "https://images.axios.com/D79zkzx9FHQe2Kkz3059nDZJO6k=/0x0:6668x3751/1366x768/2026/12/30/1798663929379.jpeg",
+"w": 1366,
+"h": 768,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/": {
+"v": 2,
+"photo": {
+"img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/Denver-SWAT-RAID-Win-1200x675.jpg",
+"w": 1200,
+"h": 675,
+"credit": "Denver Police Department",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUNwTlJvbERNaGJwc29SdzRUVmpPbmxlUGc1Um92dzM3SWVmelRacHppZTRpb05Mb0ExWi11S1B1RUw5dmFveTh5clN3cWZHWGpscDVDTmRhaVd3ang4bzR1ZkFQbHpZSmxqVTFmSkhkaHZpV1pDdHgyTlpKdU9sUDk1enRSaUdpbVQzUTgyRHRWZHBSOU8weDZNZnBiY2dIdTlaNUlVQzB2YlFzRmJFWkJ6aWVvSXc?oc=5": {
+"v": 2,
+"photo": null,
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26364080467483.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.jpost.com/defense-and-tech/article-919917": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753116",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html": {
+"v": 2,
+"photo": {
+"img": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5318648.jpg?imageId=5318648&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cwlyy8dexke3o": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cm2kkvd35dldo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography": {
+"v": 2,
+"photo": {
+"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/us-intel-cyber-agencies-ai-encryption-alert.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://nypost.com/2026/12/31/us-news/chicago-mayor-brandon-johnson-faces-backlash-over-remarks-jewish-leaders-call-antisemitic/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fchicago-mayor-brandon-johnson-faces-153365282.jpg?quality%3D90%26strip%3Dall",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
+},
+"https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442": {
+"v": 2,
+"photo": {
+"img": "https://image.theregister.com/5316470.jpg?imageId=5316470&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2026-12-31T09:39:16.427595+00:00"
 }
 }

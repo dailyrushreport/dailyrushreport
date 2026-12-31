@@ -1,0 +1,26 @@
+{
+  "file": "2026-12-31-0339.json",
+  "created": "2026-12-31T09:39:16.427595+00:00",
+  "created_ct": "Thu Dec 31, 2026 3:39 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+    "original_headline": "California's Rose Parade postponed for first time ever over relentless storm",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "California's Rose Parade postponed for first time ever over relentless storm. (BBC) https://www.bbc.co.uk/news/articles/cm2kkvd35dldo\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 152,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "California's Rose Parade postponed for first time ever over relentless storm. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

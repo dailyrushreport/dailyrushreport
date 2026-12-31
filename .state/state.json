@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
   "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
   "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -19,13 +18,14 @@
   "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
   "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
-  "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+  "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-  "since": "2026-12-31T02:01:24.700010+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+  "since": "2026-12-31T09:39:16.427595+00:00"
  },
- "last_build": "2026-12-31T02:01:24.700010+00:00",
+ "last_build": "2026-12-31T09:39:16.427595+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -80,19 +80,18 @@
   "MAHA / HHS": "ok",
   "Eric Westman / Adapt Your Life": "ok",
   "Ben Bikman": "ok",
-  "Gary Taubes": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-30T15:25Z",
+  "Gary Taubes": "ok (fallback)",
   "Jason Fung": "ok",
   "Chris Kresser": "ok",
   "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
-  "Adventist News Network": "FAILED (HTTPError: HTTP Error 429: Too Many Requests) - used cache from 2026-12-30T21:31Z",
+  "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/policy/finance-and-economy/4802337/donald-trump-jr-leaves-adviser-role-kalshi/",
   "https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html",
   "https://nypost.com/2026/11/13/business/microsoft-platforms-including-outlook-teams-down-as-tech-giant-struggles-to-fix-outage/",
   "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
@@ -291,6 +290,7 @@
   "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
   "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
   "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
-  "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+  "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+  "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
  ]
 }
