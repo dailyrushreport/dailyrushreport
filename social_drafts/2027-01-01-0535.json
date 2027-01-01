@@ -1,0 +1,26 @@
+{
+  "file": "2027-01-01-0535.json",
+  "created": "2027-01-01T11:35:53.315579+00:00",
+  "created_ct": "Fri Jan 1, 2027 5:35 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "original_headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "source": "BBC",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "Trump raises US auto tariffs on Canada in trade war escalation. (BBC) https://www.bbc.co.uk/news/articles/cxr556j571y1o\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 138,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Trump raises US auto tariffs on Canada in trade war escalation. Story via BBC. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

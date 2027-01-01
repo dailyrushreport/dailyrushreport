@@ -1,25 +1,25 @@
-# Social drafts — Thu Dec 31, 2026 9:26 PM CT
+# Social drafts — Fri Jan 1, 2027 5:35 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-31-2126.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2027-01-01-0535.json x` or `... instagram` (prints the final text to copy).
 
-Lead: President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador  
-Outlet: Breitbart  
-Link: https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/  
-Pinned by editor: no · BREAKING: yes
+Lead: Trump raises US auto tariffs on Canada in trade war escalation  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/cxr556j571y1o  
+Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 157/280 chars (X counting)
+## X — status: pending_approval · 138/280 chars (X counting)
 
 ```
-President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador. (Breitbart) https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/
+Trump raises US auto tariffs on Canada in trade war escalation. (BBC) https://www.bbc.co.uk/news/articles/cxr556j571y1o
 
-Common sense, served fast. #DailyRushReport #BreakingNews
+Common sense, served fast. #DailyRushReport
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador. Story via Breitbart. Link in bio.
+Trump raises US auto tariffs on Canada in trade war escalation. Story via BBC. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense #BreakingNews
+#DailyRushReport #News #Headlines #CommonSense
 ```

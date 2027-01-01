@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
   "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
   "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
   "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
-  "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/"
+  "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
  ],
  "current_lead": {
-  "url": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
-  "since": "2027-01-01T03:26:15.530000+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+  "since": "2027-01-01T11:35:53.315579+00:00"
  },
- "last_build": "2027-01-01T03:26:15.530000+00:00",
+ "last_build": "2027-01-01T11:35:53.315579+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -49,13 +49,13 @@
   "BBC": "ok",
   "WSJ Opinion": "ok",
   "The Jerusalem Post": "ok",
-  "The Times of Israel": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
+  "The Times of Israel": "ok (fallback)",
   "Fox News World": "ok",
-  "Washington Times World": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
+  "Washington Times World": "ok (fallback)",
   "UnHerd": "ok",
   "The Guardian": "ok",
   "NPR": "ok",
-  "Washington Times Politics": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
+  "Washington Times Politics": "ok (fallback)",
   "The Daily Signal": "ok",
   "The Center Square": "ok",
   "SCOTUSblog": "ok",
@@ -75,24 +75,23 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
-  "MAHA / HHS": "FAILED (HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
-  "Gary Taubes": "FAILED (HTTPError: HTTP Error 403: Forbidden; fallback HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
-  "Jason Fung": "ok (youtube page)",
+  "MAHA / HHS": "ok",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
+  "Gary Taubes": "ok (fallback)",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
-  "Adventist News Network": "FAILED (HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
-  "Liberty Magazine": "FAILED (HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
-  "Religious Liberty": "FAILED (HTTPError: HTTP Error 503: Service Unavailable) - used cache from 2026-12-31T22:56Z",
+  "Adventist News Network": "ok",
+  "Liberty Magazine": "ok",
+  "Religious Liberty": "ok",
   "Christianity Today": "ok",
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o",
   "https://thehill.com/homenews/administration/6218907-trump-staffers-require-approval-meetings/",
   "https://www.bbc.co.uk/news/articles/cmy4930jq749o",
   "https://www.washingtonexaminer.com/news/justice/4803505/ex-cia-chief-son-kyle-brennan-charged-transportation-child-pornography/",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
   "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
   "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
-  "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/"
+  "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
  ]
 }
