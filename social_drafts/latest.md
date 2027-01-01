@@ -1,25 +1,25 @@
-# Social drafts — Thu Dec 31, 2026 4:56 PM CT
+# Social drafts — Thu Dec 31, 2026 9:26 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2026-12-31-1656.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2026-12-31-2126.json x` or `... instagram` (prints the final text to copy).
 
-Lead: FCC approves up to 88,000 satellites for second set of data centers in space  
-Outlet: The Hill  
-Link: https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/  
-Pinned by editor: no · BREAKING: no
+Lead: President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador  
+Outlet: Breitbart  
+Link: https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/  
+Pinned by editor: no · BREAKING: yes
 
 ## X — status: pending_approval · 157/280 chars (X counting)
 
 ```
-FCC approves up to 88,000 satellites for second set of data centers in space. (The Hill) https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/
+President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador. (Breitbart) https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/
 
-Common sense, served fast. #DailyRushReport
+Common sense, served fast. #DailyRushReport #BreakingNews
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-FCC approves up to 88,000 satellites for second set of data centers in space. Story via The Hill. Link in bio.
+President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador. Story via Breitbart. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense
+#DailyRushReport #News #Headlines #CommonSense #BreakingNews
 ```

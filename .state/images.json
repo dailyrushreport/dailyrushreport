@@ -1883,7 +1883,7 @@
 "https://www.upi.com/Odd_News/2026/12/31/lotto-massachusetts-state-lottery-christmas-gift/1181798734588/": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-31T17:36:25.590155+00:00"
+"checked": "2027-01-01T03:26:15.530000+00:00"
 },
 "https://www.jpost.com/israel-news/article-919971": {
 "v": 2,
@@ -1937,7 +1937,7 @@
 "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": {
 "v": 2,
 "photo": null,
-"checked": "2026-12-31T17:36:25.590155+00:00"
+"checked": "2027-01-01T03:26:15.530000+00:00"
 },
 "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738": {
 "v": 2,
@@ -2189,5 +2189,169 @@
 "via": "feed"
 },
 "checked": "2026-12-31T22:56:01.163492+00:00"
+},
+"https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/newsom-tired.png?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://justthenews.com/politics-policy/all-things-trump/national-capital-planning-commission-approves-trump-plans-renovate": {
+"v": 2,
+"photo": null,
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.dailysignal.com/2026/12/31/washington-new-years-resolutions/": {
+"v": 2,
+"photo": {
+"img": "https://static.dailysignalmedia.org/2026/12/261227-Donald_Trump_NYE.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/": {
+"v": 2,
+"photo": {
+"img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357783114891-e1798136822217.jpg?w=900",
+"w": 900,
+"h": 505,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike": {
+"v": 2,
+"photo": null,
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/": {
+"v": 2,
+"photo": {
+"img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26362561897708_c12bd1.jpg?resize=1200,683",
+"w": 1200,
+"h": 683,
+"credit": "",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/12/Cuba-Communists-Democratic-Socialists-of-America-640x335.jpeg",
+"w": 640,
+"h": 335,
+"credit": "",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/": {
+"v": 2,
+"photo": {
+"img": "https://media.breitbart.com/media/2026/10/Donald-Trump-and-Lee-Zeldin-640x335.jpg",
+"w": 640,
+"h": 335,
+"credit": "White House Photo\\/Daniel Torok via Flickr",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike": {
+"v": 2,
+"photo": {
+"img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
+"w": 1200,
+"h": 675,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.jpost.com/health-and-wellness/article-920003": {
+"v": 2,
+"photo": {
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/730675",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.foxbusiness.com/lifestyle/new-years-day-2027-whats-open-closed-major-retailers-grocery-stores-restaurants": {
+"v": 2,
+"photo": {
+"img": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/starbucks-.jpg",
+"w": 1280,
+"h": 720,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year": {
+"v": 2,
+"photo": {
+"img": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8",
+"w": 700,
+"h": 560,
+"credit": "Kent Porter/The Press Democrat/AP",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://www.bbc.co.uk/news/articles/cmx22y85enewo": {
+"v": 2,
+"photo": {
+"img": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png",
+"w": 976,
+"h": 549,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/": {
+"v": 2,
+"photo": {
+"img": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/2026-12-31-Pangram.png",
+"w": 2002,
+"h": 1056,
+"credit": "",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/": {
+"v": 2,
+"photo": {
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-8wbduxvow-1798773095179.jpg?quality%3D90%26strip%3Dall%261798755150",
+"w": 2000,
+"h": 1333,
+"credit": "",
+"via": "feed"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
+},
+"https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us": {
+"v": 2,
+"photo": {
+"img": "https://unherd.com/wp-content/uploads/2026/10/IMG_8698.jpg",
+"w": 1920,
+"h": 1080,
+"credit": "",
+"via": "page"
+},
+"checked": "2027-01-01T03:26:15.530000+00:00"
 }
 }
