@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
   "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
   "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
@@ -19,13 +18,14 @@
   "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
   "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
   "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
-  "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+  "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-  "since": "2027-01-01T11:35:53.315579+00:00"
+  "url": "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
+  "since": "2027-01-01T19:13:05.418316+00:00"
  },
- "last_build": "2027-01-01T11:35:53.315579+00:00",
+ "last_build": "2027-01-01T19:13:05.418316+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://thehill.com/homenews/administration/6218907-trump-staffers-require-approval-meetings/",
   "https://www.bbc.co.uk/news/articles/cmy4930jq749o",
   "https://www.washingtonexaminer.com/news/justice/4803505/ex-cia-chief-son-kyle-brennan-charged-transportation-child-pornography/",
   "https://nypost.com/2026/11/13/lifestyle/what-airlines-are-offering-stranded-travelers-after-faa-ground-stop/",
@@ -291,6 +290,7 @@
   "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
   "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
   "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
-  "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+  "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show"
  ]
 }

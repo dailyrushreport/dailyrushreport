@@ -1,17 +1,17 @@
-# Social drafts — Fri Jan 1, 2027 5:35 AM CT
+# Social drafts — Fri Jan 1, 2027 1:13 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2027-01-01-0535.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2027-01-01-1313.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Trump raises US auto tariffs on Canada in trade war escalation  
-Outlet: BBC  
-Link: https://www.bbc.co.uk/news/articles/cxr556j571y1o  
+Lead: 'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show  
+Outlet: Fox News  
+Link: https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 138/280 chars (X counting)
+## X — status: pending_approval · 183/280 chars (X counting)
 
 ```
-Trump raises US auto tariffs on Canada in trade war escalation. (BBC) https://www.bbc.co.uk/news/articles/cxr556j571y1o
+'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show. (Fox News) https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-Trump raises US auto tariffs on Canada in trade war escalation. Story via BBC. Link in bio.
+'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show. Story via Fox News. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
