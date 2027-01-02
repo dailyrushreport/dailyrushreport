@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
   "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
   "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
   "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
@@ -19,13 +18,14 @@
   "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/"
  ],
  "current_lead": {
-  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-  "since": "2027-01-02T07:21:25.926475+00:00"
+  "url": "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/",
+  "since": "2027-01-02T14:42:22.472428+00:00"
  },
- "last_build": "2027-01-02T07:21:25.926475+00:00",
+ "last_build": "2027-01-02T14:42:22.472428+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok (youtube page)",
+  "Dr. Ken Berry": "ok",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok (youtube page)",
-  "Ben Bikman": "ok (youtube page)",
+  "Eric Westman / Adapt Your Life": "ok",
+  "Ben Bikman": "ok",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok (youtube page)",
+  "Jason Fung": "ok",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok (youtube page)",
+  "Low Carb Down Under": "ok",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://nypost.com/2026/11/13/lifestyle/what-airlines-are-offering-stranded-travelers-after-faa-ground-stop/",
   "https://www.breitbart.com/politics/2026/11/13/former-obama-cia-chief-john-brennans-son-arrested-on-child-porn-charges/",
   "https://nypost.com/2026/11/14/sports/college-football-teams-urged-to-reach-out-to-faa-scramble-to-travel-after-nationwide-ground-stop-game-time-changes/",
   "https://www.cnbc.com/2026/11/14/faa-ground-stop-flights-resume-delays.html",
@@ -291,6 +290,7 @@
   "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/"
  ]
 }

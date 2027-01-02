@@ -1,0 +1,26 @@
+{
+  "file": "2027-01-02-0842.json",
+  "created": "2027-01-02T14:42:22.472428+00:00",
+  "created_ct": "Sat Jan 2, 2027 8:42 AM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes",
+    "original_headline": "Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes",
+    "url": "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/",
+    "source": "Breitbart",
+    "pinned": false,
+    "breaking": true
+  },
+  "drafts": {
+    "x": {
+      "text": "Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes. (Breitbart) https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/\n\nCommon sense, served fast. #DailyRushReport #BreakingNews",
+      "weighted_length": 167,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes. Story via Breitbart. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense #BreakingNews",
+      "status": "pending_approval"
+    }
+  }
+}
