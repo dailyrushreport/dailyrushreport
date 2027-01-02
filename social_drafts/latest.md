@@ -1,17 +1,17 @@
-# Social drafts — Fri Jan 1, 2027 1:13 PM CT
+# Social drafts — Fri Jan 1, 2027 6:50 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2027-01-01-1313.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2027-01-01-1850.json x` or `... instagram` (prints the final text to copy).
 
-Lead: 'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show  
-Outlet: Fox News  
-Link: https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show  
+Lead: U.S. and Israel launch major strikes against Iran  
+Outlet: Axios  
+Link: https://www.axios.com/2027/01/01/us-strikes-iran-major-combat  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 183/280 chars (X counting)
+## X — status: pending_approval · 127/280 chars (X counting)
 
 ```
-'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show. (Fox News) https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show
+U.S. and Israel launch major strikes against Iran. (Axios) https://www.axios.com/2027/01/01/us-strikes-iran-major-combat
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show. Story via Fox News. Link in bio.
+U.S. and Israel launch major strikes against Iran. Story via Axios. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
