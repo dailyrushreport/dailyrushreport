@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
   "https://www.breitbart.com/sports/2026/12/27/livvy-dunne-announces-engagement-to-mlb-player-paul-skenes/",
   "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
   "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
@@ -19,13 +18,14 @@
   "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
   "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
-  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
  ],
  "current_lead": {
-  "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-  "since": "2027-01-02T00:50:21.842713+00:00"
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+  "since": "2027-01-02T07:21:25.926475+00:00"
  },
- "last_build": "2027-01-02T00:50:21.842713+00:00",
+ "last_build": "2027-01-02T07:21:25.926475+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -75,15 +75,15 @@
   "Fox News Health": "ok",
   "Peter Attia MD": "ok",
   "Zoe Harcombe": "ok",
-  "Dr. Ken Berry": "ok",
+  "Dr. Ken Berry": "ok (youtube page)",
   "Keto Carnivore (Dr. Kiltz)": "ok",
   "MAHA / HHS": "ok",
-  "Eric Westman / Adapt Your Life": "ok",
-  "Ben Bikman": "ok",
+  "Eric Westman / Adapt Your Life": "ok (youtube page)",
+  "Ben Bikman": "ok (youtube page)",
   "Gary Taubes": "ok (fallback)",
-  "Jason Fung": "ok",
+  "Jason Fung": "ok (youtube page)",
   "Chris Kresser": "ok",
-  "Low Carb Down Under": "ok",
+  "Low Carb Down Under": "ok (youtube page)",
   "Religion News Service": "ok",
   "Adventist News Network": "ok",
   "Liberty Magazine": "ok",
@@ -92,7 +92,6 @@
   "WORLD Magazine": "ok"
  },
  "drafted_leads": [
-  "https://www.washingtonexaminer.com/news/justice/4803505/ex-cia-chief-son-kyle-brennan-charged-transportation-child-pornography/",
   "https://nypost.com/2026/11/13/lifestyle/what-airlines-are-offering-stranded-travelers-after-faa-ground-stop/",
   "https://www.breitbart.com/politics/2026/11/13/former-obama-cia-chief-john-brennans-son-arrested-on-child-porn-charges/",
   "https://nypost.com/2026/11/14/sports/college-football-teams-urged-to-reach-out-to-faa-scramble-to-travel-after-nationwide-ground-stop-game-time-changes/",
@@ -291,6 +290,7 @@
   "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
   "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
-  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
  ]
 }

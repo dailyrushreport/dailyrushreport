@@ -1,17 +1,17 @@
-# Social drafts — Fri Jan 1, 2027 6:50 PM CT
+# Social drafts — Sat Jan 2, 2027 1:21 AM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2027-01-01-1850.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2027-01-02-0121.json x` or `... instagram` (prints the final text to copy).
 
-Lead: U.S. and Israel launch major strikes against Iran  
-Outlet: Axios  
-Link: https://www.axios.com/2027/01/01/us-strikes-iran-major-combat  
+Lead: What we know about US and Israel's latest strikes on Iran  
+Outlet: BBC  
+Link: https://www.bbc.co.uk/news/articles/ck9ddqxx042do  
 Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 127/280 chars (X counting)
+## X — status: pending_approval · 133/280 chars (X counting)
 
 ```
-U.S. and Israel launch major strikes against Iran. (Axios) https://www.axios.com/2027/01/01/us-strikes-iran-major-combat
+What we know about US and Israel's latest strikes on Iran. (BBC) https://www.bbc.co.uk/news/articles/ck9ddqxx042do
 
 Common sense, served fast. #DailyRushReport
 ```
@@ -19,7 +19,7 @@ Common sense, served fast. #DailyRushReport
 ## Instagram — status: pending_approval
 
 ```
-U.S. and Israel launch major strikes against Iran. Story via Axios. Link in bio.
+What we know about US and Israel's latest strikes on Iran. Story via BBC. Link in bio.
 
 #DailyRushReport #News #Headlines #CommonSense
 ```
