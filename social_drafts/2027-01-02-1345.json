@@ -1,0 +1,26 @@
+{
+  "file": "2027-01-02-1345.json",
+  "created": "2027-01-02T19:45:44.044281+00:00",
+  "created_ct": "Sat Jan 2, 2027 1:45 PM CT",
+  "never_auto_posted": true,
+  "lead": {
+    "headline": "What is the ‘Mother of All Bombs’ used in Iran?",
+    "original_headline": "What is the ‘Mother of All Bombs’ used in Iran?",
+    "url": "https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/",
+    "source": "The Hill",
+    "pinned": false,
+    "breaking": false
+  },
+  "drafts": {
+    "x": {
+      "text": "What is the ‘Mother of All Bombs’ used in Iran? (The Hill) https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/\n\nCommon sense, served fast. #DailyRushReport",
+      "weighted_length": 127,
+      "limit": 280,
+      "status": "pending_approval"
+    },
+    "instagram": {
+      "text": "What is the ‘Mother of All Bombs’ used in Iran? Story via The Hill. Link in bio.\n\n#DailyRushReport #News #Headlines #CommonSense",
+      "status": "pending_approval"
+    }
+  }
+}

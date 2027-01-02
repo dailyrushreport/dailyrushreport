@@ -1,6 +1,5 @@
 {
  "recent_leads": [
-  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
   "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
   "https://www.foxnews.com/media/little-havana-erupts-celebration-trump-strikes-cuba-revelers-urge-finish-job",
   "https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/",
@@ -19,13 +18,14 @@
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
   "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/"
+  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/",
+  "https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/"
  ],
  "current_lead": {
-  "url": "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/",
-  "since": "2027-01-02T14:42:22.472428+00:00"
+  "url": "https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/",
+  "since": "2027-01-02T19:45:44.044281+00:00"
  },
- "last_build": "2027-01-02T14:42:22.472428+00:00",
+ "last_build": "2027-01-02T19:45:44.044281+00:00",
  "feeds": {
   "Fox News": "ok",
   "NY Post": "ok",
@@ -89,10 +89,9 @@
   "Liberty Magazine": "ok",
   "Religious Liberty": "ok",
   "Christianity Today": "ok",
-  "WORLD Magazine": "ok"
+  "WORLD Magazine": "FAILED (TimeoutError: The read operation timed out) - used cache from 2027-01-02T14:42Z"
  },
  "drafted_leads": [
-  "https://www.breitbart.com/politics/2026/11/13/former-obama-cia-chief-john-brennans-son-arrested-on-child-porn-charges/",
   "https://nypost.com/2026/11/14/sports/college-football-teams-urged-to-reach-out-to-faa-scramble-to-travel-after-nationwide-ground-stop-game-time-changes/",
   "https://www.cnbc.com/2026/11/14/faa-ground-stop-flights-resume-delays.html",
   "https://www.breitbart.com/health/2026/11/14/video-credible-bomb-threat-near-chemical-plant-prompts-evacuations-and-illinois-citys-shutdown/",
@@ -291,6 +290,7 @@
   "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
   "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/"
+  "https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/",
+  "https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/"
  ]
 }

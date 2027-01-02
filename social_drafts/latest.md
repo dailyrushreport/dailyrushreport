@@ -1,25 +1,25 @@
-# Social drafts — Sat Jan 2, 2027 8:42 AM CT
+# Social drafts — Sat Jan 2, 2027 1:45 PM CT
 
 **NOT POSTED. Nothing is ever posted automatically.** Review, then approve with:
-`python3 approve_post.py social_drafts/2027-01-02-0842.json x` or `... instagram` (prints the final text to copy).
+`python3 approve_post.py social_drafts/2027-01-02-1345.json x` or `... instagram` (prints the final text to copy).
 
-Lead: Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes  
-Outlet: Breitbart  
-Link: https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/  
-Pinned by editor: no · BREAKING: yes
+Lead: What is the ‘Mother of All Bombs’ used in Iran?  
+Outlet: The Hill  
+Link: https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/  
+Pinned by editor: no · BREAKING: no
 
-## X — status: pending_approval · 167/280 chars (X counting)
+## X — status: pending_approval · 127/280 chars (X counting)
 
 ```
-Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes. (Breitbart) https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/
+What is the ‘Mother of All Bombs’ used in Iran? (The Hill) https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/
 
-Common sense, served fast. #DailyRushReport #BreakingNews
+Common sense, served fast. #DailyRushReport
 ```
 
 ## Instagram — status: pending_approval
 
 ```
-Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes. Story via Breitbart. Link in bio.
+What is the ‘Mother of All Bombs’ used in Iran? Story via The Hill. Link in bio.
 
-#DailyRushReport #News #Headlines #CommonSense #BreakingNews
+#DailyRushReport #News #Headlines #CommonSense
 ```
